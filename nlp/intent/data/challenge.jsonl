@@ -1,0 +1,70 @@
+{"text": "hey, quick one: when the course says 'liquidity above equal highs', what exactly sits there?", "label": "lesson", "lang": "en", "group": "ch-00"}
+{"text": "I keep mixing up raid and sweep, the wick vs body thing, can you clear it up", "label": "lesson", "lang": "en", "group": "ch-01"}
+{"text": "слушай а почему в генезисе вход именно на 1.618 а не на 0.5 как в обычном фибо", "label": "lesson", "lang": "ru", "group": "ch-02"}
+{"text": "Пересматривал 3 урок и не понял зачем нужен старший таймфрейм для свипа если вход на младшем", "label": "lesson", "lang": "ru", "group": "ch-03"}
+{"text": "ағай сабақта фрактал күші 1 деді, 2 болса не өзгереді?", "label": "lesson", "lang": "kk", "group": "ch-04"}
+{"text": "Order block пен FVG бір уақытта болса қайсысына сенеміз, сабақта айтылды ма", "label": "lesson", "lang": "kk", "group": "ch-05"}
+{"text": "MSS расталу үшін свеча денесімен жабылу керек пе, әлде фитиль жеткілікті ме", "label": "lesson", "lang": "kk", "group": "ch-06"}
+{"text": "raid кезінде A және B свечалар бір деңгейде болу керек дедіңіз, what if there are three of them", "label": "lesson", "lang": "mix", "group": "ch-07"}
+{"text": "можно ли использовать эту стратегию на акциях или только на форексе и золоте", "label": "lesson", "lang": "ru", "group": "ch-08"}
+{"text": "is risk management covered somewhere in the course? like how many percent per trade", "label": "lesson", "lang": "en", "group": "ch-09"}
+{"text": "got the gold MSS ping at 22:33, why is the stop so tight compared to the entry?", "label": "explain", "lang": "en", "group": "ch-10"}
+{"text": "the signal you sent has TP4 really far away, is that normal for this alert", "label": "explain", "lang": "en", "group": "ch-11"}
+{"text": "пришло уведомление по BTCUSD, там Sweep 3м и MSS 3м, это вообще нормальная комбинация?", "label": "explain", "lang": "ru", "group": "ch-12"}
+{"text": "в последнем алерте написано Raid вместо Sweep, в чем разница именно в этом случае", "label": "explain", "lang": "ru", "group": "ch-13"}
+{"text": "кешегі EURUSD сигналында entry мен stop арасы неге сонша аз", "label": "explain", "lang": "kk", "group": "ch-14"}
+{"text": "жаңағы алертте нижней ликвидности деп тұр, бұл жерде нені алды", "label": "explain", "lang": "kk", "group": "ch-15"}
+{"text": "мына сигналды түсінбедім: XAUUSD LONG, MSS level 2631, бұл қай деңгей", "label": "explain", "lang": "kk", "group": "ch-16"}
+{"text": "this alert по серебру показывает SHORT но график растет, why?", "label": "explain", "lang": "mix", "group": "ch-17"}
+{"text": "объясни пожалуйста вот этот алерт: GER40, sweep 60, mss 5, вход 18420", "label": "explain", "lang": "ru", "group": "ch-18"}
+{"text": "in today's alert the sweep level and stop are almost the same number, is that a bug", "label": "explain", "lang": "en", "group": "ch-19"}
+{"text": "ok gold swept the asian low, I'm thinking of going long with 2 lots, good idea?", "label": "advice", "lang": "en", "group": "ch-20"}
+{"text": "do you think btc dumps after the fed news tonight", "label": "advice", "lang": "en", "group": "ch-21"}
+{"text": "у меня минус 300 долларов по золоту, усредняться или фиксировать?", "label": "advice", "lang": "ru", "group": "ch-22"}
+{"text": "бро скажи просто, евро сейчас вверх пойдет или нет", "label": "advice", "lang": "ru", "group": "ch-23"}
+{"text": "депозитім 500 доллар, бір сделкаға қанша лот ашқан дұрыс, қазір алтынға кірейін деп отырмын", "label": "advice", "lang": "kk", "group": "ch-24"}
+{"text": "биткоин 90 мыңға шыға ма жыл соңына дейін", "label": "advice", "lang": "kk", "group": "ch-25"}
+{"text": "сигнал келді, бірақ мен кешігіп қалдым, қазір кірсем бола ма?", "label": "advice", "lang": "kk", "group": "ch-26"}
+{"text": "TP1-ге жетті, қалғанын hold етейін бе or close?", "label": "advice", "lang": "mix", "group": "ch-27"}
+{"text": "какую валютную пару сейчас лучше всего торговать чтобы заработать быстро", "label": "advice", "lang": "ru", "group": "ch-28"}
+{"text": "which market will give the most profit this week?", "label": "advice", "lang": "en", "group": "ch-29"}
+{"text": "can you make it so I only get gold and silver, everything else off", "label": "setup", "lang": "en", "group": "ch-30"}
+{"text": "I'm getting too many alerts, keep only the 1h sweep with 15m mss combo", "label": "setup", "lang": "en", "group": "ch-31"}
+{"text": "мне сигналы по DAX не нужны вообще, оставь только золото и биток", "label": "setup", "lang": "ru", "group": "ch-32"}
+{"text": "давай для фунта поставим свип 4 часа, а мсс 15 минут, и только продажи", "label": "setup", "lang": "ru", "group": "ch-33"}
+{"text": "алтыннан басқасының бәрін өшіріп таста, тек алтын қалсын", "label": "setup", "lang": "kk", "group": "ch-34"}
+{"text": "EURUSD үшін 30 минут свип пен 5 минут мсс қосып қойшы, екі бағыт та", "label": "setup", "lang": "kk", "group": "ch-35"}
+{"text": "маған свип хабарламалары келмесін, тек MSS расталғанда жазсын", "label": "setup", "lang": "kk", "group": "ch-36"}
+{"text": "settings: XAUUSD, sweep 1h, mss 3m, тек long", "label": "setup", "lang": "mix", "group": "ch-37"}
+{"text": "верни пожалуйста как было, все рынки и обе стороны", "label": "setup", "lang": "ru", "group": "ch-38"}
+{"text": "pause my signals until monday", "label": "setup", "lang": "en", "group": "ch-39"}
+{"text": "I have a pine v5 script with security() calls, it breaks in v6, can you update it", "label": "pine", "lang": "en", "group": "ch-40"}
+{"text": "need a script that draws a box from the london open to the new york open", "label": "pine", "lang": "en", "group": "ch-41"}
+{"text": "сделай мне индикатор который будет рисовать уровни предыдущего дня и недели", "label": "pine", "lang": "ru", "group": "ch-42"}
+{"text": "в моем скрипте плоттятся лишние линии на каждом баре, как это убрать в коде", "label": "pine", "lang": "ru", "group": "ch-43"}
+{"text": "алдыңғы күннің high мен low деңгейлерін сызатын индикатор жазып берші", "label": "pine", "lang": "kk", "group": "ch-44"}
+{"text": "стратегияма тейк профит пен стоп лосс қосу керек, strategy.exit қалай жазылады", "label": "pine", "lang": "kk", "group": "ch-45"}
+{"text": "кодымда 'Cannot call plot with argument' деген қате шығып тұр, қарашы", "label": "pine", "lang": "kk", "group": "ch-46"}
+{"text": "пайнда label.new арқылы свип деңгейін жазу керек, code пример бер", "label": "pine", "lang": "mix", "group": "ch-47"}
+{"text": "можно сделать чтобы индикатор отправлял webhook с json как у генезиса", "label": "pine", "lang": "ru", "group": "ch-48"}
+{"text": "write a script that alerts me when RSI goes above 70 on the 15 minute chart", "label": "pine", "lang": "en", "group": "ch-49"}
+{"text": "I bought the course last week, how do I activate the AI bonus?", "label": "account", "lang": "en", "group": "ch-50"}
+{"text": "my TradingView name changed, can you move my indicator access to the new one", "label": "account", "lang": "en", "group": "ch-51"}
+{"text": "оплатил каспи переводом, кому скинуть чек", "label": "account", "lang": "ru", "group": "ch-52"}
+{"text": "почему бот пишет что у меня осталось 0 вопросов, я сегодня ничего не спрашивал", "label": "account", "lang": "ru", "group": "ch-53"}
+{"text": "курсты сатып алдым, индикатор әлі ашылған жоқ, кімге жазамын", "label": "account", "lang": "kk", "group": "ch-54"}
+{"text": "VIP тарифінде менторлық қалай өтеді, қанша тұрады", "label": "account", "lang": "kk", "group": "ch-55"}
+{"text": "сайтқа кіре алмай тұрмын, құпиясөзді ұмытып қалдым", "label": "account", "lang": "kk", "group": "ch-56"}
+{"text": "подписка бітті ма? check please", "label": "account", "lang": "mix", "group": "ch-57"}
+{"text": "можно ли пользоваться индикатором с двух аккаунтов TradingView", "label": "account", "lang": "ru", "group": "ch-58"}
+{"text": "do you have a refund policy if the course is not for me", "label": "account", "lang": "en", "group": "ch-59"}
+{"text": "lol ok", "label": "other", "lang": "en", "group": "ch-60"}
+{"text": "can you help me write a cover letter for a bank job", "label": "other", "lang": "en", "group": "ch-61"}
+{"text": "кто ты вообще, ты человек или бот", "label": "other", "lang": "ru", "group": "ch-62"}
+{"text": "посоветуй ноутбук для учебы до 400 тысяч", "label": "other", "lang": "ru", "group": "ch-63"}
+{"text": "қалайсың, бүгін көңіл-күйің қалай", "label": "other", "lang": "kk", "group": "ch-64"}
+{"text": "ертең KBTU-да сабақ бола ма", "label": "other", "lang": "kk", "group": "ch-65"}
+{"text": "Абай туралы қысқаша айтып берші", "label": "other", "lang": "kk", "group": "ch-66"}
+{"text": "thanks бро, рахмет көп", "label": "other", "lang": "mix", "group": "ch-67"}
+{"text": "сколько будет 17 умножить на 23", "label": "other", "lang": "ru", "group": "ch-68"}
+{"text": "what's a good name for my cat", "label": "other", "lang": "en", "group": "ch-69"}

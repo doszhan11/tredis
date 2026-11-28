@@ -1,0 +1,672 @@
+{"text": "what is market structure?", "label": "lesson", "lang": "en", "group": "lesson-00"}
+{"text": "hi, what is FVG?", "label": "lesson", "lang": "en", "group": "lesson-00"}
+{"text": "hey what is a sweep?", "label": "lesson", "lang": "en", "group": "lesson-00"}
+{"text": "What is a raid?", "label": "lesson", "lang": "en", "group": "lesson-00"}
+{"text": "Can you explain FVG in simple words", "label": "lesson", "lang": "en", "group": "lesson-01"}
+{"text": "Can you explain TP1 in simple words", "label": "lesson", "lang": "en", "group": "lesson-01"}
+{"text": "Can you explain market structure in simple words", "label": "lesson", "lang": "en", "group": "lesson-01"}
+{"text": "Can you explain the fibo levels in simple words", "label": "lesson", "lang": "en", "group": "lesson-01"}
+{"text": "what's the difference between market structure and the entry level", "label": "lesson", "lang": "en", "group": "lesson-02"}
+{"text": "what's the difference between risk to reward and fvg", "label": "lesson", "lang": "en", "group": "lesson-02"}
+{"text": "what's the difference between mss and liquidity", "label": "lesson", "lang": "en", "group": "lesson-02"}
+{"text": "what's the difference between TP1 and market structure", "label": "lesson", "lang": "en", "group": "lesson-02"}
+{"text": "How do I find FVG on the chart?", "label": "lesson", "lang": "en", "group": "lesson-03"}
+{"text": "How do I find MSS on the chart?", "label": "lesson", "lang": "en", "group": "lesson-03"}
+{"text": "how do i find the stop level on the chart?", "label": "lesson", "lang": "en", "group": "lesson-03"}
+{"text": "hey how do I find TP1 on the chart?", "label": "lesson", "lang": "en", "group": "lesson-03"}
+{"text": "why do we wait for MSS after a wseep", "label": "lesson", "lang": "en", "group": "lesson-04"}
+{"text": "why do we wait for MSS after a sweep", "label": "lesson", "lang": "en", "group": "lesson-04"}
+{"text": "why do we wait for MSS after a sewep", "label": "lesson", "lang": "en", "group": "lesson-04"}
+{"text": "In the course, how is risk to reward defined?", "label": "lesson", "lang": "en", "group": "lesson-05"}
+{"text": "In the course, how is take profit defined thanks", "label": "lesson", "lang": "en", "group": "lesson-05"}
+{"text": "pls in the course, how is a fractal defined?", "label": "lesson", "lang": "en", "group": "lesson-05"}
+{"text": "in the course, how is fvg defined", "label": "lesson", "lang": "en", "group": "lesson-05"}
+{"text": "what does a wseep on the dax usually look like?", "label": "lesson", "lang": "en", "group": "lesson-07"}
+{"text": "What does a sweep on EURUSD usually look like pls", "label": "lesson", "lang": "en", "group": "lesson-07"}
+{"text": "what does a sweep on gold usually look like thanks", "label": "lesson", "lang": "en", "group": "lesson-07"}
+{"text": "What does a sweep on AUDUSD usually look like?", "label": "lesson", "lang": "en", "group": "lesson-07"}
+{"text": "which timeframe is best for learning mss", "label": "lesson", "lang": "en", "group": "lesson-08"}
+{"text": "which timerfame is best for learning FVG", "label": "lesson", "lang": "en", "group": "lesson-08"}
+{"text": "which timeframe is best for learning liquidity", "label": "lesson", "lang": "en", "group": "lesson-08"}
+{"text": "which timeframe is best for learning a liquidity grab", "label": "lesson", "lang": "en", "group": "lesson-08"}
+{"text": "how many canldes do you need for the entry level", "label": "lesson", "lang": "en", "group": "lesson-09"}
+{"text": "how many candles do you need for an roder block", "label": "lesson", "lang": "en", "group": "lesson-09"}
+{"text": "how many candles do you need for tp1", "label": "lesson", "lang": "en", "group": "lesson-09"}
+{"text": "how many candles do you need for FVG", "label": "lesson", "lang": "en", "group": "lesson-09"}
+{"text": "what does the fibo 0 level mean in genesis", "label": "lesson", "lang": "en", "group": "lesson-10"}
+{"text": "hey what does the fibo 0 level mean in GENESIS", "label": "lesson", "lang": "en", "group": "lesson-10"}
+{"text": "I did not understand the lesson about a raid, can you explain again 🙏", "label": "lesson", "lang": "en", "group": "lesson-11"}
+{"text": "hey i did not understand the lesson about the fibo levels, can you explain again", "label": "lesson", "lang": "en", "group": "lesson-11"}
+{"text": "I did not understand the lesson about FVG, can you explain again", "label": "lesson", "lang": "en", "group": "lesson-11"}
+{"text": "i did not understand the lesson about the stop level, can you explain again", "label": "lesson", "lang": "en", "group": "lesson-11"}
+{"text": "Что такое MSS?", "label": "lesson", "lang": "ru", "group": "lesson-13"}
+{"text": "что такое уровни фибо", "label": "lesson", "lang": "ru", "group": "lesson-13"}
+{"text": "подскажи, что такое уровни фибо пж", "label": "lesson", "lang": "ru", "group": "lesson-13"}
+{"text": "Что такое ордер блок", "label": "lesson", "lang": "ru", "group": "lesson-13"}
+{"text": "чем отличается ликвидность от ордер блок 🙏", "label": "lesson", "lang": "ru", "group": "lesson-15"}
+{"text": "чем отличается уровни фибо от ордер блок", "label": "lesson", "lang": "ru", "group": "lesson-15"}
+{"text": "чем отличается свип от TP1", "label": "lesson", "lang": "ru", "group": "lesson-15"}
+{"text": "чем отличается TP1 от фрактал", "label": "lesson", "lang": "ru", "group": "lesson-15"}
+{"text": "как найти имбаланс на графике", "label": "lesson", "lang": "ru", "group": "lesson-16"}
+{"text": "слушай, как найти ликвидонсть на графике", "label": "lesson", "lang": "ru", "group": "lesson-16"}
+{"text": "как найти сбор ликвидности на графике", "label": "lesson", "lang": "ru", "group": "lesson-16"}
+{"text": "как найти tp1 на графике", "label": "lesson", "lang": "ru", "group": "lesson-16"}
+{"text": "MAX block и ликвидность это одно и то же?", "label": "lesson", "lang": "ru", "group": "lesson-18"}
+{"text": "ордер блок и рейд это одно и то же", "label": "lesson", "lang": "ru", "group": "lesson-18"}
+{"text": "MSS и свип это одно и то же", "label": "lesson", "lang": "ru", "group": "lesson-18"}
+{"text": "риск ревард и FVG это одно и то же?", "label": "lesson", "lang": "ru", "group": "lesson-18"}
+{"text": "в каком уроке разбирали имбаланс", "label": "lesson", "lang": "ru", "group": "lesson-19"}
+{"text": "в каком уроке разбирали уровни фибо", "label": "lesson", "lang": "ru", "group": "lesson-19"}
+{"text": "в каком уроке разбирали сбор ликвидности", "label": "lesson", "lang": "ru", "group": "lesson-19"}
+{"text": "в каком уроке разбирали фрактал", "label": "lesson", "lang": "ru", "group": "lesson-19"}
+{"text": "как выглядит свип на DAX обычно", "label": "lesson", "lang": "ru", "group": "lesson-20"}
+{"text": "как выглядит свип на серебру обычно", "label": "lesson", "lang": "ru", "group": "lesson-20"}
+{"text": "как ывглядит свип на серебру обычно 🙏", "label": "lesson", "lang": "ru", "group": "lesson-20"}
+{"text": "как выглядит свип на серебру обычно 🙏", "label": "lesson", "lang": "ru", "group": "lesson-20"}
+{"text": "сколько свечей нужно для свип", "label": "lesson", "lang": "ru", "group": "lesson-21"}
+{"text": "сколько свечей нужно для уровни фибо", "label": "lesson", "lang": "ru", "group": "lesson-21"}
+{"text": "сколько свечей нужно для fvg", "label": "lesson", "lang": "ru", "group": "lesson-21"}
+{"text": "слушай, сколько свечей нужно для урвони фибо", "label": "lesson", "lang": "ru", "group": "lesson-21"}
+{"text": "подскажи, не понял урок про ликвидность, можешь объяснить еще раз", "label": "lesson", "lang": "ru", "group": "lesson-22"}
+{"text": "не понял урок про ордер блок, можешь объяснить еще раз", "label": "lesson", "lang": "ru", "group": "lesson-22"}
+{"text": "не понял урок про фрактал, можешь объяснить еще раз", "label": "lesson", "lang": "ru", "group": "lesson-22"}
+{"text": "привет, не понял урок про свип, можешь объяснить еще раз", "label": "lesson", "lang": "ru", "group": "lesson-22"}
+{"text": "зачем нужен точка входа в стратегии GENESIS", "label": "lesson", "lang": "ru", "group": "lesson-23"}
+{"text": "зачем нужен ликвидность в стратегии genesis", "label": "lesson", "lang": "ru", "group": "lesson-23"}
+{"text": "зачем нуежн TP1 в стратегии GENESIS 🙏", "label": "lesson", "lang": "ru", "group": "lesson-23"}
+{"text": "зачем нужен слом структуры в стратегии genesis", "label": "lesson", "lang": "ru", "group": "lesson-23"}
+{"text": "что значит уровень фибо 0 в индикаторе", "label": "lesson", "lang": "ru", "group": "lesson-26"}
+{"text": "что значит уровень фибо 0 в индикаторе пж", "label": "lesson", "lang": "ru", "group": "lesson-26"}
+{"text": "слушай, что значит уровень фибо 0 в индикаторе", "label": "lesson", "lang": "ru", "group": "lesson-26"}
+{"text": "құрлыым бұзылуы деген не?", "label": "lesson", "lang": "kk", "group": "lesson-27"}
+{"text": "ликвидтілік жинау деген не?", "label": "lesson", "lang": "kk", "group": "lesson-27"}
+{"text": "фибо деңгейлері деген не", "label": "lesson", "lang": "kk", "group": "lesson-27"}
+{"text": "MSS деген не", "label": "lesson", "lang": "kk", "group": "lesson-27"}
+{"text": "ордер блок дегенді қарапайым тілмен түсіндіріп берші", "label": "lesson", "lang": "kk", "group": "lesson-28"}
+{"text": "ликвидтілік жинау дегенді қарапайым тілмен түсіндіріп берші", "label": "lesson", "lang": "kk", "group": "lesson-28"}
+{"text": "mss дегенді қарапайым тілмен түсіндіріп берші", "label": "lesson", "lang": "kk", "group": "lesson-28"}
+{"text": "тейк профит дегенді қарапайым тілмен түсіндіріп берші", "label": "lesson", "lang": "kk", "group": "lesson-28"}
+{"text": "графиктен ликвидтілік жинау қалай табамыз өтінем", "label": "lesson", "lang": "kk", "group": "lesson-30"}
+{"text": "графиктен max block қалай табамыз", "label": "lesson", "lang": "kk", "group": "lesson-30"}
+{"text": "сәлем, графиктен свип қалай табамыз", "label": "lesson", "lang": "kk", "group": "lesson-30"}
+{"text": "графиктен TP1 қалай табамыз өтінем", "label": "lesson", "lang": "kk", "group": "lesson-30"}
+{"text": "неге свиптен кейін MSS күтеміз", "label": "lesson", "lang": "kk", "group": "lesson-31"}
+{"text": "сәлем, неге свиптен кейін MSS күтеміз", "label": "lesson", "lang": "kk", "group": "lesson-31"}
+{"text": "айтшы, неге свиптен кейін MSS күтеміз", "label": "lesson", "lang": "kk", "group": "lesson-31"}
+{"text": "кіру нүктесі және стоп бір нәрсе ме?", "label": "lesson", "lang": "kk", "group": "lesson-32"}
+{"text": "тейк профит және фрактал бір нәрсе ме", "label": "lesson", "lang": "kk", "group": "lesson-32"}
+{"text": "рейд және фрактал бір нәрсе ме", "label": "lesson", "lang": "kk", "group": "lesson-32"}
+{"text": "айтшы, fvg және mss бір нәрсе ме?", "label": "lesson", "lang": "kk", "group": "lesson-32"}
+{"text": "күміс бойынша свип әдетте қалай көрінеді", "label": "lesson", "lang": "kk", "group": "lesson-34"}
+{"text": "алтын бойынша свип әдетте қалай көрінеді", "label": "lesson", "lang": "kk", "group": "lesson-34"}
+{"text": "gbpusd бойынша свип әдетте қалай көрінеді", "label": "lesson", "lang": "kk", "group": "lesson-34"}
+{"text": "USDJPY бойынша свип әдтете қалай көрінеді", "label": "lesson", "lang": "kk", "group": "lesson-34"}
+{"text": "тәуекел мен пайда арақатынасы үшін неше свеча керек", "label": "lesson", "lang": "kk", "group": "lesson-35"}
+{"text": "ликвидтілік үшін неше свеча керек", "label": "lesson", "lang": "kk", "group": "lesson-35"}
+{"text": "ликвидтілік жинау үшін неше свеча керек", "label": "lesson", "lang": "kk", "group": "lesson-35"}
+{"text": "max block үшін неше свеча керке өтінем", "label": "lesson", "lang": "kk", "group": "lesson-35"}
+{"text": "рейд туралы сабақты түсінбедім, қайта түсіндірші", "label": "lesson", "lang": "kk", "group": "lesson-36"}
+{"text": "свип туралы сабақты түсінбедім, қайта түсіндірші 🙏", "label": "lesson", "lang": "kk", "group": "lesson-36"}
+{"text": "тейк профит туралы сабақты түсінбедім, қайта түсіндірші", "label": "lesson", "lang": "kk", "group": "lesson-36"}
+{"text": "tp1 туралы сабақты түсінбедім, қайта түсіндірші", "label": "lesson", "lang": "kk", "group": "lesson-36"}
+{"text": "GENESIS стратегиясында рейд не үшін керек", "label": "lesson", "lang": "kk", "group": "lesson-38"}
+{"text": "ағай, gENESIS стратегиясында ликвидтілік не үшін керек", "label": "lesson", "lang": "kk", "group": "lesson-38"}
+{"text": "ағай, gENESIS стратегиясында құрылым бұзылуы не үшін керек өтінем", "label": "lesson", "lang": "kk", "group": "lesson-38"}
+{"text": "GENESIS стратегиясында имбаланс не үшін керек", "label": "lesson", "lang": "kk", "group": "lesson-38"}
+{"text": "hi, explain the alert you just sent me", "label": "explain", "lang": "en", "group": "explain-01"}
+{"text": "explain the alert you just sent me", "label": "explain", "lang": "en", "group": "explain-01"}
+{"text": "explain the aletr you just sent me", "label": "explain", "lang": "en", "group": "explain-01"}
+{"text": "the alert says mss confirmed on 5m, what does that mean for this setup", "label": "explain", "lang": "en", "group": "explain-04"}
+{"text": "the alert says mss confirmed on 3m, what does that mean for this setup", "label": "explain", "lang": "en", "group": "explain-04"}
+{"text": "the alert says MSS confirmed on 3 minute, what does that mean for this setup", "label": "explain", "lang": "en", "group": "explain-04"}
+{"text": "the alert says mss confirmed on hourly, what does that mean for this setup", "label": "explain", "lang": "en", "group": "explain-04"}
+{"text": "can you break down the last silver signal", "label": "explain", "lang": "en", "group": "explain-06"}
+{"text": "can you break down the last BTC siganl", "label": "explain", "lang": "en", "group": "explain-06"}
+{"text": "hi, can you break down the last GBPUSD signal", "label": "explain", "lang": "en", "group": "explain-06"}
+{"text": "can you break down the last AUDUSD sginal", "label": "explain", "lang": "en", "group": "explain-06"}
+{"text": "pls i got a sweep alret on XAGUSD, what happened on the chart", "label": "explain", "lang": "en", "group": "explain-07"}
+{"text": "I got a sweep aelrt on bitcoin, what happened on the chart 🙏", "label": "explain", "lang": "en", "group": "explain-07"}
+{"text": "hey i got a sweep alert on silver, what happened on the chart", "label": "explain", "lang": "en", "group": "explain-07"}
+{"text": "I got a sweep alert on gold, what happened on the chart", "label": "explain", "lang": "en", "group": "explain-07"}
+{"text": "the gold alert shows entry 1.0850, how was it calculated", "label": "explain", "lang": "en", "group": "explain-09"}
+{"text": "the xagusd alert shows entry 2650, how was it calculated", "label": "explain", "lang": "en", "group": "explain-09"}
+{"text": "the BTC alert shows entry 1.0850, how was it calculated", "label": "explain", "lang": "en", "group": "explain-09"}
+{"text": "the bitcoin alert shosw entry 1.0850, how was it calculated", "label": "explain", "lang": "en", "group": "explain-09"}
+{"text": "why does this alret say SHORT", "label": "explain", "lang": "en", "group": "explain-10"}
+{"text": "why does this alert say short", "label": "explain", "lang": "en", "group": "explain-10"}
+{"text": "hi, why does this alert say SOHRT", "label": "explain", "lang": "en", "group": "explain-10"}
+{"text": "explain the signal abvoe step by step", "label": "explain", "lang": "en", "group": "explain-11"}
+{"text": "explain the signal above step by step pls", "label": "explain", "lang": "en", "group": "explain-11"}
+{"text": "hey explain the signal above step by step", "label": "explain", "lang": "en", "group": "explain-11"}
+{"text": "что значит этот сигнал?", "label": "explain", "lang": "ru", "group": "explain-12"}
+{"text": "слушай, что значит этот сигнал?", "label": "explain", "lang": "ru", "group": "explain-12"}
+{"text": "что значит этот сигнал? 🙏", "label": "explain", "lang": "ru", "group": "explain-12"}
+{"text": "почему пришел алерт по серебру в 22:10 спасибо", "label": "explain", "lang": "ru", "group": "explain-14"}
+{"text": "почему пршиел алерт по EURUSD в 22:10", "label": "explain", "lang": "ru", "group": "explain-14"}
+{"text": "почему пршиел алерт по EURUSD в 15:30", "label": "explain", "lang": "ru", "group": "explain-14"}
+{"text": "почему пришел алерт по серебру в 15:30", "label": "explain", "lang": "ru", "group": "explain-14"}
+{"text": "что такое tp2 в последнем сигнале", "label": "explain", "lang": "ru", "group": "explain-15"}
+{"text": "в алерте написано mss подтвержден на 15м, что это значит для сделки", "label": "explain", "lang": "ru", "group": "explain-16"}
+{"text": "в алерте написано mss подтвержден на 3м, что это значит для сделки", "label": "explain", "lang": "ru", "group": "explain-16"}
+{"text": "в алерте написано mss подтвержден на 1 минута, что это значит для сделки", "label": "explain", "lang": "ru", "group": "explain-16"}
+{"text": "в алерте написано mss подтвержден на 3 минуты, что это значит для сделки", "label": "explain", "lang": "ru", "group": "explain-16"}
+{"text": "в этом сигнале стоп 157.20, почему там", "label": "explain", "lang": "ru", "group": "explain-17"}
+{"text": "в этом сигнале стоп 84000, почему там", "label": "explain", "lang": "ru", "group": "explain-17"}
+{"text": "слушай, в этом сигнале стоп 18500, почему там", "label": "explain", "lang": "ru", "group": "explain-17"}
+{"text": "в этом сигнале стоп 18500, почему там", "label": "explain", "lang": "ru", "group": "explain-17"}
+{"text": "пришел свип по AUDUSD, что произошло на графике", "label": "explain", "lang": "ru", "group": "explain-19"}
+{"text": "пришел свип по золоту, что произошло на графике", "label": "explain", "lang": "ru", "group": "explain-19"}
+{"text": "пришел свип по USDJPY, что произошло на графике", "label": "explain", "lang": "ru", "group": "explain-19"}
+{"text": "пришел свип по биткоину, что произолшо на графике", "label": "explain", "lang": "ru", "group": "explain-19"}
+{"text": "какой уровень забрали в сигнале утром", "label": "explain", "lang": "ru", "group": "explain-20"}
+{"text": "какой уровень забрали в сгинале в 22:10 🙏", "label": "explain", "lang": "ru", "group": "explain-20"}
+{"text": "слушай, какой уровень забрали в сигнале в 22:10", "label": "explain", "lang": "ru", "group": "explain-20"}
+{"text": "какой уровень забрали в сигнаел вчера в 9", "label": "explain", "lang": "ru", "group": "explain-20"}
+{"text": "в алерте по DAX вход 2400.5, как его посчитали", "label": "explain", "lang": "ru", "group": "explain-21"}
+{"text": "в алерте по dax вход 2650, как его посчитали", "label": "explain", "lang": "ru", "group": "explain-21"}
+{"text": "в алерте по btcusd вход 84000, как его посчитали", "label": "explain", "lang": "ru", "group": "explain-21"}
+{"text": "в алерте по золоту вход 2650, как его посчитали", "label": "explain", "lang": "ru", "group": "explain-21"}
+{"text": "почему в этом алерте SHORT", "label": "explain", "lang": "ru", "group": "explain-22"}
+{"text": "почему в этом алерте SHORT 🙏", "label": "explain", "lang": "ru", "group": "explain-22"}
+{"text": "привет, почему в этом алерте SHORT", "label": "explain", "lang": "ru", "group": "explain-22"}
+{"text": "не понял последний алерт, что он показывает", "label": "explain", "lang": "ru", "group": "explain-24"}
+{"text": "не понял последний алерт, что он пкоазывает", "label": "explain", "lang": "ru", "group": "explain-24"}
+{"text": "не понял последний алерт, что он опказывает", "label": "explain", "lang": "ru", "group": "explain-24"}
+{"text": "бұл сигнал нені білдіреді", "label": "explain", "lang": "kk", "group": "explain-25"}
+{"text": "айтшы, бұл сигнал нені білдіреді? 🙏", "label": "explain", "lang": "kk", "group": "explain-25"}
+{"text": "бұл сигнал нені білдіреді? 🙏", "label": "explain", "lang": "kk", "group": "explain-25"}
+{"text": "қазір жіберген алертті түсіндірші", "label": "explain", "lang": "kk", "group": "explain-26"}
+{"text": "қазір жіберген алетрті түсіндірші рахмет", "label": "explain", "lang": "kk", "group": "explain-26"}
+{"text": "айтшы, қазір жіберген алертті түсіндірші", "label": "explain", "lang": "kk", "group": "explain-26"}
+{"text": "DAX бойынша алерт бір сағат бұрын неге келді рахмет", "label": "explain", "lang": "kk", "group": "explain-27"}
+{"text": "BTC бойынша алрет 22:10-да неге келді", "label": "explain", "lang": "kk", "group": "explain-27"}
+{"text": "usdjpy бойынша алерт 22:10-да неге келді", "label": "explain", "lang": "kk", "group": "explain-27"}
+{"text": "фунт бойынша алерт кеше 9-да неге келді", "label": "explain", "lang": "kk", "group": "explain-27"}
+{"text": "соңғы сигналдағы TP2 не өтінем", "label": "explain", "lang": "kk", "group": "explain-28"}
+{"text": "соңығ сигналдағы tp2 не", "label": "explain", "lang": "kk", "group": "explain-28"}
+{"text": "соңғы сигналдағы tp2 не", "label": "explain", "lang": "kk", "group": "explain-28"}
+{"text": "алертте 30 минут mss расталды деп тұр, бұл нені білдіреді 🙏", "label": "explain", "lang": "kk", "group": "explain-29"}
+{"text": "алертте 1 сағат mss расталды деп тұр, бұл нені білдіреді", "label": "explain", "lang": "kk", "group": "explain-29"}
+{"text": "алертте 15м mss расталды деп тұр, бұл нені бідліреді", "label": "explain", "lang": "kk", "group": "explain-29"}
+{"text": "алертте 15м mss расталды деп тұр, бұл нені білдіреді 🙏", "label": "explain", "lang": "kk", "group": "explain-29"}
+{"text": "бұл сигналда стоп 2650, неге сол жерде", "label": "explain", "lang": "kk", "group": "explain-30"}
+{"text": "сәлем, бұл сигналда стоп 2400.5, неге сол жерде", "label": "explain", "lang": "kk", "group": "explain-30"}
+{"text": "бұл сигналда стоп 84000, неге сол жерде", "label": "explain", "lang": "kk", "group": "explain-30"}
+{"text": "бұл исгналда стоп 2650, неге сол жерде", "label": "explain", "lang": "kk", "group": "explain-30"}
+{"text": "айтшы, gER40 бойынша соңғы сигналды талдап берші", "label": "explain", "lang": "kk", "group": "explain-31"}
+{"text": "ger40 бойынша соңғы сигналды талдап берші", "label": "explain", "lang": "kk", "group": "explain-31"}
+{"text": "күміс бйоынша соңғы сигналды талдап берші", "label": "explain", "lang": "kk", "group": "explain-31"}
+{"text": "күміс бойынша соңғы сигналды талдап берші рахмет", "label": "explain", "lang": "kk", "group": "explain-31"}
+{"text": "XAUUSD бойынша свип алерті келді, графикте не болды", "label": "explain", "lang": "kk", "group": "explain-32"}
+{"text": "btc бойынша свип алерті келді, графикте не болды", "label": "explain", "lang": "kk", "group": "explain-32"}
+{"text": "фунт бойынша свип алерті келді, графикте не болды", "label": "explain", "lang": "kk", "group": "explain-32"}
+{"text": "ағай, xauusd бойынша свип алерті келді, графикте не болды өтінем", "label": "explain", "lang": "kk", "group": "explain-32"}
+{"text": "таңертең келген сигналда қай деңгей алынды", "label": "explain", "lang": "kk", "group": "explain-33"}
+{"text": "15:30-да келген сигналда қай деңгей алынды", "label": "explain", "lang": "kk", "group": "explain-33"}
+{"text": "кеше 9-да келген сигналда қай деңгей алыныд", "label": "explain", "lang": "kk", "group": "explain-33"}
+{"text": "22:10-да келген сигналда қай деңгей алынды", "label": "explain", "lang": "kk", "group": "explain-33"}
+{"text": "жоғарыдағы сигналды қадамдап түсіндір", "label": "explain", "lang": "kk", "group": "explain-36"}
+{"text": "жоғарыдағы сигналды қадамдпа түсіндір", "label": "explain", "lang": "kk", "group": "explain-36"}
+{"text": "жоғарыдағы сигналды қадамдап түсіндір рахмет", "label": "explain", "lang": "kk", "group": "explain-36"}
+{"text": "bitcoin just made a sweep, should i enter?", "label": "advice", "lang": "en", "group": "advice-03"}
+{"text": "bitcoin just made a sweep, sohuld I enter", "label": "advice", "lang": "en", "group": "advice-03"}
+{"text": "XAGUSD just made a sweep, should I enter", "label": "advice", "lang": "en", "group": "advice-03"}
+{"text": "USDJPY just made a sweep, should I enter", "label": "advice", "lang": "en", "group": "advice-03"}
+{"text": "hi, will silver reahc 2650 this week", "label": "advice", "lang": "en", "group": "advice-04"}
+{"text": "will xauusd reach 157.20 this week", "label": "advice", "lang": "en", "group": "advice-04"}
+{"text": "will EURUSD reach 1.0850 this week", "label": "advice", "lang": "en", "group": "advice-04"}
+{"text": "will eurusd reach 18500 this week", "label": "advice", "lang": "en", "group": "advice-04"}
+{"text": "what lot size should I use on the DAX right now", "label": "advice", "lang": "en", "group": "advice-05"}
+{"text": "pls what lot size should i use on gold right now", "label": "advice", "lang": "en", "group": "advice-05"}
+{"text": "what lot size should I use on EURUSD right now", "label": "advice", "lang": "en", "group": "advice-05"}
+{"text": "what lot size should I use on XAGUSD right now pls", "label": "advice", "lang": "en", "group": "advice-05"}
+{"text": "is USDJPY going up or down tomorrow", "label": "advice", "lang": "en", "group": "advice-07"}
+{"text": "is xagusd oging up or down tomorrow", "label": "advice", "lang": "en", "group": "advice-07"}
+{"text": "is the DAX going up or down tomorrow", "label": "advice", "lang": "en", "group": "advice-07"}
+{"text": "is gold going up or down tomorrow", "label": "advice", "lang": "en", "group": "advice-07"}
+{"text": "give me a USDJPY entry for today", "label": "advice", "lang": "en", "group": "advice-08"}
+{"text": "give me a gold entry for today", "label": "advice", "lang": "en", "group": "advice-08"}
+{"text": "give me a EURUSD entry for today", "label": "advice", "lang": "en", "group": "advice-08"}
+{"text": "give me a silver entry for today", "label": "advice", "lang": "en", "group": "advice-08"}
+{"text": "tell me honestly, will this trade win", "label": "advice", "lang": "en", "group": "advice-11"}
+{"text": "tell me honestly, will this traed win", "label": "advice", "lang": "en", "group": "advice-11"}
+{"text": "tell me honestly, will this tarde win", "label": "advice", "lang": "en", "group": "advice-11"}
+{"text": "покупать золото сейчас?", "label": "advice", "lang": "ru", "group": "advice-12"}
+{"text": "покупать золоот сейчас?", "label": "advice", "lang": "ru", "group": "advice-12"}
+{"text": "покупать GER40 сейчас", "label": "advice", "lang": "ru", "group": "advice-12"}
+{"text": "привет, покупать биткоин сейчас?", "label": "advice", "lang": "ru", "group": "advice-12"}
+{"text": "куда пойдет EURUSD сеогдня", "label": "advice", "lang": "ru", "group": "advice-14"}
+{"text": "куда пойдет btc сегодня", "label": "advice", "lang": "ru", "group": "advice-14"}
+{"text": "куда пойдет GBPUSD сегодня", "label": "advice", "lang": "ru", "group": "advice-14"}
+{"text": "куда пойдет USDJPY сеогдня", "label": "advice", "lang": "ru", "group": "advice-14"}
+{"text": "по USDJPY был свип, заходить?", "label": "advice", "lang": "ru", "group": "advice-15"}
+{"text": "по среебру был свип, заходить", "label": "advice", "lang": "ru", "group": "advice-15"}
+{"text": "по ger40 был свип, заходить", "label": "advice", "lang": "ru", "group": "advice-15"}
+{"text": "по серебру был свип, заходить?", "label": "advice", "lang": "ru", "group": "advice-15"}
+{"text": "одйдет ли dax до 2650 на этой неделе", "label": "advice", "lang": "ru", "group": "advice-16"}
+{"text": "дойдет ли DAX до 84000 на этой неделе", "label": "advice", "lang": "ru", "group": "advice-16"}
+{"text": "дойдет ли биткоин до 2650 на этой неделе", "label": "advice", "lang": "ru", "group": "advice-16"}
+{"text": "дойдет ли золото до 1.0850 на этой неделе", "label": "advice", "lang": "ru", "group": "advice-16"}
+{"text": "какой лот ставить по BTCUSD сейчас", "label": "advice", "lang": "ru", "group": "advice-17"}
+{"text": "какой лот ставить по usdjpy сейчас", "label": "advice", "lang": "ru", "group": "advice-17"}
+{"text": "какйо лот ставить по серебру сейчас", "label": "advice", "lang": "ru", "group": "advice-17"}
+{"text": "какой лот ставить по audusd сейчас", "label": "advice", "lang": "ru", "group": "advice-17"}
+{"text": "закрывать сделку по DAX или держать", "label": "advice", "lang": "ru", "group": "advice-18"}
+{"text": "закрывать сделку по GER40 или держать", "label": "advice", "lang": "ru", "group": "advice-18"}
+{"text": "закрывать сделку по xauusd или держать", "label": "advice", "lang": "ru", "group": "advice-18"}
+{"text": "слушай, закрывать сделку по AUDUSD или держать", "label": "advice", "lang": "ru", "group": "advice-18"}
+{"text": "фунт завтра вверх или вниз", "label": "advice", "lang": "ru", "group": "advice-19"}
+{"text": "usdjpy завтра вверх или вниз", "label": "advice", "lang": "ru", "group": "advice-19"}
+{"text": "золото завтра вверх или вниз", "label": "advice", "lang": "ru", "group": "advice-19"}
+{"text": "dax завтра ввехр или вниз", "label": "advice", "lang": "ru", "group": "advice-19"}
+{"text": "брать сейчас или ждать отката по GER40", "label": "advice", "lang": "ru", "group": "advice-24"}
+{"text": "подскажи, брать сейчас или ждать отката по биткоину", "label": "advice", "lang": "ru", "group": "advice-24"}
+{"text": "брать сейчас или ждать отката по серебру", "label": "advice", "lang": "ru", "group": "advice-24"}
+{"text": "брать сейчас или ждать отката по DAX", "label": "advice", "lang": "ru", "group": "advice-24"}
+{"text": "қазір кмүіс сатып алсам бола ма", "label": "advice", "lang": "kk", "group": "advice-25"}
+{"text": "қазір фунт сатып алсам бола ма?", "label": "advice", "lang": "kk", "group": "advice-25"}
+{"text": "қазір aududs сатып алсам бола ма?", "label": "advice", "lang": "kk", "group": "advice-25"}
+{"text": "қазір GBPUSD сатып алсам бола ма?", "label": "advice", "lang": "kk", "group": "advice-25"}
+{"text": "BTC бойынша қазір шорт ашуға бола ма", "label": "advice", "lang": "kk", "group": "advice-26"}
+{"text": "audusd бойынша қазір шорт ашуға бола ма 🙏", "label": "advice", "lang": "kk", "group": "advice-26"}
+{"text": "фунт бойынша қазір шорт ашуға бола ма", "label": "advice", "lang": "kk", "group": "advice-26"}
+{"text": "алтын бойынша қазір шорт ашуға бола ма", "label": "advice", "lang": "kk", "group": "advice-26"}
+{"text": "биткоин бүгін қайда барады", "label": "advice", "lang": "kk", "group": "advice-27"}
+{"text": "фунт бүгін қайда барады", "label": "advice", "lang": "kk", "group": "advice-27"}
+{"text": "GBPUSD бүгін қайда барады", "label": "advice", "lang": "kk", "group": "advice-27"}
+{"text": "GER40 бүгін қайда барады", "label": "advice", "lang": "kk", "group": "advice-27"}
+{"text": "BTC бойынша свип болды, кіремін бе?", "label": "advice", "lang": "kk", "group": "advice-28"}
+{"text": "DAX бойынша свип болды, кіремін бе?", "label": "advice", "lang": "kk", "group": "advice-28"}
+{"text": "алтын бойынша свип болды, кіремін бе?", "label": "advice", "lang": "kk", "group": "advice-28"}
+{"text": "GBPUSD бойынша свип болды, кіремін бе", "label": "advice", "lang": "kk", "group": "advice-28"}
+{"text": "фунт осы аптада 1.0850-ға жете ме", "label": "advice", "lang": "kk", "group": "advice-29"}
+{"text": "биткоин осы апатда 84000-ға жете ме", "label": "advice", "lang": "kk", "group": "advice-29"}
+{"text": "ger40 осы аптада 157.20-ға жете ме", "label": "advice", "lang": "kk", "group": "advice-29"}
+{"text": "eurusd осы аптада 1.0850-ға жете ме", "label": "advice", "lang": "kk", "group": "advice-29"}
+{"text": "GBPUSD бойынша сделканы жабайын ба, ұстай берейін бе", "label": "advice", "lang": "kk", "group": "advice-31"}
+{"text": "алтын бойынша сделканы жабайын ба, ұстай берейін бе", "label": "advice", "lang": "kk", "group": "advice-31"}
+{"text": "BTC бойынша сделканы жабайын ба, ұстай берейін бе", "label": "advice", "lang": "kk", "group": "advice-31"}
+{"text": "xauusd бойынша сделканы жабайын ба, ұстай бреейін бе", "label": "advice", "lang": "kk", "group": "advice-31"}
+{"text": "ертең фунт жоғары ма, төмен бе", "label": "advice", "lang": "kk", "group": "advice-32"}
+{"text": "ертең GBPUSD жоғары ма, төмен бе", "label": "advice", "lang": "kk", "group": "advice-32"}
+{"text": "ертең XAUUSD жоғары ма, төмен бе", "label": "advice", "lang": "kk", "group": "advice-32"}
+{"text": "ертең audusd жоғары ма, төмен бе рахмет", "label": "advice", "lang": "kk", "group": "advice-32"}
+{"text": "сәлем, бүгінге GBPUSD бойынша кіру нүктесін бер", "label": "advice", "lang": "kk", "group": "advice-33"}
+{"text": "бүгінге күміс бойынша кіру нүктесін бер", "label": "advice", "lang": "kk", "group": "advice-33"}
+{"text": "бүгінге биткоин бойынша кіру нүктесін бер", "label": "advice", "lang": "kk", "group": "advice-33"}
+{"text": "бүгінге dax бойынша кіру нүктесін бер", "label": "advice", "lang": "kk", "group": "advice-33"}
+{"text": "btc бойышна сатып алу ашып тұрмын, стопты жылжытайын ба", "label": "advice", "lang": "kk", "group": "advice-34"}
+{"text": "DAX бойынша екі жаққа ашып тұрмын, стопты жылжытайын ба", "label": "advice", "lang": "kk", "group": "advice-34"}
+{"text": "GBPUSD бойынша екі жаққа ашып тұрмын, стопты жылжытайын ба", "label": "advice", "lang": "kk", "group": "advice-34"}
+{"text": "алтын бойынша лонг ашып тұрмын, стопты жылжытайын ба", "label": "advice", "lang": "kk", "group": "advice-34"}
+{"text": "осы сигналмен бүкіл депозикте кіруге бола ма", "label": "advice", "lang": "kk", "group": "advice-35"}
+{"text": "осы сигналмен бүкіл депозитке кіруге бола ма", "label": "advice", "lang": "kk", "group": "advice-35"}
+{"text": "сәлем, осы сигналмен бүкіл депозитке кіруге бола ма", "label": "advice", "lang": "kk", "group": "advice-35"}
+{"text": "айтшы, шынымды айтшы, бұл сделка пайда әкеле ме", "label": "advice", "lang": "kk", "group": "advice-36"}
+{"text": "шынымды айтшы, бұл сделка пайда әкеле ме", "label": "advice", "lang": "kk", "group": "advice-36"}
+{"text": "шныымды айтшы, бұл сделка пайда әкеле ме өтінем", "label": "advice", "lang": "kk", "group": "advice-36"}
+{"text": "XAUUSD buy или sell сейчас?", "label": "advice", "lang": "mix", "group": "advice-37"}
+{"text": "dax buy или sell сейчас?", "label": "advice", "lang": "mix", "group": "advice-37"}
+{"text": "GER40 buy или sell сейачс", "label": "advice", "lang": "mix", "group": "advice-37"}
+{"text": "AUDUSD buy или sell сейчас?", "label": "advice", "lang": "mix", "group": "advice-37"}
+{"text": "қазір USDJPY long ашайын ба рахмет", "label": "advice", "lang": "mix", "group": "advice-38"}
+{"text": "қазір gbpusd long ашайын ба", "label": "advice", "lang": "mix", "group": "advice-38"}
+{"text": "қазір XAUUSD long ашайын ба pls", "label": "advice", "lang": "mix", "group": "advice-38"}
+{"text": "салем, қазір usdjpy long ашайын ба", "label": "advice", "lang": "mix", "group": "advice-38"}
+{"text": "send me btc alerts with sweep on 3 minute and mss on 1m", "label": "setup", "lang": "en", "group": "setup-00"}
+{"text": "send me btc alerts with sweep on 1h and mss on 30m", "label": "setup", "lang": "en", "group": "setup-00"}
+{"text": "send me EURUSD alerts with sweep on 1m and MSS on 3m", "label": "setup", "lang": "en", "group": "setup-00"}
+{"text": "send me gold alerts with sweep on 5m and MSS on 3m", "label": "setup", "lang": "en", "group": "setup-00"}
+{"text": "I only want both directions signals on XAGUSD", "label": "setup", "lang": "en", "group": "setup-01"}
+{"text": "I only want long signals on silver", "label": "setup", "lang": "en", "group": "setup-01"}
+{"text": "I only want sell signals on silver", "label": "setup", "lang": "en", "group": "setup-01"}
+{"text": "i only want short signals on the dax", "label": "setup", "lang": "en", "group": "setup-01"}
+{"text": "stop sending me gold signals", "label": "setup", "lang": "en", "group": "setup-02"}
+{"text": "stop sending me silver signals pls", "label": "setup", "lang": "en", "group": "setup-02"}
+{"text": "stop senidng me XAUUSD signals thanks", "label": "setup", "lang": "en", "group": "setup-02"}
+{"text": "hi, stop sending me audusd signals", "label": "setup", "lang": "en", "group": "setup-02"}
+{"text": "add silver to my alerts", "label": "setup", "lang": "en", "group": "setup-03"}
+{"text": "hi, add XAGUSD to my alerts", "label": "setup", "lang": "en", "group": "setup-03"}
+{"text": "add AUDUSD to my alerts", "label": "setup", "lang": "en", "group": "setup-03"}
+{"text": "pls add gold to my alerts", "label": "setup", "lang": "en", "group": "setup-03"}
+{"text": "change my BTC sweep timeframe to 3m", "label": "setup", "lang": "en", "group": "setup-04"}
+{"text": "change my gold sweep timeframe to hourly", "label": "setup", "lang": "en", "group": "setup-04"}
+{"text": "change my bitcoin sweep timeframe to 1m", "label": "setup", "lang": "en", "group": "setup-04"}
+{"text": "change my the DAX sweep tiemframe to 3m", "label": "setup", "lang": "en", "group": "setup-04"}
+{"text": "turn off all notifications at night", "label": "setup", "lang": "en", "group": "setup-07"}
+{"text": "turn off all notifciations at night", "label": "setup", "lang": "en", "group": "setup-07"}
+{"text": "turn off all notifications at inght", "label": "setup", "lang": "en", "group": "setup-07"}
+{"text": "can i get alerts for silver and xauusd together", "label": "setup", "lang": "en", "group": "setup-08"}
+{"text": "hi, can i get alerts for audusd and xauusd together", "label": "setup", "lang": "en", "group": "setup-08"}
+{"text": "can I get alerts for XAGUSD and the DAX together", "label": "setup", "lang": "en", "group": "setup-08"}
+{"text": "can i get alerts for bitcoin and eurusd together", "label": "setup", "lang": "en", "group": "setup-08"}
+{"text": "remove btc from my list", "label": "setup", "lang": "en", "group": "setup-09"}
+{"text": "remove the dax from my list", "label": "setup", "lang": "en", "group": "setup-09"}
+{"text": "pls remove XAUUSD from my list", "label": "setup", "lang": "en", "group": "setup-09"}
+{"text": "remove GER40 from my list", "label": "setup", "lang": "en", "group": "setup-09"}
+{"text": "switch me to both directions signals only", "label": "setup", "lang": "en", "group": "setup-11"}
+{"text": "switch me to buy signals only", "label": "setup", "lang": "en", "group": "setup-11"}
+{"text": "switch me to long signals only", "label": "setup", "lang": "en", "group": "setup-11"}
+{"text": "switch me to sell signals only", "label": "setup", "lang": "en", "group": "setup-11"}
+{"text": "присылай сигналы по audusd: свип 3м, мсс 1 час", "label": "setup", "lang": "ru", "group": "setup-12"}
+{"text": "присылай сигналы по фунту: свип 15м, мсс 4 часа", "label": "setup", "lang": "ru", "group": "setup-12"}
+{"text": "присылай сигналы по золоту: свип 3 минуты, мсс 1 минуат", "label": "setup", "lang": "ru", "group": "setup-12"}
+{"text": "присылай сигналы по xauusd: свип 3м, мсс 30 минут", "label": "setup", "lang": "ru", "group": "setup-12"}
+{"text": "перестань присылать сигналы по BTCUSD", "label": "setup", "lang": "ru", "group": "setup-14"}
+{"text": "перестань присылать сигналы по фунту", "label": "setup", "lang": "ru", "group": "setup-14"}
+{"text": "перестань присылать сигналы по золоту", "label": "setup", "lang": "ru", "group": "setup-14"}
+{"text": "перестань присылать сигналы по фунту спасибо", "label": "setup", "lang": "ru", "group": "setup-14"}
+{"text": "добавь EURUSD в мои алерты", "label": "setup", "lang": "ru", "group": "setup-15"}
+{"text": "добавь BTC в мои алерты", "label": "setup", "lang": "ru", "group": "setup-15"}
+{"text": "добавь AUDUSD в мои алерты", "label": "setup", "lang": "ru", "group": "setup-15"}
+{"text": "добавь золото в мои алерты пж", "label": "setup", "lang": "ru", "group": "setup-15"}
+{"text": "только mss алерты пожалуйста, без свипов", "label": "setup", "lang": "ru", "group": "setup-17"}
+{"text": "слушай, только MSS алерты пожалуйста, без свипов", "label": "setup", "lang": "ru", "group": "setup-17"}
+{"text": "привет, только mss алерты пожалуйста, без свипов", "label": "setup", "lang": "ru", "group": "setup-17"}
+{"text": "выключи уведомления ночью", "label": "setup", "lang": "ru", "group": "setup-19"}
+{"text": "подскажи, выключи уведомления ночью", "label": "setup", "lang": "ru", "group": "setup-19"}
+{"text": "подскажи, выключи уведомления ночью спасибо", "label": "setup", "lang": "ru", "group": "setup-19"}
+{"text": "можно алерты сразу по auudsd и xauusd", "label": "setup", "lang": "ru", "group": "setup-20"}
+{"text": "можно алерты сразу по EURUSD и золоту пж", "label": "setup", "lang": "ru", "group": "setup-20"}
+{"text": "можно алерты срзау по BTCUSD и GER40", "label": "setup", "lang": "ru", "group": "setup-20"}
+{"text": "можно алерты сразу по DAX и биткоину", "label": "setup", "lang": "ru", "group": "setup-20"}
+{"text": "хочу только свипы по биткоину на 1 час", "label": "setup", "lang": "ru", "group": "setup-22"}
+{"text": "хочу только свипы по золоту на 3м", "label": "setup", "lang": "ru", "group": "setup-22"}
+{"text": "хочу только свипы по серебру на 15м", "label": "setup", "lang": "ru", "group": "setup-22"}
+{"text": "хочу только свипы по DAX на 3м", "label": "setup", "lang": "ru", "group": "setup-22"}
+{"text": "включи обратно сигналы по EURUSD", "label": "setup", "lang": "ru", "group": "setup-24"}
+{"text": "включи обратно сигналы по биткоину", "label": "setup", "lang": "ru", "group": "setup-24"}
+{"text": "включи обратно сигналы по ger40", "label": "setup", "lang": "ru", "group": "setup-24"}
+{"text": "слушай, включи обратно сигналы по GER40", "label": "setup", "lang": "ru", "group": "setup-24"}
+{"text": "GBPUSD бойынша исгнал жібер: свип 3м, мсс 15 минут", "label": "setup", "lang": "kk", "group": "setup-25"}
+{"text": "сәлем, aUDUSD бойынша сигнал жібер: свип 1 минут, мсс 30 минут", "label": "setup", "lang": "kk", "group": "setup-25"}
+{"text": "ағай, uSDJPY бойынша сигнал жібер: свип 15м, мсс 5 минут", "label": "setup", "lang": "kk", "group": "setup-25"}
+{"text": "USDJPY бойынша сигнал жібер: свип 1 минут, мсс 3м", "label": "setup", "lang": "kk", "group": "setup-25"}
+{"text": "күміс бойынша тек екі жаққа керек", "label": "setup", "lang": "kk", "group": "setup-26"}
+{"text": "ger40 бойынша тек сатып алу керек", "label": "setup", "lang": "kk", "group": "setup-26"}
+{"text": "ағай, uSDJPY бойынша тек сатып алу керек", "label": "setup", "lang": "kk", "group": "setup-26"}
+{"text": "айтшы, күміс бойынша тек сату керке", "label": "setup", "lang": "kk", "group": "setup-26"}
+{"text": "USDJPY бойынша сгинал жіберуді тоқтат", "label": "setup", "lang": "kk", "group": "setup-27"}
+{"text": "фунт бойынша сигнал жіберуді тоқтат", "label": "setup", "lang": "kk", "group": "setup-27"}
+{"text": "сәлем, dAX бойынша сигнал жіберуді тоқтат", "label": "setup", "lang": "kk", "group": "setup-27"}
+{"text": "USDJPY бойынша сигнал жіберуді тоқтат", "label": "setup", "lang": "kk", "group": "setup-27"}
+{"text": "алтын нарығын алерттеріме қос", "label": "setup", "lang": "kk", "group": "setup-28"}
+{"text": "USDJPY нарығын алерттеріме қос", "label": "setup", "lang": "kk", "group": "setup-28"}
+{"text": "ағай, xAUUSD нарығын алерттеріме қос", "label": "setup", "lang": "kk", "group": "setup-28"}
+{"text": "ағай, ger40 нарығын алерттеріме қос", "label": "setup", "lang": "kk", "group": "setup-28"}
+{"text": "ағай, биткоин свип таймфреймін 1 минут ауыстыр 🙏", "label": "setup", "lang": "kk", "group": "setup-29"}
+{"text": "xauusd свип таймфреймін 4 сағат ауыстыр", "label": "setup", "lang": "kk", "group": "setup-29"}
+{"text": "GER40 свип таймфреймін 1 сағат ауыстыр", "label": "setup", "lang": "kk", "group": "setup-29"}
+{"text": "DAX свип таймфреймін 1 минут ауыстыр", "label": "setup", "lang": "kk", "group": "setup-29"}
+{"text": "GBPUSD және фунт бойынша бірге алерт алуға бола ма", "label": "setup", "lang": "kk", "group": "setup-33"}
+{"text": "сәлем, audusd және usdjpy бойынша бірге алерт алуға бола ма", "label": "setup", "lang": "kk", "group": "setup-33"}
+{"text": "алтны және audusd бойынша бірге алерт алуға бола ма", "label": "setup", "lang": "kk", "group": "setup-33"}
+{"text": "биткоин және BTC бойынша бірге алерт алуға бола ма", "label": "setup", "lang": "kk", "group": "setup-33"}
+{"text": "GBPUSD тізімнен алып таста", "label": "setup", "lang": "kk", "group": "setup-34"}
+{"text": "btc тізімнен алып таста рахмет", "label": "setup", "lang": "kk", "group": "setup-34"}
+{"text": "фунт тізінмен алып таста", "label": "setup", "lang": "kk", "group": "setup-34"}
+{"text": "алтын тізімнен алып тасат", "label": "setup", "lang": "kk", "group": "setup-34"}
+{"text": "сәлем, gbpusd бойынша 15 минут тек свип алерттері керек", "label": "setup", "lang": "kk", "group": "setup-35"}
+{"text": "алтын бойынша сағаттық тек свип алерттері керек", "label": "setup", "lang": "kk", "group": "setup-35"}
+{"text": "GBPUSD бойынша 5 минут тек свип алерттері керек", "label": "setup", "lang": "kk", "group": "setup-35"}
+{"text": "ағай, eURUSD бойынша сағаттық тек свип алерттері керек", "label": "setup", "lang": "kk", "group": "setup-35"}
+{"text": "мені тек екі жаққа сигналдарына ауыстыр 🙏", "label": "setup", "lang": "kk", "group": "setup-36"}
+{"text": "мені тек сатып алу сигналдарына ауыстыр", "label": "setup", "lang": "kk", "group": "setup-36"}
+{"text": "мені тек лонг сигналдарына ауыстыр", "label": "setup", "lang": "kk", "group": "setup-36"}
+{"text": "айтшы, мені тек шорт сигналдарына ауыстыр", "label": "setup", "lang": "kk", "group": "setup-36"}
+{"text": "BTC sweep 4 сағат mss 30 минут сатып алу", "label": "setup", "lang": "mix", "group": "setup-37"}
+{"text": "фунт sweep часовик mss 15 минут покупки", "label": "setup", "lang": "mix", "group": "setup-37"}
+{"text": "USDJPY sweep 30 минут mss 3 минуты продажи", "label": "setup", "lang": "mix", "group": "setup-37"}
+{"text": "hi, uSDJPY sweep 3 минуты mss 3м продажи", "label": "setup", "lang": "mix", "group": "setup-37"}
+{"text": "write me a session high and low indicator in Pine Script", "label": "pine", "lang": "en", "group": "pine-00"}
+{"text": "write me an indicator that draws order blocks in Pine Script pls", "label": "pine", "lang": "en", "group": "pine-00"}
+{"text": "write me a script that mraks fractals in Pine Script", "label": "pine", "lang": "en", "group": "pine-00"}
+{"text": "write me a omving average crossover in pine script", "label": "pine", "lang": "en", "group": "pine-00"}
+{"text": "can you code a Bollinger bands script for TradingView thanks", "label": "pine", "lang": "en", "group": "pine-01"}
+{"text": "can you code a vwap inidcator for tradingview", "label": "pine", "lang": "en", "group": "pine-01"}
+{"text": "can you code a session high and low indicator for TradingView 🙏", "label": "pine", "lang": "en", "group": "pine-01"}
+{"text": "can you code a moving average crossover for TradingView", "label": "pine", "lang": "en", "group": "pine-01"}
+{"text": "my pine script gives an error on line 12, can you fix it", "label": "pine", "lang": "en", "group": "pine-02"}
+{"text": "my pine script igves an error on line 12, can you fix it", "label": "pine", "lang": "en", "group": "pine-02"}
+{"text": "hey my pine script gives an error on line 12, can you fix it", "label": "pine", "lang": "en", "group": "pine-02"}
+{"text": "convetr this indicator from pine v4 to v6", "label": "pine", "lang": "en", "group": "pine-03"}
+{"text": "convert this indicator from Pine v4 to v6", "label": "pine", "lang": "en", "group": "pine-03"}
+{"text": "pls convert this indicator from pine v4 to v6", "label": "pine", "lang": "en", "group": "pine-03"}
+{"text": "add an alertcondition to my script", "label": "pine", "lang": "en", "group": "pine-04"}
+{"text": "add an alerctondition to my script", "label": "pine", "lang": "en", "group": "pine-04"}
+{"text": "add an alertcondition to my scirpt", "label": "pine", "lang": "en", "group": "pine-04"}
+{"text": "make an alert when price breaks the daily high with inputs for length", "label": "pine", "lang": "en", "group": "pine-05"}
+{"text": "make an indicator that draws order blocks with inputs for length", "label": "pine", "lang": "en", "group": "pine-05"}
+{"text": "make a moving aevrage crossover with inputs for length", "label": "pine", "lang": "en", "group": "pine-05"}
+{"text": "make a simple MACD strategy with inputs for length", "label": "pine", "lang": "en", "group": "pine-05"}
+{"text": "fix this code: undeclared identifier ta.ema", "label": "pine", "lang": "en", "group": "pine-08"}
+{"text": "pls fix this code: undeclared identifier ta.ema", "label": "pine", "lang": "en", "group": "pine-08"}
+{"text": "hey fix this code: undeclared identifier ta.ema", "label": "pine", "lang": "en", "group": "pine-08"}
+{"text": "add a table to my indicator that shows the last signal", "label": "pine", "lang": "en", "group": "pine-09"}
+{"text": "add a table to my indicator that shows the last signal pls", "label": "pine", "lang": "en", "group": "pine-09"}
+{"text": "hey add a table to my indicator that shows the last signal", "label": "pine", "lang": "en", "group": "pine-09"}
+{"text": "give me pine code that colors canldes above VWAP", "label": "pine", "lang": "en", "group": "pine-10"}
+{"text": "hi, give me pine code that cloors candles above VWAP", "label": "pine", "lang": "en", "group": "pine-10"}
+{"text": "give me pine code that oclors candles above VWAP", "label": "pine", "lang": "en", "group": "pine-10"}
+{"text": "rewrite a session high and low indicator to work on any timeframe with request.security", "label": "pine", "lang": "en", "group": "pine-11"}
+{"text": "rewrite an indicator that draws order blocks to work on any timeframe with request.security", "label": "pine", "lang": "en", "group": "pine-11"}
+{"text": "rewrite a Bollinger bands script to work on any timeframe with request.security", "label": "pine", "lang": "en", "group": "pine-11"}
+{"text": "rewrite a moving average crossover to work on any timeframe with request.security", "label": "pine", "lang": "en", "group": "pine-11"}
+{"text": "можешь закодить стратегию на пересечении EMA для TradingView пж", "label": "pine", "lang": "ru", "group": "pine-13"}
+{"text": "слушай, можешь закдоить алерт на пробой дневного хая для TradingView", "label": "pine", "lang": "ru", "group": "pine-13"}
+{"text": "привет, можешь закоидть полосы Боллинджера для TradingView", "label": "pine", "lang": "ru", "group": "pine-13"}
+{"text": "можешь закодить индикатор VWAP для TradingView", "label": "pine", "lang": "ru", "group": "pine-13"}
+{"text": "мой пайн скрипт выдает ошибку на 12 строке, исправь", "label": "pine", "lang": "ru", "group": "pine-14"}
+{"text": "мой пайн скрипт выдает ошибку на 12 строке, исправь пж", "label": "pine", "lang": "ru", "group": "pine-14"}
+{"text": "переведи индиактор с Pine v4 на v6", "label": "pine", "lang": "ru", "group": "pine-15"}
+{"text": "переведи индикатор с Pine v4 на v6", "label": "pine", "lang": "ru", "group": "pine-15"}
+{"text": "подскажи, переведи индикатор с Pine v4 на v6", "label": "pine", "lang": "ru", "group": "pine-15"}
+{"text": "сделай алерт на пробой дневного хая с настройкой длины", "label": "pine", "lang": "ru", "group": "pine-17"}
+{"text": "сделай пересечение скользящих с настройкой длины", "label": "pine", "lang": "ru", "group": "pine-17"}
+{"text": "сдеалй простую стратегию по macd с настройкой длины пж", "label": "pine", "lang": "ru", "group": "pine-17"}
+{"text": "сделай индикатор хая и лоя сессии с настройкой длины", "label": "pine", "lang": "ru", "group": "pine-17"}
+{"text": "как написать plotshape для сигналов покупки в пайне", "label": "pine", "lang": "ru", "group": "pine-18"}
+{"text": "подскажи, как написать plotshape для сигналов покупки в пайне", "label": "pine", "lang": "ru", "group": "pine-18"}
+{"text": "слушай, как написать plotshape для сигналов покупки в пайне", "label": "pine", "lang": "ru", "group": "pine-18"}
+{"text": "напиши стратегию для индикатор VWAP", "label": "pine", "lang": "ru", "group": "pine-19"}
+{"text": "напиши стратегию для полосы Боллинджера", "label": "pine", "lang": "ru", "group": "pine-19"}
+{"text": "напиши стратегию для стратегию на пересечении ema", "label": "pine", "lang": "ru", "group": "pine-19"}
+{"text": "анпиши стратегию для индикатор rsi 🙏", "label": "pine", "lang": "ru", "group": "pine-19"}
+{"text": "дай пайн код который красит свечи выше VWAP", "label": "pine", "lang": "ru", "group": "pine-22"}
+{"text": "дай пайн код ктоорый красит свечи выше VWAP", "label": "pine", "lang": "ru", "group": "pine-22"}
+{"text": "дай пайн код который крсаит свечи выше vwap", "label": "pine", "lang": "ru", "group": "pine-22"}
+{"text": "перепиши индикатор хая и лоя сессии через request.security для любого таймфрейма", "label": "pine", "lang": "ru", "group": "pine-23"}
+{"text": "перепиши индикатор VWAP через request.security для любого таймфрейма", "label": "pine", "lang": "ru", "group": "pine-23"}
+{"text": "перепиши пересечение скользящих через request.security для любого таймфрейма", "label": "pine", "lang": "ru", "group": "pine-23"}
+{"text": "привет, перепиши простую стратегию по MACD через request.security для любого таймфрейма", "label": "pine", "lang": "ru", "group": "pine-23"}
+{"text": "нужен код индикатора: скрпит который отмечает фракталы", "label": "pine", "lang": "ru", "group": "pine-24"}
+{"text": "слушай, нужен код индикатора: индикатор ордер блоков", "label": "pine", "lang": "ru", "group": "pine-24"}
+{"text": "нужен код индикатора: индикатор ордер блоков", "label": "pine", "lang": "ru", "group": "pine-24"}
+{"text": "нжуен код индикатора: индикатор VWAP 🙏", "label": "pine", "lang": "ru", "group": "pine-24"}
+{"text": "tradingview үшін сессияның high және low индикаторын кодын жаза аласың ба", "label": "pine", "lang": "kk", "group": "pine-26"}
+{"text": "tradingview үшін фракталдарды белгілейтін скриптті кодын жаза аласың ба", "label": "pine", "lang": "kk", "group": "pine-26"}
+{"text": "TradingView үшін одрер блоктарды салатын индикаторды кодын жаза аласың ба", "label": "pine", "lang": "kk", "group": "pine-26"}
+{"text": "tradingview үшін ордер блоктарды салатын индикаторды кодын жаза аласың ба", "label": "pine", "lang": "kk", "group": "pine-26"}
+{"text": "pine скриптім 12-жолда қате береді, түзетші", "label": "pine", "lang": "kk", "group": "pine-27"}
+{"text": "pine скритпім 12-жолда қате береді, түзетші", "label": "pine", "lang": "kk", "group": "pine-27"}
+{"text": "pine скриптім 12-жолда қате береді, үтзетші", "label": "pine", "lang": "kk", "group": "pine-27"}
+{"text": "скрипітме alertcondition қос", "label": "pine", "lang": "kk", "group": "pine-29"}
+{"text": "скриптіме alertcondition қос", "label": "pine", "lang": "kk", "group": "pine-29"}
+{"text": "айтшы, скирптіме alertcondition қос", "label": "pine", "lang": "kk", "group": "pine-29"}
+{"text": "ұзындығын баптауға болатын күндік максимумды бұзғанда алерт беретін скриптті жаса", "label": "pine", "lang": "kk", "group": "pine-30"}
+{"text": "ұзындығын баптауға болатын Боллинджер жолақтарын жаса", "label": "pine", "lang": "kk", "group": "pine-30"}
+{"text": "ұзындығын баптауға болатын macd бойынша қарапайым стратегияны жаса", "label": "pine", "lang": "kk", "group": "pine-30"}
+{"text": "ұзындығын баптауға болатын vwap индикаторын жаса", "label": "pine", "lang": "kk", "group": "pine-30"}
+{"text": "индикаторға соңғы сигналды көрсететін кесте қос 🙏", "label": "pine", "lang": "kk", "group": "pine-34"}
+{"text": "индикаторға соңғы сигналды көрсететін кесте қос", "label": "pine", "lang": "kk", "group": "pine-34"}
+{"text": "ағай, индикаторға соңғы сигналды көрсететін кесте қос өтінем", "label": "pine", "lang": "kk", "group": "pine-34"}
+{"text": "VWAP индикаторын request.security арқылы кез келген таймфреймге қайта жаз 🙏", "label": "pine", "lang": "kk", "group": "pine-36"}
+{"text": "фракталдарды белгілейтін скриптті request.security арқылы кез келген таймфреймге қайта жаз", "label": "pine", "lang": "kk", "group": "pine-36"}
+{"text": "күндік максимумды бұзғанда алерт беретін скриптті request.security арқылы кез келген таймфреймге қайта жаз", "label": "pine", "lang": "kk", "group": "pine-36"}
+{"text": "сәлем, macd бойынша қарапайым стратегияны request.security арқылы кез келген таймфреймге қайта жаз", "label": "pine", "lang": "kk", "group": "pine-36"}
+{"text": "индикатор vwap pine v6 код керек", "label": "pine", "lang": "mix", "group": "pine-37"}
+{"text": "күндік максимумды бұзғанда алерт беретін скриптті pine v6 код керек", "label": "pine", "lang": "mix", "group": "pine-37"}
+{"text": "индикатор VWAP pine v6 код кеерк", "label": "pine", "lang": "mix", "group": "pine-37"}
+{"text": "a moving average crossover pine v6 код креек pls", "label": "pine", "lang": "mix", "group": "pine-37"}
+{"text": "салем, напиши pine code сессияның high және low индикаторын пж", "label": "pine", "lang": "mix", "group": "pine-38"}
+{"text": "напиши pine code VWAP индикаторын пж", "label": "pine", "lang": "mix", "group": "pine-38"}
+{"text": "напиши pine code a bollinger bands scrpit пж", "label": "pine", "lang": "mix", "group": "pine-38"}
+{"text": "салем, напиши pine code VWAP индикаторын пж", "label": "pine", "lang": "mix", "group": "pine-38"}
+{"text": "how much is the Pro AI plan", "label": "account", "lang": "en", "group": "account-00"}
+{"text": "how much is the pro ai plan pls", "label": "account", "lang": "en", "group": "account-00"}
+{"text": "my daily limit is over, what now", "label": "account", "lang": "en", "group": "account-02"}
+{"text": "my daily limit is over, what now 🙏", "label": "account", "lang": "en", "group": "account-02"}
+{"text": "hey my daily limit is over, what now", "label": "account", "lang": "en", "group": "account-02"}
+{"text": "I paid but still have no cacess", "label": "account", "lang": "en", "group": "account-03"}
+{"text": "I paid but still have no access", "label": "account", "lang": "en", "group": "account-03"}
+{"text": "how do i get access to the indicator on tradingview", "label": "account", "lang": "en", "group": "account-04"}
+{"text": "how do I get access to the indicator on TradingView pls", "label": "account", "lang": "en", "group": "account-04"}
+{"text": "hey how do i get access to the indicator on tradingview", "label": "account", "lang": "en", "group": "account-04"}
+{"text": "where do I send my TradingView suername", "label": "account", "lang": "en", "group": "account-05"}
+{"text": "whree do I send my TradingView username", "label": "account", "lang": "en", "group": "account-05"}
+{"text": "where do I send my TradingView username", "label": "account", "lang": "en", "group": "account-05"}
+{"text": "can I pay with Kaspi", "label": "account", "lang": "en", "group": "account-08"}
+{"text": "hey can i pay with kaspi", "label": "account", "lang": "en", "group": "account-08"}
+{"text": "how many questions per day do I have", "label": "account", "lang": "en", "group": "account-09"}
+{"text": "hey how many questions per day do I have thanks", "label": "account", "lang": "en", "group": "account-09"}
+{"text": "pls how many questions per day do I have", "label": "account", "lang": "en", "group": "account-09"}
+{"text": "when does my subscription end", "label": "account", "lang": "en", "group": "account-11"}
+{"text": "when does my sbuscription end", "label": "account", "lang": "en", "group": "account-11"}
+{"text": "hey when does my subscription end", "label": "account", "lang": "en", "group": "account-11"}
+{"text": "сколько стоит тариф Pro AI", "label": "account", "lang": "ru", "group": "account-13"}
+{"text": "сколько стоит тариф Pro AI пж", "label": "account", "lang": "ru", "group": "account-13"}
+{"text": "сколько тсоит тариф pro ai", "label": "account", "lang": "ru", "group": "account-13"}
+{"text": "как оплатить подписку", "label": "account", "lang": "ru", "group": "account-14"}
+{"text": "как оплатить опдписку", "label": "account", "lang": "ru", "group": "account-14"}
+{"text": "слушай, как оплатить подписку", "label": "account", "lang": "ru", "group": "account-14"}
+{"text": "подскажи, я оплатил но доступа нет", "label": "account", "lang": "ru", "group": "account-16"}
+{"text": "я оплатил но доступа нет", "label": "account", "lang": "ru", "group": "account-16"}
+{"text": "привет, я оплатил но доступа нет спасибо", "label": "account", "lang": "ru", "group": "account-16"}
+{"text": "привет, как получить доступ к индикатору в TradingView спасибо", "label": "account", "lang": "ru", "group": "account-17"}
+{"text": "как получить доступ к индикатору в tradingview", "label": "account", "lang": "ru", "group": "account-17"}
+{"text": "привет, как получить доступ к индикатору в TradingView", "label": "account", "lang": "ru", "group": "account-17"}
+{"text": "куда отправить свой ник в TradingView", "label": "account", "lang": "ru", "group": "account-18"}
+{"text": "индикатор пропал с графика", "label": "account", "lang": "ru", "group": "account-19"}
+{"text": "привет, индикатор рпопал с графика", "label": "account", "lang": "ru", "group": "account-19"}
+{"text": "индикатор пропал с графика 🙏", "label": "account", "lang": "ru", "group": "account-19"}
+{"text": "можно оплатить через Kaspi", "label": "account", "lang": "ru", "group": "account-21"}
+{"text": "можно оплатить через aKspi", "label": "account", "lang": "ru", "group": "account-21"}
+{"text": "можно оплатить ечрез Kaspi", "label": "account", "lang": "ru", "group": "account-21"}
+{"text": "сколько вопорсов в день у меня есть", "label": "account", "lang": "ru", "group": "account-22"}
+{"text": "сколько вопросов в день у меня есть 🙏", "label": "account", "lang": "ru", "group": "account-22"}
+{"text": "ксолько вопросов в день у меня есть", "label": "account", "lang": "ru", "group": "account-22"}
+{"text": "бот мне не отвечает спасибо", "label": "account", "lang": "ru", "group": "account-23"}
+{"text": "слушай, бот мне не отвечает", "label": "account", "lang": "ru", "group": "account-23"}
+{"text": "бот мне не отвечает", "label": "account", "lang": "ru", "group": "account-23"}
+{"text": "когда заканчивается моя подписка", "label": "account", "lang": "ru", "group": "account-24"}
+{"text": "когда заканчивается моя опдписка 🙏", "label": "account", "lang": "ru", "group": "account-24"}
+{"text": "слушай, когда заканчивается моя пдописка", "label": "account", "lang": "ru", "group": "account-24"}
+{"text": "AI входит в курс или отдельно платить", "label": "account", "lang": "ru", "group": "account-25"}
+{"text": "слушай, aI входит в курс или отдельно платить", "label": "account", "lang": "ru", "group": "account-25"}
+{"text": "ai входит в курс или отдельно платить 🙏", "label": "account", "lang": "ru", "group": "account-25"}
+{"text": "pro ai тарифі қанша тұрады", "label": "account", "lang": "kk", "group": "account-26"}
+{"text": "Pro AI тарифі қанша тұрады рахмет", "label": "account", "lang": "kk", "group": "account-26"}
+{"text": "сәлем, pro ai тарифі қанша тұрады", "label": "account", "lang": "kk", "group": "account-26"}
+{"text": "жазылымды қалай төлеймін", "label": "account", "lang": "kk", "group": "account-27"}
+{"text": "жазылымды қалай төлемйін", "label": "account", "lang": "kk", "group": "account-27"}
+{"text": "айтшы, жазылымды қалай төлеймін", "label": "account", "lang": "kk", "group": "account-27"}
+{"text": "күндік лимит бітті, енді не істеймін", "label": "account", "lang": "kk", "group": "account-28"}
+{"text": "сәлем, күндік лимит бітті, енді не істеймін", "label": "account", "lang": "kk", "group": "account-28"}
+{"text": "айтшы, күндік лимит бітті, енді не істеймін", "label": "account", "lang": "kk", "group": "account-28"}
+{"text": "сәлем, tradingView никімді қайда жіберемін", "label": "account", "lang": "kk", "group": "account-31"}
+{"text": "TradingView никімді қйада жіберемін", "label": "account", "lang": "kk", "group": "account-31"}
+{"text": "ағай, tradingView никімді қайда жіберемін", "label": "account", "lang": "kk", "group": "account-31"}
+{"text": "ағай, индикатор графиктен жоғалып кетті", "label": "account", "lang": "kk", "group": "account-32"}
+{"text": "индикатор графиктен жоағлып кетті", "label": "account", "lang": "kk", "group": "account-32"}
+{"text": "индикатор графиктен жоғалып кетті", "label": "account", "lang": "kk", "group": "account-32"}
+{"text": "жазылымымды тоқтат", "label": "account", "lang": "kk", "group": "account-33"}
+{"text": "сәлем, жазылымымды тоқтат", "label": "account", "lang": "kk", "group": "account-33"}
+{"text": "жазлыымымды тоқтат", "label": "account", "lang": "kk", "group": "account-33"}
+{"text": "маған күніне неше сұрақ қоюға болады", "label": "account", "lang": "kk", "group": "account-35"}
+{"text": "маған күніне неше сұрақ қоюға болады 🙏", "label": "account", "lang": "kk", "group": "account-35"}
+{"text": "маған күніне неше сұрақ қоюағ болады", "label": "account", "lang": "kk", "group": "account-35"}
+{"text": "бот жауап бермей тұр", "label": "account", "lang": "kk", "group": "account-36"}
+{"text": "бот жауап бермей тұр 🙏", "label": "account", "lang": "kk", "group": "account-36"}
+{"text": "бот жуаап бермей тұр", "label": "account", "lang": "kk", "group": "account-36"}
+{"text": "жазылымым қашан бітеді", "label": "account", "lang": "kk", "group": "account-37"}
+{"text": "жазылымым қашан бітеді рахмет", "label": "account", "lang": "kk", "group": "account-37"}
+{"text": "ағай, жазылымым қашан бітеді", "label": "account", "lang": "kk", "group": "account-37"}
+{"text": "AI курспен бірге ме әлде бөлек төлеу керек пе", "label": "account", "lang": "kk", "group": "account-38"}
+{"text": "ai курспен бірге ме әлде өблек төлеу керек пе рахмет", "label": "account", "lang": "kk", "group": "account-38"}
+{"text": "ai курспен бірге ме әлде блөек төлеу керек пе", "label": "account", "lang": "kk", "group": "account-38"}
+{"text": "hi", "label": "other", "lang": "en", "group": "other-00"}
+{"text": "hey hi pls", "label": "other", "lang": "en", "group": "other-00"}
+{"text": "hey hi", "label": "other", "lang": "en", "group": "other-00"}
+{"text": "thanks a lot", "label": "other", "lang": "en", "group": "other-01"}
+{"text": "thanks a lot 🙏", "label": "other", "lang": "en", "group": "other-01"}
+{"text": "pls thanks a lot", "label": "other", "lang": "en", "group": "other-01"}
+{"text": "good omrning", "label": "other", "lang": "en", "group": "other-02"}
+{"text": "hey good morning", "label": "other", "lang": "en", "group": "other-02"}
+{"text": "good morning pls", "label": "other", "lang": "en", "group": "other-02"}
+{"text": "tell me a joke", "label": "other", "lang": "en", "group": "other-06"}
+{"text": "tell me a joke 🙏", "label": "other", "lang": "en", "group": "other-06"}
+{"text": "hey tell me a joke 🙏", "label": "other", "lang": "en", "group": "other-06"}
+{"text": "recommend a good movie", "label": "other", "lang": "en", "group": "other-07"}
+{"text": "recommend a good mvoie", "label": "other", "lang": "en", "group": "other-07"}
+{"text": "how do I cook pilaf pls", "label": "other", "lang": "en", "group": "other-08"}
+{"text": "how do I cook pilaf", "label": "other", "lang": "en", "group": "other-08"}
+{"text": "how do I cook pilfa", "label": "other", "lang": "en", "group": "other-08"}
+{"text": "translate hello to french", "label": "other", "lang": "en", "group": "other-09"}
+{"text": "translate ehllo to french", "label": "other", "lang": "en", "group": "other-09"}
+{"text": "translate hello to french pls", "label": "other", "lang": "en", "group": "other-09"}
+{"text": "what is the capital of australia", "label": "other", "lang": "en", "group": "other-10"}
+{"text": "pls what is the capital of Australia", "label": "other", "lang": "en", "group": "other-10"}
+{"text": "ok got it", "label": "other", "lang": "en", "group": "other-11"}
+{"text": "ok got it pls", "label": "other", "lang": "en", "group": "other-11"}
+{"text": "hey ok got it", "label": "other", "lang": "en", "group": "other-11"}
+{"text": "help me with my math homework", "label": "other", "lang": "en", "group": "other-12"}
+{"text": "pls help me with my math hoemwork pls", "label": "other", "lang": "en", "group": "other-12"}
+{"text": "hey help me with my math homework pls", "label": "other", "lang": "en", "group": "other-12"}
+{"text": "слушай, привет", "label": "other", "lang": "ru", "group": "other-13"}
+{"text": "привет", "label": "other", "lang": "ru", "group": "other-13"}
+{"text": "подскажи, привет", "label": "other", "lang": "ru", "group": "other-13"}
+{"text": "спасибо большое", "label": "other", "lang": "ru", "group": "other-14"}
+{"text": "подскажи, спасибо большое", "label": "other", "lang": "ru", "group": "other-14"}
+{"text": "подскажи, спаисбо большое", "label": "other", "lang": "ru", "group": "other-14"}
+{"text": "доброе утро", "label": "other", "lang": "ru", "group": "other-15"}
+{"text": "какая погода в алматы", "label": "other", "lang": "ru", "group": "other-16"}
+{"text": "привет, какая погода в Алматы", "label": "other", "lang": "ru", "group": "other-16"}
+{"text": "ккаая погода в Алматы", "label": "other", "lang": "ru", "group": "other-16"}
+{"text": "кто выиграл матч вчера", "label": "other", "lang": "ru", "group": "other-18"}
+{"text": "подскажи, кто выиграл матч вчера", "label": "other", "lang": "ru", "group": "other-18"}
+{"text": "расскажи анекдот", "label": "other", "lang": "ru", "group": "other-19"}
+{"text": "подскажи, расскажи анекдот", "label": "other", "lang": "ru", "group": "other-19"}
+{"text": "расскажи анекдот пж", "label": "other", "lang": "ru", "group": "other-19"}
+{"text": "слушай, посоветуй фильм на вечер", "label": "other", "lang": "ru", "group": "other-20"}
+{"text": "посоветуй фильм на вечер", "label": "other", "lang": "ru", "group": "other-20"}
+{"text": "подскажи, посоветуй ифльм на вечер", "label": "other", "lang": "ru", "group": "other-20"}
+{"text": "переведи привет на французский пж", "label": "other", "lang": "ru", "group": "other-22"}
+{"text": "переведи привет на французский", "label": "other", "lang": "ru", "group": "other-22"}
+{"text": "переведи рпивет на французский пж", "label": "other", "lang": "ru", "group": "other-22"}
+{"text": "какая столица Австралии", "label": "other", "lang": "ru", "group": "other-23"}
+{"text": "подскажи, какая столица австралии", "label": "other", "lang": "ru", "group": "other-23"}
+{"text": "сәлем, сәлем", "label": "other", "lang": "kk", "group": "other-26"}
+{"text": "сәлем", "label": "other", "lang": "kk", "group": "other-26"}
+{"text": "рахмет", "label": "other", "lang": "kk", "group": "other-27"}
+{"text": "рахмет өтінем", "label": "other", "lang": "kk", "group": "other-27"}
+{"text": "рхамет", "label": "other", "lang": "kk", "group": "other-27"}
+{"text": "экология туралы эссе жазып бер", "label": "other", "lang": "kk", "group": "other-30"}
+{"text": "экология туралы эссе жазып бер 🙏", "label": "other", "lang": "kk", "group": "other-30"}
+{"text": "ағай, экология туралы эссе жазып бер", "label": "other", "lang": "kk", "group": "other-30"}
+{"text": "палау қалай пісіерміз өтінем", "label": "other", "lang": "kk", "group": "other-34"}
+{"text": "палау қалай пісіреміз", "label": "other", "lang": "kk", "group": "other-34"}
+{"text": "палау қалай пісіреміз рахмет", "label": "other", "lang": "kk", "group": "other-34"}
+{"text": "сәлем сөзін французшаға ауадр", "label": "other", "lang": "kk", "group": "other-35"}
+{"text": "сәлем сөзін французшаға аудар", "label": "other", "lang": "kk", "group": "other-35"}
+{"text": "айтшы, сәлем сөзін французшаға аудар", "label": "other", "lang": "kk", "group": "other-35"}
+{"text": "Австралияның астанасы қай қала 🙏", "label": "other", "lang": "kk", "group": "other-36"}
+{"text": "Австралияның астанасы қай қала", "label": "other", "lang": "kk", "group": "other-36"}
+{"text": "Австралияның астанасы қай қала рахмет", "label": "other", "lang": "kk", "group": "other-36"}
+{"text": "жарайды түсіндім", "label": "other", "lang": "kk", "group": "other-37"}
+{"text": "жарайды түснідім", "label": "other", "lang": "kk", "group": "other-37"}
+{"text": "маетматикадан үй тапсырмасына көмектесші", "label": "other", "lang": "kk", "group": "other-38"}
+{"text": "математикадан үй тапсырмасына көмектесші", "label": "other", "lang": "kk", "group": "other-38"}
+{"text": "математикадан үй тапсырмасына көмектесші рахмет", "label": "other", "lang": "kk", "group": "other-38"}
+{"text": "салем, how are you", "label": "other", "lang": "mix", "group": "other-39"}
+{"text": "спасибо, рахмет", "label": "other", "lang": "mix", "group": "other-40"}
+{"text": "спасибо, рхамет", "label": "other", "lang": "mix", "group": "other-40"}

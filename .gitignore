@@ -19,3 +19,7 @@ data/
 
 # os
 .DS_Store
+
+# NLP: the intent dataset is generated from frames.py and is committed; model weights are not
+!nlp/intent/data/
+nlp/intent/checkpoints/

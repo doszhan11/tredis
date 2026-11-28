@@ -1,0 +1,103 @@
+{
+  "seed": 13,
+  "sizes": {
+    "train": 672,
+    "test": 138,
+    "val": 140,
+    "challenge": 70
+  },
+  "frames": {
+    "train": 196,
+    "test": 42,
+    "val": 42,
+    "challenge": 70
+  },
+  "labels": {
+    "train": {
+      "lesson": 115,
+      "explain": 95,
+      "advice": 105,
+      "setup": 105,
+      "pine": 94,
+      "account": 82,
+      "other": 76
+    },
+    "test": {
+      "lesson": 23,
+      "explain": 20,
+      "advice": 22,
+      "setup": 20,
+      "pine": 19,
+      "account": 16,
+      "other": 18
+    },
+    "val": {
+      "lesson": 19,
+      "explain": 21,
+      "advice": 23,
+      "setup": 24,
+      "pine": 19,
+      "account": 17,
+      "other": 17
+    },
+    "challenge": {
+      "lesson": 10,
+      "explain": 10,
+      "advice": 10,
+      "setup": 10,
+      "pine": 10,
+      "account": 10,
+      "other": 10
+    }
+  },
+  "langs": {
+    "train": {
+      "en": 207,
+      "ru": 220,
+      "kk": 222,
+      "mix": 23
+    },
+    "test": {
+      "en": 39,
+      "ru": 44,
+      "kk": 38,
+      "mix": 17
+    },
+    "val": {
+      "en": 49,
+      "ru": 47,
+      "kk": 38,
+      "mix": 6
+    },
+    "challenge": {
+      "en": 21,
+      "ru": 21,
+      "kk": 21,
+      "mix": 7
+    }
+  },
+  "exact_duplicates_across_splits": 0,
+  "near_duplicate_check": {
+    "val": {
+      "max_jaccard": 0.69,
+      "mean_max_jaccard": 0.222,
+      "n_above_0.8": 0
+    },
+    "test": {
+      "max_jaccard": 0.647,
+      "mean_max_jaccard": 0.218,
+      "n_above_0.8": 0
+    },
+    "challenge": {
+      "max_jaccard": 0.375,
+      "mean_max_jaccard": 0.156,
+      "n_above_0.8": 0
+    }
+  },
+  "words_per_message": {
+    "train": 6.8,
+    "test": 6.8,
+    "val": 6.7,
+    "challenge": 10.9
+  }
+}
