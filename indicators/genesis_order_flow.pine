@@ -1,8 +1,28 @@
 //@version=6
-indicator("GENESIS ORDER FLOW", overlay=true, max_boxes_count=500, max_lines_count=500, max_labels_count=500, max_bars_back=5000)
+indicator("GENESIS ORDER FLOW DT", overlay=true, max_boxes_count=500, max_lines_count=500, max_labels_count=500, max_bars_back=5000)
 
 // ============================================================================
-// GENESIS ORDER FLOW v50 — alert хабарламалары JSON (Telegram бот үшін)
+// GENESIS ORDER FLOW v55
+// Негізі: v50 (деңгей, Sweep/Raid, тізбек ережелері).
+// 1) Алдын ала sweep (Sweep TF > MSS TF): Sweep TF свечасы жабылмай тұрып
+//    фитиль деңгейден өтіп, MSS TF свечасы деңгейдің ішінде жабылса, тізбек
+//    бірден ашылады, MSS нақты уақытта тексеріледі. Sweep TF свечасы деңгейден
+//    денемен асып жапса тізбек өшеді.
+// 2) MSS Sweep/Raid свечасының ішінде болса да табылады (кері тексеру).
+// 3) Бір деңгей тек бір рет sweep береді: шешілген деңгей тізімде тек Raid үшін
+//    қалады, қайта фитиль тисе жаңа Sweep тізбегі жасалмайды, сызық созылмайды.
+// 4) JSON-да tickerid және htf_closed өрістері бар.
+// v55 түзетулері:
+// 5) Автордың Sweep ережесі (әдепкі қосулы):
+//    а) Қайта sweep: келесі Sweep TF свечасы фитильмен Stop-тан әрі алып, деңгейдің
+//       ішінде жабылса, бұл сол Sweep: Stop жаңа шыңға көшеді, MSS сол жерден ізделеді.
+//    ә) Жалған бұзылу: Sweep-тен кейін бір свеча деңгейден асып жабылып, келесісі
+//       кері жабылса, Sweep сақталады. Sweep тек Stop-тан асып жабылғанда немесе
+//       деңгейден қатарынан 2 рет асып жабылғанда өшеді.
+//    б) Баға Sweep-тің Stop-ынан аспаса, сол деңгейге Raid ашылмайды.
+// 6) JSON-да mss_time өрісі бар: MSS свечасының нақты уақыты (Алматы).
+// 7) Сызбалар ағымдағы свечадан 9000 свечадан әрі салынбайды. TradingView
+//    10000 свечадан әрі сызбаға қате береді, alert study_error болып тоқтайтын.
 // ============================================================================
 
 // ---------------- БАПТАУ ----------------
@@ -15,6 +35,12 @@ fracN          = input.int(1, "Фрактал күші (екі жағындағ�
 maxChains      = input.int(5, "Бір бағытта неше белсенді тізбек", minval=1, maxval=10, group=gLogic)
 maxFracAge     = input.int(500, "Деңгейлерді сақтау мерзімі (свеча)", minval=20, maxval=5000, group=gLogic)
 raidLineMax    = input.int(40, "Raid сызығының ең үлкен ұзындығы (свеча)", minval=5, maxval=500, group=gLogic)
+oneSweep       = input.bool(true, "Бір деңгей тек бір рет sweep береді", group=gLogic,
+                   tooltip="Шешілген деңгейге қайта фитиль тисе жаңа Sweep тізбегі жасалмайды (деңгей тек Raid үшін қалады)")
+earlySweep     = input.bool(true, "Алдын ала sweep (Sweep свечасы жабылмай тұрып)", group=gLogic,
+                   tooltip="Sweep TF > MSS TF болғанда: фитиль деңгейден өтіп, MSS TF свечасы деңгейдің ішінде жабылса, тізбек бірден ашылады, MSS нақты уақытта беріледі. Sweep свечасы деңгейден денемен асып жапса тізбек өшеді.")
+scanInside     = input.bool(true, "MSS-ті Sweep/Raid свечасының ішінде де іздеу", group=gLogic,
+                   tooltip="Тізбек ашылған сәтте фитиль ұшынан кейінгі MSS TF свечалары кері тексеріледі")
 
 gView = "Көрініс"
 showFractals   = input.bool(true, "Фракталдарды көрсету", group=gView)
@@ -41,6 +67,9 @@ pointColor     = input.color(color.new(#FF6D00, 0), "Нүктелер", group=gC
 colRiskBase    = input.color(#E53935, "Stop-Entry аймағы", group=gCol)
 colTgtBase     = input.color(#43A047, "TP аймағы", group=gCol)
 colYellowBase  = input.color(#FFD600, "Сары жолақ", group=gCol)
+// Жаңа баптау соңында тұр: бұрынғы баптаулардың реті (alert-тер) өзгермейді
+reSweep        = input.bool(true, "Автордың Sweep ережесі (қайта sweep, жалған бұзылу Raid емес)", group=gLogic,
+                   tooltip="Қосулы: 1) келесі свеча фитильмен Stop-тан әрі алып деңгейдің ішінде жабылса, Stop жаңа шыңға көшеді, MSS сол жерден ізделеді; 2) Sweep тек Stop-тан асып жабылғанда немесе деңгейден қатарынан 2 рет асып жабылғанда өшеді; 3) баға Sweep Stop-ынан аспаса, сол деңгейге Raid ашылмайды. Өшірулі: v54 ережесі.")
 
 sweepTF = sweepTFsel == "Chart" ? timeframe.period : sweepTFsel
 slonTF  = slonTFsel  == "Chart" ? timeframe.period : slonTFsel
@@ -69,6 +98,9 @@ type Chain
     int   sweptBar = na
     int   lnX1 = na
     bool  isRaid = false
+    bool  prov = false
+    bool  scanned = false
+    int   bdCnt = 0
     line  ln = na
     label lb = na
 
@@ -88,17 +120,24 @@ f_tfLabel(tf) =>
 
 f_mid(int a, int b) => int(math.round((a + b) / 2.0))
 
+// TradingView сызбаны 10000 свечадан әрі сала алмайды (runtime қате → alert тоқтайды)
+X_BACK = 9000
+f_x(int x) => math.max(x, bar_index - X_BACK)
+
 f_point(int x, float y, string sym, color c) =>
-    label.new(x, y, sym, style=label.style_none, textcolor=c, size=size.tiny)
+    label.new(f_x(x), y, sym, style=label.style_none, textcolor=c, size=size.tiny)
 
 f_num(float v) => str.tostring(v, "#.#####")
 
 // JSON alert: бот осы форматты оқиды
-f_alertJson(string ev, string kind, string dirTxt, float lvl, float stop, float entry, float t1, float t2, float t3, float t4, float mssLvl) =>
+f_alertJson(string ev, string kind, string dirTxt, float lvl, float stop, float entry, float t1, float t2, float t3, float t4, float mssLvl, bool closed, string mssT = "") =>
     "{\"src\":\"GENESIS\",\"event\":\"" + ev + "\",\"kind\":\"" + kind + "\",\"symbol\":\"" + syminfo.ticker + "\"" +
+     ",\"tickerid\":\"" + syminfo.tickerid + "\"" +
      ",\"sweep_tf\":\"" + sweepTF + "\",\"mss_tf\":\"" + slonTF + "\",\"dir\":\"" + dirTxt + "\"" +
      ",\"level\":" + f_num(lvl) + ",\"stop\":" + f_num(stop) +
      (na(entry) ? "" : ",\"entry\":" + f_num(entry) + ",\"tp1\":" + f_num(t1) + ",\"tp2\":" + f_num(t2) + ",\"tp3\":" + f_num(t3) + ",\"tp4\":" + f_num(t4) + ",\"mss_level\":" + f_num(mssLvl)) +
+     ",\"htf_closed\":" + (closed ? "true" : "false") +
+     (mssT == "" ? "" : ",\"mss_time\":\"" + mssT + "\"") +
      ",\"time\":\"" + str.format_time(time, "yyyy-MM-dd HH:mm", "Asia/Almaty") + "\"}"
 
 f_isHiFrac(int n) =>
@@ -122,6 +161,7 @@ f_isLoFrac(int n) =>
 // ============================================================================
 chartTfOk = timeframe.period == slonTF
 tfOrderOk = timeframe.in_seconds(sweepTF) >= timeframe.in_seconds(slonTF)
+htfMode   = sweepTF != timeframe.period
 
 var label warnLbl = na
 if barstate.islast
@@ -160,6 +200,7 @@ if barstate.isconfirmed
             mHiBar.shift()
             mHiWick.shift()
 
+// Sweep/Raid свечасының (фитиль ұшы тұрған бардың) сол жағындағы ең жақын қарсы фрактал
 f_findFrac(bool needLow, int beforeBar) =>
     float lvl = na
     int pb = na
@@ -262,6 +303,16 @@ var chDns = array.new<Chain>()
 var Pend pendUp = Pend.new()
 var Pend pendDn = Pend.new()
 
+// Алдын ала (Sweep TF свечасы жабылмаған) тізбектер
+var Chain provUp = na
+var Chain provDn = na
+
+// MSS берген Sweep-тердің Stop-ы деңгей бойынша: баға бұл Stop-тан аспаса, сол деңгейге Raid ашылмайды
+var map<float, float> swStopUp = map.new<float, float>()
+var map<float, float> swStopDn = map.new<float, float>()
+var float provUpLvl = na
+var float provDnLvl = na
+
 var line[]  zLines  = array.new_line()
 var label[] zLabels = array.new_label()
 var box[]   zBoxes  = array.new_box()
@@ -293,6 +344,13 @@ f_dropChain(Chain c) =>
     c.lb := na
     c.active := false
 
+f_purge(array<Chain> arr) =>
+    if arr.size() > 0
+        for i = arr.size() - 1 to 0
+            if not arr.get(i).active
+                arr.remove(i)
+    true
+
 f_newChain(int d, bool raid, float lvl, int lvlBar, float ref, int refB, int endBar, float off) =>
     c = Chain.new()
     c.active := true
@@ -303,12 +361,24 @@ f_newChain(int d, bool raid, float lvl, int lvlBar, float ref, int refB, int end
     c.startEnd := endBar
     c.sweptLvl := lvl
     c.sweptBar := lvlBar
-    c.lnX1 := raid ? math.max(lvlBar, refB - raidLineMax) : lvlBar
-    c.ln := line.new(c.lnX1, lvl, refB, lvl, color=colPlain, style=line.style_solid, width=1)
-    lx = f_mid(c.lnX1, refB)
+    c.scanned := false
+    c.lnX1 := f_x(raid ? math.max(lvlBar, refB - raidLineMax) : lvlBar)
+    c.ln := line.new(c.lnX1, lvl, f_x(refB), lvl, color=colPlain, style=line.style_solid, width=1)
+    lx = f_x(f_mid(c.lnX1, refB))
     ly = (raid and raidLabelBelow) ? lvl - off : lvl + off
     c.lb := label.new(lx, ly, raid ? "Raid" : "Sweep", style=label.style_none, textcolor=colPlain, size=txtSize)
     c
+
+// Алдын ала тізбектің Stop-ын (фитиль ұшын) жаңарту: Sweep свечасы әлі жабылмаған
+f_moveRef(Chain c, float ref, int refB) =>
+    c.refLvl := ref
+    c.refBar := refB
+    c.scanned := false
+    if not na(c.ln)
+        line.set_x2(c.ln, f_x(refB))
+    if not na(c.lb)
+        label.set_x(c.lb, f_x(f_mid(c.lnX1, refB)))
+    true
 
 f_addChain(array<Chain> arr, Chain c) =>
     arr.push(c)
@@ -321,20 +391,67 @@ f_updateChains(array<Chain> arr, float cC, int endBar) =>
     if arr.size() > 0
         for i = arr.size() - 1 to 0
             c = arr.get(i)
-            if c.startEnd != endBar
-                cancel = c.dir == 1 ? cC > c.sweptLvl : cC < c.sweptLvl
+            if c.active and c.startEnd != endBar
+                bool cancel = false
+                if reSweep and not c.isRaid
+                    // Sweep: Stop-тан асып жабылса немесе деңгейден қатарынан 2 рет асып жабылса өшеді
+                    if c.dir == 1 ? cC > c.refLvl : cC < c.refLvl
+                        cancel := true
+                    else if c.dir == 1 ? cC > c.sweptLvl : cC < c.sweptLvl
+                        c.bdCnt += 1
+                        cancel := c.bdCnt >= 2
+                    else
+                        c.bdCnt := 0
+                else
+                    cancel := c.dir == 1 ? cC > c.sweptLvl : cC < c.sweptLvl
                 if cancel
                     f_dropChain(c)
                     arr.remove(i)
     true
 
-f_fibLevel(int x1, int x2, float y, string txt, color col) =>
-    zLines.push(line.new(x1, y, x2, y, color=col, style=line.style_solid, width=1))
-    zLabels.push(label.new(x1, y, txt, style=label.style_label_left, textcolor=col, color=colNone, size=fibTxtSize))
+// Қайта sweep: белсенді Sweep деңгейін жаңа Sweep TF свечасы фитильмен Stop-тан әрі алып,
+// деңгейдің ішінде жабылса, Stop жаңа шыңға көшеді (MSS сол шыңнан бастап кері тексеріледі)
+f_reSweep(array<Chain> arr, float hi, int hiBar, float lo, int loBar, float bTop, float bBot, int endBar) =>
+    if arr.size() > 0
+        for i = 0 to arr.size() - 1
+            c = arr.get(i)
+            if c.active and not c.isRaid and not c.prov and c.startEnd != endBar
+                if c.dir == 1 and hi > c.refLvl and bTop <= c.sweptLvl
+                    f_moveRef(c, hi, hiBar)
+                else if c.dir == -1 and lo < c.refLvl and bBot >= c.sweptLvl
+                    f_moveRef(c, lo, loBar)
     true
 
+// Деңгейдегі Sweep-тің Stop-ы (белсенді Sweep тізбегінен немесе MSS берген sweep-тен), жоқ болса na
+f_sweepStop(array<Chain> arr, map<float, float> mp, float lvl, int d) =>
+    float st = mp.contains(lvl) ? mp.get(lvl) : na
+    if arr.size() > 0
+        for i = 0 to arr.size() - 1
+            c = arr.get(i)
+            if c.active and not c.isRaid and c.sweptLvl == lvl
+                st := na(st) ? c.refLvl : (d == 1 ? math.max(st, c.refLvl) : math.min(st, c.refLvl))
+    st
+
+// Raid Sweep Stop-ынан асып шықса, сол деңгейдегі белсенді Sweep тізбегі өшеді
+f_dropSweepOn(array<Chain> arr, float lvl) =>
+    if arr.size() > 0
+        for i = 0 to arr.size() - 1
+            c = arr.get(i)
+            if c.active and not c.isRaid and c.sweptLvl == lvl
+                f_dropChain(c)
+    true
+
+f_fibLevel(int x1, int x2, float y, string txt, color col) =>
+    zLines.push(line.new(f_x(x1), y, x2, y, color=col, style=line.style_solid, width=1))
+    zLabels.push(label.new(f_x(x1), y, txt, style=label.style_label_left, textcolor=col, color=colNone, size=fibTxtSize))
+    true
+
+// Шешілген деңгей қайта sweep бере ала ма
+f_canSweep(bool wasSw, int nChains, bool isProv) =>
+    not wasSw or isProv or (not oneSweep and nChains == 0)
+
 // ============================================================================
-// SWEEP TF СВЕЧАСЫ ЖАБЫЛҒАНДА: SWEEP / RAID
+// SWEEP TF СВЕЧАСЫ ЖАБЫЛҒАНДА: SWEEP / RAID (v50 логикасы)
 // ============================================================================
 if doProc
     swIdx += 1
@@ -380,7 +497,7 @@ if doProc
             if pH > lv
                 if bodyTop <= lv
                     if not wasBd
-                        if not uHiSw.get(i) or chUps.size() == 0
+                        if f_canSweep(uHiSw.get(i), chUps.size(), not na(provUpLvl) and lv == provUpLvl)
                             if na(upSwIdx) or ix < upSwIdx
                                 upSwLvl := lv
                                 upSwBar := uHiBar.get(i)
@@ -419,7 +536,7 @@ if doProc
             if pL < lv
                 if bodyBot >= lv
                     if not wasBd
-                        if not uLoSw.get(i) or chDns.size() == 0
+                        if f_canSweep(uLoSw.get(i), chDns.size(), not na(provDnLvl) and lv == provDnLvl)
                             if na(dnSwIdx) or ix < dnSwIdx
                                 dnSwLvl := lv
                                 dnSwBar := uLoBar.get(i)
@@ -444,8 +561,14 @@ if doProc
     sweepDn = not na(dnSwLvl)
     bodyDn  = not na(dnBdLvl)
 
-    raidUp = pendUp.on and isRed and pC < pendUp.lvl
-    raidDn = pendDn.on and isGreen and pC > pendDn.lvl
+    if reSweep
+        f_reSweep(chUps, pH, pHBar, pL, pLBar, bodyTop, bodyBot, pEnd)
+        f_reSweep(chDns, pH, pHBar, pL, pLBar, bodyTop, bodyBot, pEnd)
+
+    float swStU = reSweep and pendUp.on ? f_sweepStop(chUps, swStopUp, pendUp.lvl, 1) : na
+    float swStD = reSweep and pendDn.on ? f_sweepStop(chDns, swStopDn, pendDn.lvl, -1) : na
+    raidUp = pendUp.on and isRed and pC < pendUp.lvl and (na(swStU) or math.max(pendUp.ext, pH) > swStU)
+    raidDn = pendDn.on and isGreen and pC > pendDn.lvl and (na(swStD) or math.min(pendDn.ext, pL) < swStD)
     if raidUp and sweepUp and upSwLvl <= pendUp.lvl
         sweepUp := false
     if raidDn and sweepDn and dnSwLvl >= pendDn.lvl
@@ -453,23 +576,59 @@ if doProc
     pendUp.on := false
     pendDn.on := false
 
+    // ---- ЖОҒАРЫ (SHORT) ----
+    bool provUpLive = not na(provUp) and provUp.active
     if sweepUp
-        f_addChain(chUps, f_newChain(1, false, upSwLvl, upSwBar, pH, pHBar, pEnd, atrOff))
-        alert(f_alertJson("SWEEP", "Sweep", "SHORT", upSwLvl, pH, na, na, na, na, na, na), alert.freq_once_per_bar_close)
+        if not na(provUpLvl) and upSwLvl == provUpLvl
+            if provUpLive
+                provUp.prov := false
+                provUp.startEnd := pEnd
+                if provUp.refBar != pHBar or provUp.refLvl != pH
+                    f_moveRef(provUp, pH, pHBar)
+        else
+            if provUpLive
+                f_dropChain(provUp)
+            f_addChain(chUps, f_newChain(1, false, upSwLvl, upSwBar, pH, pHBar, pEnd, atrOff))
+            alert(f_alertJson("SWEEP", "Sweep", "SHORT", upSwLvl, pH, na, na, na, na, na, na, true), alert.freq_once_per_bar_close)
     else if raidUp
+        if provUpLive
+            f_dropChain(provUp)
+        if reSweep
+            f_dropSweepOn(chUps, pendUp.lvl)
         rRef = math.max(pendUp.ext, pH)
         rRefBar = pH > pendUp.ext ? pHBar : pendUp.extBar
         f_addChain(chUps, f_newChain(1, true, pendUp.lvl, pendUp.lvlBar, rRef, rRefBar, pEnd, atrOff))
-        alert(f_alertJson("RAID", "Raid", "SHORT", pendUp.lvl, rRef, na, na, na, na, na, na), alert.freq_once_per_bar_close)
+        alert(f_alertJson("RAID", "Raid", "SHORT", pendUp.lvl, rRef, na, na, na, na, na, na, true), alert.freq_once_per_bar_close)
+    else
+        if provUpLive
+            f_dropChain(provUp)
 
+    // ---- ТӨМЕН (LONG) ----
+    bool provDnLive = not na(provDn) and provDn.active
     if sweepDn
-        f_addChain(chDns, f_newChain(-1, false, dnSwLvl, dnSwBar, pL, pLBar, pEnd, atrOff))
-        alert(f_alertJson("SWEEP", "Sweep", "LONG", dnSwLvl, pL, na, na, na, na, na, na), alert.freq_once_per_bar_close)
+        if not na(provDnLvl) and dnSwLvl == provDnLvl
+            if provDnLive
+                provDn.prov := false
+                provDn.startEnd := pEnd
+                if provDn.refBar != pLBar or provDn.refLvl != pL
+                    f_moveRef(provDn, pL, pLBar)
+        else
+            if provDnLive
+                f_dropChain(provDn)
+            f_addChain(chDns, f_newChain(-1, false, dnSwLvl, dnSwBar, pL, pLBar, pEnd, atrOff))
+            alert(f_alertJson("SWEEP", "Sweep", "LONG", dnSwLvl, pL, na, na, na, na, na, na, true), alert.freq_once_per_bar_close)
     else if raidDn
+        if provDnLive
+            f_dropChain(provDn)
+        if reSweep
+            f_dropSweepOn(chDns, pendDn.lvl)
         rRef = math.min(pendDn.ext, pL)
         rRefBar = pL < pendDn.ext ? pLBar : pendDn.extBar
         f_addChain(chDns, f_newChain(-1, true, pendDn.lvl, pendDn.lvlBar, rRef, rRefBar, pEnd, atrOff))
-        alert(f_alertJson("RAID", "Raid", "LONG", pendDn.lvl, rRef, na, na, na, na, na, na), alert.freq_once_per_bar_close)
+        alert(f_alertJson("RAID", "Raid", "LONG", pendDn.lvl, rRef, na, na, na, na, na, na, true), alert.freq_once_per_bar_close)
+    else
+        if provDnLive
+            f_dropChain(provDn)
 
     if not raidUp and bodyUp and isGreen
         pendUp.on := true
@@ -484,6 +643,8 @@ if doProc
         pendDn.ext := pL
         pendDn.extBar := pLBar
 
+    f_purge(chUps)
+    f_purge(chDns)
     f_updateChains(chUps, pC, pEnd)
     f_updateChains(chDns, pC, pEnd)
 
@@ -499,7 +660,7 @@ if doProc
                 isHi := false
             if hL.get(piv - k) <= plv or hL.get(piv + k) <= plv
                 isLo := false
-        showSwF = showFractals and sweepTF != timeframe.period
+        showSwF = showFractals and htfMode
         if isHi
             uHiLvl.push(phv)
             uHiBar.push(hHBar.get(piv))
@@ -531,20 +692,96 @@ if doProc
         while swFracLbls.size() > 60
             label.delete(swFracLbls.shift())
 
+// Жаңа Sweep TF свечасы басталды: алдыңғы свечаның алдын ала тізбек сілтемелері тазаланады
+if newSw
+    provUp := na
+    provDn := na
+    provUpLvl := na
+    provDnLvl := na
+
 // ============================================================================
-// MSS, әр тізбекке жеке
+// АЛДЫН АЛА SWEEP: Sweep TF свечасы әлі жабылмаған, фитиль деңгейден өтті,
+// MSS TF свечасы деңгейдің ішінде жабылды → тізбек бірден ашылады
+// ============================================================================
+bool provOn = earlySweep and htfMode and barstate.isconfirmed and not aggDone and not na(aggO)
+if provOn
+    // ---- жоғарғы деңгейлер (SHORT) ----
+    if na(provUpLvl)
+        float cLvl = na
+        int   cBar = na
+        int   cIx  = na
+        if uHiLvl.size() > 0
+            for i = uHiLvl.size() - 1 to 0
+                lv = uHiLvl.get(i)
+                if aggH > lv and math.max(aggO, close) <= lv and not uHiBd.get(i)
+                    if f_canSweep(uHiSw.get(i), chUps.size(), false)
+                        ix = uHiIdx.get(i)
+                        if na(cIx) or ix < cIx
+                            cLvl := lv
+                            cBar := uHiBar.get(i)
+                            cIx := ix
+        if not na(cLvl)
+            c = f_newChain(1, false, cLvl, cBar, aggH, aggHBar, -1, atrOff)
+            c.prov := true
+            f_addChain(chUps, c)
+            provUp := c
+            provUpLvl := cLvl
+            alert(f_alertJson("SWEEP", "Sweep", "SHORT", cLvl, aggH, na, na, na, na, na, na, false), alert.freq_once_per_bar_close)
+    else if not na(provUp) and provUp.active and aggH > provUp.refLvl
+        f_moveRef(provUp, aggH, aggHBar)
+
+    // ---- төменгі деңгейлер (LONG) ----
+    if na(provDnLvl)
+        float cLvl2 = na
+        int   cBar2 = na
+        int   cIx2  = na
+        if uLoLvl.size() > 0
+            for i = uLoLvl.size() - 1 to 0
+                lv = uLoLvl.get(i)
+                if aggL < lv and math.min(aggO, close) >= lv and not uLoBd.get(i)
+                    if f_canSweep(uLoSw.get(i), chDns.size(), false)
+                        ix = uLoIdx.get(i)
+                        if na(cIx2) or ix < cIx2
+                            cLvl2 := lv
+                            cBar2 := uLoBar.get(i)
+                            cIx2 := ix
+        if not na(cLvl2)
+            c2 = f_newChain(-1, false, cLvl2, cBar2, aggL, aggLBar, -1, atrOff)
+            c2.prov := true
+            f_addChain(chDns, c2)
+            provDn := c2
+            provDnLvl := cLvl2
+            alert(f_alertJson("SWEEP", "Sweep", "LONG", cLvl2, aggL, na, na, na, na, na, na, false), alert.freq_once_per_bar_close)
+    else if not na(provDn) and provDn.active and aggL < provDn.refLvl
+        f_moveRef(provDn, aggL, aggLBar)
+
+// ============================================================================
+// MSS, әр тізбекке жеке (MSS TF = chart свечаларымен, нақты уақытта)
 // ============================================================================
 f_mss(Chain c) =>
     string msg = ""
-    if c.active and barstate.isconfirmed and bar_index > c.startEnd
+    if c.active and barstate.isconfirmed
         [mssLvl, mssFracBar] = f_findFrac(c.dir == 1, c.refBar)
         if not na(mssLvl)
-            mssOk = c.dir == 1 ? close < mssLvl : close > mssLvl
-            if mssOk
+            int kStart = 0
+            if not c.scanned
+                kStart := scanInside ? math.min(4900, math.max(0, bar_index - c.refBar - 1)) : 0
+                c.scanned := true
+            int hit = -1
+            for k = kStart to 0
+                if bar_index - k > c.refBar
+                    bool okBreak = c.dir == 1 ? close[k] < mssLvl : close[k] > mssLvl
+                    if okBreak
+                        hit := k
+                        break
+            if hit >= 0
+                int   mBar = bar_index - hit
+                float mO   = open[hit]
+                float mC   = close[hit]
                 level0 = c.refLvl
-                level1 = c.dir == 1 ? math.min(open, close) : math.max(open, close)
-                fibL = c.refBar
-                fibR = bar_index + fibExtend
+                level1 = c.dir == 1 ? math.min(mO, mC) : math.max(mO, mC)
+                fibL = f_x(c.refBar)
+                fibR = mBar + fibExtend
                 rng  = level1 - level0
                 p05  = level0 + rng * 0.5
                 p618 = level0 + rng * 0.618
@@ -553,7 +790,8 @@ f_mss(Chain c) =>
                 t3   = level0 + rng * 3.618
                 t4   = level0 + rng * 4.618
 
-                msg := f_alertJson("MSS", c.isRaid ? "Raid" : "Sweep", c.dir == 1 ? "SHORT" : "LONG", c.sweptLvl, level0, level1, t1, t2, t3, t4, mssLvl)
+                mssT = str.format_time(time[hit], "yyyy-MM-dd HH:mm", "Asia/Almaty")
+                msg := f_alertJson("MSS", c.isRaid ? "Raid" : "Sweep", c.dir == 1 ? "SHORT" : "LONG", c.sweptLvl, level0, level1, t1, t2, t3, t4, mssLvl, not c.prov, mssT)
 
                 int nL = 0
                 int nLb = 0
@@ -576,30 +814,38 @@ f_mss(Chain c) =>
                     nL += 6
                     nLb += 6
 
-                zLines.push(line.new(mssFracBar, mssLvl, bar_index, mssLvl, color=colStruct, style=line.style_solid, width=2))
-                zLabels.push(label.new(f_mid(mssFracBar, bar_index), mssLvl + atrOff, "MSS", style=label.style_none, textcolor=colStruct, size=txtSize))
+                zLines.push(line.new(f_x(mssFracBar), mssLvl, mBar, mssLvl, color=colStruct, style=line.style_solid, width=2))
+                zLabels.push(label.new(f_x(f_mid(mssFracBar, mBar)), mssLvl + atrOff, "MSS", style=label.style_none, textcolor=colStruct, size=txtSize))
                 nL += 1
                 nLb += 1
 
-                line.set_color(c.ln, colStruct)
-                line.set_width(c.ln, 2)
-                label.set_textcolor(c.lb, colStruct)
-                zLines.push(c.ln)
-                zLabels.push(c.lb)
-                nL += 1
-                nLb += 1
+                if not na(c.ln)
+                    line.set_color(c.ln, colStruct)
+                    line.set_width(c.ln, 2)
+                    zLines.push(c.ln)
+                    nL += 1
+                if not na(c.lb)
+                    label.set_textcolor(c.lb, colStruct)
+                    zLabels.push(c.lb)
+                    nLb += 1
 
                 if showPoints
                     zLabels.push(f_point(c.sweptBar, c.sweptLvl, "○", color.gray))
                     zLabels.push(f_point(c.refBar, c.refLvl, "●", pointColor))
                     zLabels.push(f_point(mssFracBar, mssLvl, "●", pointColor))
-                    zLabels.push(f_point(bar_index, close, "●", pointColor))
+                    zLabels.push(f_point(mBar, mC, "●", pointColor))
                     nLb += 4
 
                 zCntL.push(nL)
                 zCntLb.push(nLb)
                 zCntB.push(nB)
                 f_cleanupZones()
+
+                if not c.isRaid
+                    if c.dir == 1
+                        swStopUp.put(c.sweptLvl, c.refLvl)
+                    else
+                        swStopDn.put(c.sweptLvl, c.refLvl)
 
                 c.active := false
                 c.ln := na
@@ -621,3 +867,6 @@ if chDns.size() > 0
         if m != ""
             alert(m, alert.freq_once_per_bar_close)
             chDns.remove(i)
+
+f_purge(chUps)
+f_purge(chDns)

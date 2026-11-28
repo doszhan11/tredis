@@ -13,3 +13,9 @@ GENESIS ORDER FLOW ботынан бөлек Telegram бот: тек Genesis Swe
 - Оқушыларға: **Genesis Sweep** (private, invite-only): https://ru.tradingview.com/script/ABj0Xpp4-Genesis-Sweep/
   Коды: `pine/genesis_sweep_student.pine` (TradingView-де «Genesis Sweep KZ» деп сақталған). Доступ: скрипт беті → Manage access.
 - Бот alert-тары үшін: `pine/genesis_sweep.pine` (TradingView-де «Genesis Sweep BOT», жеке).
+
+## Мониторинг (`botmon.py`)
+
+GENESIS FLOW ботымен бірдей файл: жеткізу журналы (қайталанбайды, қате болса қайта жібереді), TradingView үнсіз қалса ескерту, екінші боттың `/health` тексерісі, күнделікті есеп. Айнымалылар: `.env.example`.
+
+Тест: `python -I tests/harness.py` (жалған Telegram, нақты токенсіз).

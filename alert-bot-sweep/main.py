@@ -6,6 +6,8 @@ from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 from aiohttp import web
+
+import botmon
 from telegram import (BotCommand, InlineKeyboardButton, InlineKeyboardMarkup,
                       LinkPreviewOptions, Update)
 from telegram.constants import ParseMode
@@ -64,7 +66,6 @@ logging.getLogger("httpx").setLevel(logging.WARNING)   # әйтпесе токе
 log = logging.getLogger("sweep")
 tg_app: Optional[Application] = None
 bg_tasks: set = set()
-seen: "OrderedDict[str, bool]" = OrderedDict()
 
 # ============================================================ STORAGE
 users: dict = {}
@@ -235,19 +236,8 @@ async def edit(q, text, markup=None, html_mode=True):
             log.warning("edit fail: %s", e)
 
 
-async def tg_retry(fn, tries=4):
-    """Telegram-ға желі үзілсе немесе лимит болса, бірнеше рет қайталап көреді."""
-    for i in range(tries):
-        try:
-            return await fn()
-        except RetryAfter as e:
-            if i == tries - 1:
-                raise
-            await asyncio.sleep(float(getattr(e, "retry_after", 1)) + 0.5)
-        except (TimedOut, NetworkError) as e:
-            if isinstance(e, BadRequest) or i == tries - 1:
-                raise
-            await asyncio.sleep(1.5 * (i + 1))
+# Telegram-ға сұраныс: хабар жетпегені анық болғанда ғана қайталанады (екі рет кетпеуі үшін)
+tg_retry = botmon.tg_call
 
 
 async def send(bot, uid, text, markup=None, **kw):
@@ -337,7 +327,8 @@ def link_state(uid):
 # ============================================================ ADMIN PANEL VIEWS
 def admin_kb(uid):
     rows = [[("👥 Қолданушылар", "a:users:0"), ("⏳ Күтіп тұрғандар", "a:pend:0")],
-            [("📊 Статистика", "a:stats"), ("📣 Хабар тарату", "a:bc")]]
+            [("📊 Статистика", "a:stats"), ("📣 Хабар тарату", "a:bc")],
+            [("🩺 Мониторинг", "a:mon")]]
     if is_owner(uid):
         rows += [[("🔗 Индикатор сілтемесі" + ("" if cfg("indicator_link") else " ⚠️"), "ed:indicator_link")],
                  [("✉️ Хабарлама мәтіндері", "a:cfg")],
@@ -840,28 +831,38 @@ def _draw_sweep(d, Image, ImageDraw, ImageFont):
 
 # ============================================================ DELIVERY / ROUTING
 async def deliver(uid, d, png):
+    """Бір адамға сигнал жібереді. Сәтті болса None, болмаса қатені қайтарады."""
     bot = tg_app.bot
     text = build_sweep_text(d, with_note=bool(png))
+    if d.get("_resent"):
+        text = "🔁 <i>Қайта жіберілді: алғашқы жіберуде Telegram жауап бермеді.</i>\n" + text
     plain = html.unescape(re.sub(r"<[^>]+>", "", text))
     try:
         if png:
             if len(plain) <= 1000:
                 await tg_retry(lambda: bot.send_photo(chat_id=uid, photo=png, caption=text, parse_mode=ParseMode.HTML))
-                return True
+                return None
             await tg_retry(lambda: bot.send_photo(chat_id=uid, photo=png))
         await tg_retry(lambda: bot.send_message(chat_id=uid, text=text, parse_mode=ParseMode.HTML,
                                                 link_preview_options=LinkPreviewOptions(is_disabled=True)))
-        return True
+        return None
     except Exception as e:
-        log.warning("deliver %s: %s", uid, e)
+        if botmon.classify(e) != "bad":
+            return e
+        log.warning("deliver %s: %s, қарапайым мәтінмен жіберіледі", uid, e)
         try:
             await tg_retry(lambda: bot.send_message(chat_id=uid, text=build_sweep_text(d, with_note=False),
                                                     parse_mode=ParseMode.HTML,
                                                     link_preview_options=LinkPreviewOptions(is_disabled=True)))
-            return True
+            return None
         except Exception as e2:
-            log.warning("deliver failed %s: %s", uid, e2)
-            return False
+            return e2
+
+
+async def resend(uid, d):
+    """Мониторинг кезегінен қайта жіберу."""
+    png = await asyncio.to_thread(draw_sweep, d) if cfg("send_image") == "1" else None
+    return await deliver(uid, d, png)
 
 
 def receivers(want):
@@ -877,23 +878,23 @@ def receivers(want):
     return out
 
 
-async def route(d):
+async def route(d, key=None):
     mk = d.get("market") or d["symbol"]
     targets = receivers(lambda p: mk in p["markets"] and d["tf"] in p["tfs"])
+    label = f"{mlabel(mk)} {tfn(d['tf'])} {d['dir']}"
     if not targets:
+        MON.record(label, 0)
         return
     png = await asyncio.to_thread(draw_sweep, d) if cfg("send_image") == "1" else None
-    ok = 0
-    for t in targets:
-        ok += bool(await deliver(t, d, png))
-        await asyncio.sleep(0.04)
-    log.info("signal %s %s %s: delivered %d/%d", mk, d["tf"], d["dir"], ok, len(targets))
+    key = key or hashlib.sha1(json.dumps(d, sort_keys=True).encode()).hexdigest()
+    await MON.dispatch(key, label, d, targets, lambda uid: deliver(uid, d, png))
 
 
 async def process(d):
     try:
         base = {k: v for k, v in d.items() if k != "events"}
         items = d["events"] if isinstance(d.get("events"), list) else [d]
+        MON.webhook([market_key(base.get("symbol", ""), base.get("tickerid"))] if base.get("symbol") else [])
         for it in items:
             if not isinstance(it, dict):
                 continue
@@ -904,19 +905,47 @@ async def process(d):
             x["dir"] = str(x["dir"]).upper()
             x["symbol"] = str(x["symbol"]).split(":")[-1].upper()
             x["market"] = market_key(x["symbol"], x.get("tickerid"))
+            MON.stream_seen(f"{x['market']} {x['tf']}")
             # Қайталанудан қорғау кілті сигналдың өзінен құралады, alert уақыты (time) кірмейді:
             # TradingView бір сигналды келесі свечада ескі деңгейлермен қайта жіберсе, ол өтпеуі керек.
             ident = [x["market"], x["tf"], x["dir"]] + [fp(x.get(k)) for k in ("entry", "sl", "tp1", "tp2", "sweep")]
             key = hashlib.sha1("|".join(ident).encode()).hexdigest()
-            if key in seen:
+            if not MON.first_seen(key):   # бот қайта іске қосылса да есте сақталады (48 сағ)
                 log.info("duplicate signal skipped: %s", " ".join(ident))
                 continue
-            seen[key] = True
-            while len(seen) > 3000:
-                seen.popitem(last=False)
-            await route(x)
+            await route(x, key)
     except Exception:
         log.exception("process failed")
+
+
+# ============================================================ MONITORING
+MON = botmon.BotMonitor(
+    "GENESIS SWEEP", DATA_DIR, TZ, markets=MARKETS, market_label=mlabel,
+    # Әр нарықта бір alert барлық TF-ті қамтиды: TF-тер тек көрсету үшін бақыланады
+    streams=[f"{m} {tf}" for m in MARKETS for tf in TFS], stream_alerts=False,
+    stream_label=lambda k: f"{mlabel(k.split(' ')[0])} {tfn(k.split(' ')[1])}",
+    get_bot=lambda: tg_app.bot if tg_app else None,
+    alert_ids=lambda: admin_ids(),
+    name_of=lambda uid: (U(uid) or {}).get("name") or str(uid),
+    resend=resend,
+    peer_url="https://web-production-53529.up.railway.app/health", peer_name="GENESIS FLOW BOT")
+
+
+def markets_kb():
+    btns = MON.market_buttons()
+    rows = [[(t, f"a:mk:{m}") for t, m in btns[i:i + 2]] for i in range(0, len(btns), 2)]
+    rows += [[("🔄 Жаңарту", "a:monm")], [("⬅️ Мониторинг", "a:mon")]]
+    return kb(rows)
+
+
+def mon_kb():
+    return kb([[("📊 Нарықтар", "a:monm"), ("🔄 Жаңарту", "a:mon")], [("⬅️ Панель", "a:home")]])
+
+
+async def cmd_status(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    if not is_admin(update.effective_user.id):
+        return
+    await send(context.bot, update.effective_user.id, MON.status_text(), mon_kb(), parse_mode=ParseMode.HTML)
 
 
 # ============================================================ CALLBACKS
@@ -1035,6 +1064,13 @@ async def on_cb(update: Update, context: ContextTypes.DEFAULT_TYPE):
             elif act in ("users", "pend"):
                 t, k = users_view(int(parts[2]) if len(parts) > 2 else 0, act == "pend")
                 await edit(q, t, k)
+            elif act == "mon":
+                await edit(q, MON.status_text(), mon_kb())
+            elif act == "monm":
+                await edit(q, MON.markets_text(), markets_kb())
+            elif act == "mk" and len(parts) > 2:
+                m = parts[2]
+                await edit(q, MON.market_detail(m), kb([[("🔄 Жаңарту", f"a:mk:{m}")], [("⬅️ Нарықтар", "a:monm")]]))
             elif act == "stats":
                 a = sum(1 for u in users.values() if u["status"] == "active")
                 pen = sum(1 for u in users.values() if u["status"] in ("pending", "approved", "awaiting_tv"))
@@ -1187,7 +1223,8 @@ async def h_link_post(request: web.Request):
 
 
 async def h_health(request: web.Request):
-    return web.json_response({"status": "alive"})
+    h = MON.health()
+    return web.json_response(h, status=200 if h["status"] == "alive" else 503)
 
 
 def build_web_app():
@@ -1214,10 +1251,13 @@ async def post_init(app: Application):
     await web.TCPSite(runner, "0.0.0.0", PORT).start()
     app.bot_data["runner"] = runner
     await app.bot.set_my_commands([BotCommand("start", "Бастау"), BotCommand("admin", "Админ панелі")])
+    MON.polling_ok = lambda: bool(app.updater and app.updater.running)
+    MON.start()
     log.info("Сервер іске қосылды: порт %s, бас админдер: %s", PORT, len(owner_ids()))
 
 
 async def post_shutdown(app: Application):
+    await MON.stop()
     r = app.bot_data.get("runner")
     if r:
         await r.cleanup()
@@ -1237,9 +1277,11 @@ def main():
         asyncio.get_event_loop()
     except RuntimeError:
         asyncio.set_event_loop(asyncio.new_event_loop())
-    tg_app = Application.builder().token(BOT_TOKEN).post_init(post_init).post_shutdown(post_shutdown).build()
+    tg_app = (Application.builder().token(BOT_TOKEN).post_init(post_init).post_shutdown(post_shutdown)
+              .connect_timeout(10).read_timeout(20).write_timeout(30).build())
     tg_app.add_handler(CommandHandler("start", cmd_start))
     tg_app.add_handler(CommandHandler("admin", cmd_admin))
+    tg_app.add_handler(CommandHandler("status", cmd_status))
     tg_app.add_handler(CallbackQueryHandler(on_cb))
     tg_app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, on_text))
     tg_app.add_error_handler(on_error)
