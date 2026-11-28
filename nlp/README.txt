@@ -1,6 +1,7 @@
 TREDIS NLP
 ==========
 intent/                  trained intent router (fine-tuned multilingual MiniLM), see intent/README.md
+docs/                    report, technical documentation and defense slides (docx, pptx)
 python tredis_nlp.py     # rule-based prototype: demo and evaluation (no dependencies, Python 3.9+)
 python eval_components.py  # re-runs the slot-filling and alert-to-text checks
 
