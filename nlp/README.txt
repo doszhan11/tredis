@@ -1,6 +1,8 @@
-TREDIS NLP prototype
-====================
-python tredis_nlp.py     # runs the demo and the evaluation (no dependencies, Python 3.9+)
+TREDIS NLP
+==========
+intent/                  trained intent router (fine-tuned multilingual MiniLM), see intent/README.md
+python tredis_nlp.py     # rule-based prototype: demo and evaluation (no dependencies, Python 3.9+)
+python eval_components.py  # re-runs the slot-filling and alert-to-text checks
 
 Files
 - tredis_nlp.py     text -> alert settings (baseline and improved parser), alert JSON -> text (Kazakh, Russian, English)

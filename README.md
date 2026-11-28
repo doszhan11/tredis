@@ -15,7 +15,7 @@ Team: Dosjan Tuimebayev (CEO, product), Daniel Eradilov (co-founder, bot and AI)
 | [`database/`](database) | Supabase schema and seed data shared by the bots | Supabase project `wiyrgilgxupqhwpsvssu` |
 | [`platform/`](platform) | Learning platform tradeacademy.world (code still to be added) | Railway `trading-academy` |
 | [`landing/`](landing) | Landing page RU/EN for the startup course (SIS1) | static |
-| [`nlp/`](nlp) | NLP prototype: text → alert settings and alert JSON → text in KZ/RU/EN, with evaluation | local |
+| [`nlp/`](nlp) | NLP: intent router (fine-tuned multilingual MiniLM, `nlp/intent`), text → alert settings and alert JSON → text in KZ/RU/EN, with evaluation | local |
 | [`docs/`](docs) | Interactive concept demo of the AI assistant | static |
 | [`business/`](business) | Pitch decks, unit economics, P&L, Agile Scrum backlog, CustDev, competitors, team | — |
 
