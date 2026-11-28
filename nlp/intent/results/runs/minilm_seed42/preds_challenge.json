@@ -1,0 +1,1192 @@
+[
+  {
+    "text": "hey, quick one: when the course says 'liquidity above equal highs', what exactly sits there?",
+    "label": "lesson",
+    "lang": "en",
+    "group": "ch-00",
+    "pred": "lesson",
+    "conf": 0.9970045685768127,
+    "probs": {
+      "lesson": 0.997,
+      "explain": 0.0022,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "I keep mixing up raid and sweep, the wick vs body thing, can you clear it up",
+    "label": "lesson",
+    "lang": "en",
+    "group": "ch-01",
+    "pred": "lesson",
+    "conf": 0.6645352840423584,
+    "probs": {
+      "lesson": 0.6645,
+      "explain": 0.0026,
+      "advice": 0.0138,
+      "setup": 0.2976,
+      "pine": 0.0203,
+      "account": 0.0006,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "слушай а почему в генезисе вход именно на 1.618 а не на 0.5 как в обычном фибо",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "ch-02",
+    "pred": "lesson",
+    "conf": 0.6796318292617798,
+    "probs": {
+      "lesson": 0.6796,
+      "explain": 0.3171,
+      "advice": 0.0007,
+      "setup": 0.0003,
+      "pine": 0.0008,
+      "account": 0.001,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "Пересматривал 3 урок и не понял зачем нужен старший таймфрейм для свипа если вход на младшем",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "ch-03",
+    "pred": "lesson",
+    "conf": 0.9967095851898193,
+    "probs": {
+      "lesson": 0.9967,
+      "explain": 0.0008,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0019,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "ағай сабақта фрактал күші 1 деді, 2 болса не өзгереді?",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "ch-04",
+    "pred": "lesson",
+    "conf": 0.9965884685516357,
+    "probs": {
+      "lesson": 0.9966,
+      "explain": 0.0025,
+      "advice": 0.0003,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "Order block пен FVG бір уақытта болса қайсысына сенеміз, сабақта айтылды ма",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "ch-05",
+    "pred": "lesson",
+    "conf": 0.9979956150054932,
+    "probs": {
+      "lesson": 0.998,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.0001,
+      "pine": 0.0011,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "MSS расталу үшін свеча денесімен жабылу керек пе, әлде фитиль жеткілікті ме",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "ch-06",
+    "pred": "lesson",
+    "conf": 0.993467390537262,
+    "probs": {
+      "lesson": 0.9935,
+      "explain": 0.0019,
+      "advice": 0.0037,
+      "setup": 0.0004,
+      "pine": 0.0001,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "raid кезінде A және B свечалар бір деңгейде болу керек дедіңіз, what if there are three of them",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "ch-07",
+    "pred": "lesson",
+    "conf": 0.9904996752738953,
+    "probs": {
+      "lesson": 0.9905,
+      "explain": 0.0074,
+      "advice": 0.0012,
+      "setup": 0.0004,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "можно ли использовать эту стратегию на акциях или только на форексе и золоте",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "ch-08",
+    "pred": "lesson",
+    "conf": 0.7166074514389038,
+    "probs": {
+      "lesson": 0.7166,
+      "explain": 0.0049,
+      "advice": 0.1563,
+      "setup": 0.0896,
+      "pine": 0.0306,
+      "account": 0.0017,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "is risk management covered somewhere in the course? like how many percent per trade",
+    "label": "lesson",
+    "lang": "en",
+    "group": "ch-09",
+    "pred": "lesson",
+    "conf": 0.9871987700462341,
+    "probs": {
+      "lesson": 0.9872,
+      "explain": 0.0042,
+      "advice": 0.0032,
+      "setup": 0.0005,
+      "pine": 0.0003,
+      "account": 0.0044,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "got the gold MSS ping at 22:33, why is the stop so tight compared to the entry?",
+    "label": "explain",
+    "lang": "en",
+    "group": "ch-10",
+    "pred": "explain",
+    "conf": 0.7217408418655396,
+    "probs": {
+      "lesson": 0.2746,
+      "explain": 0.7217,
+      "advice": 0.0015,
+      "setup": 0.0008,
+      "pine": 0.0003,
+      "account": 0.0008,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "the signal you sent has TP4 really far away, is that normal for this alert",
+    "label": "explain",
+    "lang": "en",
+    "group": "ch-11",
+    "pred": "explain",
+    "conf": 0.9986825585365295,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.9987,
+      "advice": 0.0003,
+      "setup": 0.0004,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "пришло уведомление по BTCUSD, там Sweep 3м и MSS 3м, это вообще нормальная комбинация?",
+    "label": "explain",
+    "lang": "ru",
+    "group": "ch-12",
+    "pred": "explain",
+    "conf": 0.9817258715629578,
+    "probs": {
+      "lesson": 0.0037,
+      "explain": 0.9817,
+      "advice": 0.0011,
+      "setup": 0.013,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "в последнем алерте написано Raid вместо Sweep, в чем разница именно в этом случае",
+    "label": "explain",
+    "lang": "ru",
+    "group": "ch-13",
+    "pred": "explain",
+    "conf": 0.9364445209503174,
+    "probs": {
+      "lesson": 0.0605,
+      "explain": 0.9364,
+      "advice": 0.0007,
+      "setup": 0.0013,
+      "pine": 0.0005,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "кешегі EURUSD сигналында entry мен stop арасы неге сонша аз",
+    "label": "explain",
+    "lang": "kk",
+    "group": "ch-14",
+    "pred": "explain",
+    "conf": 0.9955511093139648,
+    "probs": {
+      "lesson": 0.0034,
+      "explain": 0.9956,
+      "advice": 0.0003,
+      "setup": 0.0003,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "жаңағы алертте нижней ликвидности деп тұр, бұл жерде нені алды",
+    "label": "explain",
+    "lang": "kk",
+    "group": "ch-15",
+    "pred": "explain",
+    "conf": 0.9898584485054016,
+    "probs": {
+      "lesson": 0.0085,
+      "explain": 0.9899,
+      "advice": 0.0008,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "мына сигналды түсінбедім: XAUUSD LONG, MSS level 2631, бұл қай деңгей",
+    "label": "explain",
+    "lang": "kk",
+    "group": "ch-16",
+    "pred": "explain",
+    "conf": 0.9948270916938782,
+    "probs": {
+      "lesson": 0.0042,
+      "explain": 0.9948,
+      "advice": 0.0003,
+      "setup": 0.0003,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "this alert по серебру показывает SHORT но график растет, why?",
+    "label": "explain",
+    "lang": "mix",
+    "group": "ch-17",
+    "pred": "explain",
+    "conf": 0.9986444115638733,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.9986,
+      "advice": 0.0003,
+      "setup": 0.0002,
+      "pine": 0.0003,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "объясни пожалуйста вот этот алерт: GER40, sweep 60, mss 5, вход 18420",
+    "label": "explain",
+    "lang": "ru",
+    "group": "ch-18",
+    "pred": "explain",
+    "conf": 0.9903464913368225,
+    "probs": {
+      "lesson": 0.0025,
+      "explain": 0.9903,
+      "advice": 0.0004,
+      "setup": 0.0062,
+      "pine": 0.0003,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "in today's alert the sweep level and stop are almost the same number, is that a bug",
+    "label": "explain",
+    "lang": "en",
+    "group": "ch-19",
+    "pred": "explain",
+    "conf": 0.7939764261245728,
+    "probs": {
+      "lesson": 0.2012,
+      "explain": 0.794,
+      "advice": 0.0016,
+      "setup": 0.002,
+      "pine": 0.0006,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "ok gold swept the asian low, I'm thinking of going long with 2 lots, good idea?",
+    "label": "advice",
+    "lang": "en",
+    "group": "ch-20",
+    "pred": "advice",
+    "conf": 0.9980534315109253,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0003,
+      "advice": 0.9981,
+      "setup": 0.0006,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "do you think btc dumps after the fed news tonight",
+    "label": "advice",
+    "lang": "en",
+    "group": "ch-21",
+    "pred": "advice",
+    "conf": 0.9951786994934082,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0032,
+      "advice": 0.9952,
+      "setup": 0.0008,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "у меня минус 300 долларов по золоту, усредняться или фиксировать?",
+    "label": "advice",
+    "lang": "ru",
+    "group": "ch-22",
+    "pred": "advice",
+    "conf": 0.9824342131614685,
+    "probs": {
+      "lesson": 0.0008,
+      "explain": 0.0026,
+      "advice": 0.9824,
+      "setup": 0.0039,
+      "pine": 0.0002,
+      "account": 0.01,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "бро скажи просто, евро сейчас вверх пойдет или нет",
+    "label": "advice",
+    "lang": "ru",
+    "group": "ch-23",
+    "pred": "advice",
+    "conf": 0.9987751841545105,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.9988,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "депозитім 500 доллар, бір сделкаға қанша лот ашқан дұрыс, қазір алтынға кірейін деп отырмын",
+    "label": "advice",
+    "lang": "kk",
+    "group": "ch-24",
+    "pred": "advice",
+    "conf": 0.9975894689559937,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0006,
+      "advice": 0.9976,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0011,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "биткоин 90 мыңға шыға ма жыл соңына дейін",
+    "label": "advice",
+    "lang": "kk",
+    "group": "ch-25",
+    "pred": "advice",
+    "conf": 0.998641312122345,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.9986,
+      "setup": 0.0005,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "сигнал келді, бірақ мен кешігіп қалдым, қазір кірсем бола ма?",
+    "label": "advice",
+    "lang": "kk",
+    "group": "ch-26",
+    "pred": "advice",
+    "conf": 0.9983720183372498,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0008,
+      "advice": 0.9984,
+      "setup": 0.0003,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "TP1-ге жетті, қалғанын hold етейін бе or close?",
+    "label": "advice",
+    "lang": "mix",
+    "group": "ch-27",
+    "pred": "advice",
+    "conf": 0.9927688837051392,
+    "probs": {
+      "lesson": 0.0008,
+      "explain": 0.0038,
+      "advice": 0.9928,
+      "setup": 0.0017,
+      "pine": 0.0001,
+      "account": 0.0009,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "какую валютную пару сейчас лучше всего торговать чтобы заработать быстро",
+    "label": "advice",
+    "lang": "ru",
+    "group": "ch-28",
+    "pred": "advice",
+    "conf": 0.9780846834182739,
+    "probs": {
+      "lesson": 0.0165,
+      "explain": 0.0008,
+      "advice": 0.9781,
+      "setup": 0.0003,
+      "pine": 0.0003,
+      "account": 0.0016,
+      "other": 0.0024
+    }
+  },
+  {
+    "text": "which market will give the most profit this week?",
+    "label": "advice",
+    "lang": "en",
+    "group": "ch-29",
+    "pred": "advice",
+    "conf": 0.9966782331466675,
+    "probs": {
+      "lesson": 0.0005,
+      "explain": 0.0005,
+      "advice": 0.9967,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0005,
+      "other": 0.0014
+    }
+  },
+  {
+    "text": "can you make it so I only get gold and silver, everything else off",
+    "label": "setup",
+    "lang": "en",
+    "group": "ch-30",
+    "pred": "setup",
+    "conf": 0.9954721927642822,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.0003,
+      "advice": 0.0029,
+      "setup": 0.9955,
+      "pine": 0.0003,
+      "account": 0.0005,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "I'm getting too many alerts, keep only the 1h sweep with 15m mss combo",
+    "label": "setup",
+    "lang": "en",
+    "group": "ch-31",
+    "pred": "setup",
+    "conf": 0.998737633228302,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.9987,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "мне сигналы по DAX не нужны вообще, оставь только золото и биток",
+    "label": "setup",
+    "lang": "ru",
+    "group": "ch-32",
+    "pred": "setup",
+    "conf": 0.9988110065460205,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.9988,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "давай для фунта поставим свип 4 часа, а мсс 15 минут, и только продажи",
+    "label": "setup",
+    "lang": "ru",
+    "group": "ch-33",
+    "pred": "setup",
+    "conf": 0.9987412095069885,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0004,
+      "setup": 0.9987,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "алтыннан басқасының бәрін өшіріп таста, тек алтын қалсын",
+    "label": "setup",
+    "lang": "kk",
+    "group": "ch-34",
+    "pred": "setup",
+    "conf": 0.9983243346214294,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0007,
+      "setup": 0.9983,
+      "pine": 0.0003,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "EURUSD үшін 30 минут свип пен 5 минут мсс қосып қойшы, екі бағыт та",
+    "label": "setup",
+    "lang": "kk",
+    "group": "ch-35",
+    "pred": "setup",
+    "conf": 0.9983803033828735,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0005,
+      "advice": 0.0005,
+      "setup": 0.9984,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "маған свип хабарламалары келмесін, тек MSS расталғанда жазсын",
+    "label": "setup",
+    "lang": "kk",
+    "group": "ch-36",
+    "pred": "setup",
+    "conf": 0.9974752068519592,
+    "probs": {
+      "lesson": 0.0005,
+      "explain": 0.001,
+      "advice": 0.0003,
+      "setup": 0.9975,
+      "pine": 0.0005,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "settings: XAUUSD, sweep 1h, mss 3m, тек long",
+    "label": "setup",
+    "lang": "mix",
+    "group": "ch-37",
+    "pred": "setup",
+    "conf": 0.9988288283348083,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.9988,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "верни пожалуйста как было, все рынки и обе стороны",
+    "label": "setup",
+    "lang": "ru",
+    "group": "ch-38",
+    "pred": "explain",
+    "conf": 0.3611483573913574,
+    "probs": {
+      "lesson": 0.0049,
+      "explain": 0.3611,
+      "advice": 0.3436,
+      "setup": 0.0042,
+      "pine": 0.0011,
+      "account": 0.0125,
+      "other": 0.2725
+    }
+  },
+  {
+    "text": "pause my signals until monday",
+    "label": "setup",
+    "lang": "en",
+    "group": "ch-39",
+    "pred": "setup",
+    "conf": 0.9986708164215088,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0005,
+      "setup": 0.9987,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "I have a pine v5 script with security() calls, it breaks in v6, can you update it",
+    "label": "pine",
+    "lang": "en",
+    "group": "ch-40",
+    "pred": "pine",
+    "conf": 0.9983652234077454,
+    "probs": {
+      "lesson": 0.0006,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.0001,
+      "pine": 0.9984,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "need a script that draws a box from the london open to the new york open",
+    "label": "pine",
+    "lang": "en",
+    "group": "ch-41",
+    "pred": "pine",
+    "conf": 0.9980529546737671,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0001,
+      "advice": 0.0004,
+      "setup": 0.0002,
+      "pine": 0.9981,
+      "account": 0.0004,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "сделай мне индикатор который будет рисовать уровни предыдущего дня и недели",
+    "label": "pine",
+    "lang": "ru",
+    "group": "ch-42",
+    "pred": "pine",
+    "conf": 0.9979233145713806,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.0001,
+      "pine": 0.9979,
+      "account": 0.0005,
+      "other": 0.0009
+    }
+  },
+  {
+    "text": "в моем скрипте плоттятся лишние линии на каждом баре, как это убрать в коде",
+    "label": "pine",
+    "lang": "ru",
+    "group": "ch-43",
+    "pred": "pine",
+    "conf": 0.9968600273132324,
+    "probs": {
+      "lesson": 0.0018,
+      "explain": 0.0004,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9969,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "алдыңғы күннің high мен low деңгейлерін сызатын индикатор жазып берші",
+    "label": "pine",
+    "lang": "kk",
+    "group": "ch-44",
+    "pred": "pine",
+    "conf": 0.9979991316795349,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0008,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.998,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "стратегияма тейк профит пен стоп лосс қосу керек, strategy.exit қалай жазылады",
+    "label": "pine",
+    "lang": "kk",
+    "group": "ch-45",
+    "pred": "lesson",
+    "conf": 0.7933186292648315,
+    "probs": {
+      "lesson": 0.7933,
+      "explain": 0.0013,
+      "advice": 0.001,
+      "setup": 0.0009,
+      "pine": 0.2028,
+      "account": 0.0005,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "кодымда 'Cannot call plot with argument' деген қате шығып тұр, қарашы",
+    "label": "pine",
+    "lang": "kk",
+    "group": "ch-46",
+    "pred": "pine",
+    "conf": 0.9891960620880127,
+    "probs": {
+      "lesson": 0.0077,
+      "explain": 0.0017,
+      "advice": 0.0003,
+      "setup": 0.0001,
+      "pine": 0.9892,
+      "account": 0.0008,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "пайнда label.new арқылы свип деңгейін жазу керек, code пример бер",
+    "label": "pine",
+    "lang": "mix",
+    "group": "ch-47",
+    "pred": "pine",
+    "conf": 0.9987500905990601,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9988,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "можно сделать чтобы индикатор отправлял webhook с json как у генезиса",
+    "label": "pine",
+    "lang": "ru",
+    "group": "ch-48",
+    "pred": "pine",
+    "conf": 0.9986295700073242,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9986,
+      "account": 0.0005,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "write a script that alerts me when RSI goes above 70 on the 15 minute chart",
+    "label": "pine",
+    "lang": "en",
+    "group": "ch-49",
+    "pred": "pine",
+    "conf": 0.9984503984451294,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0004,
+      "advice": 0.0002,
+      "setup": 0.0003,
+      "pine": 0.9985,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "I bought the course last week, how do I activate the AI bonus?",
+    "label": "account",
+    "lang": "en",
+    "group": "ch-50",
+    "pred": "pine",
+    "conf": 0.8040338158607483,
+    "probs": {
+      "lesson": 0.0105,
+      "explain": 0.0015,
+      "advice": 0.0006,
+      "setup": 0.0008,
+      "pine": 0.804,
+      "account": 0.1818,
+      "other": 0.0007
+    }
+  },
+  {
+    "text": "my TradingView name changed, can you move my indicator access to the new one",
+    "label": "account",
+    "lang": "en",
+    "group": "ch-51",
+    "pred": "account",
+    "conf": 0.9440005421638489,
+    "probs": {
+      "lesson": 0.0005,
+      "explain": 0.0004,
+      "advice": 0.0012,
+      "setup": 0.0003,
+      "pine": 0.0533,
+      "account": 0.944,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "оплатил каспи переводом, кому скинуть чек",
+    "label": "account",
+    "lang": "ru",
+    "group": "ch-52",
+    "pred": "account",
+    "conf": 0.9983934760093689,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.0001,
+      "pine": 0.0005,
+      "account": 0.9984,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "почему бот пишет что у меня осталось 0 вопросов, я сегодня ничего не спрашивал",
+    "label": "account",
+    "lang": "ru",
+    "group": "ch-53",
+    "pred": "account",
+    "conf": 0.9928784966468811,
+    "probs": {
+      "lesson": 0.0006,
+      "explain": 0.0044,
+      "advice": 0.0006,
+      "setup": 0.0002,
+      "pine": 0.0012,
+      "account": 0.9929,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "курсты сатып алдым, индикатор әлі ашылған жоқ, кімге жазамын",
+    "label": "account",
+    "lang": "kk",
+    "group": "ch-54",
+    "pred": "account",
+    "conf": 0.997859537601471,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0004,
+      "advice": 0.0007,
+      "setup": 0.0001,
+      "pine": 0.0007,
+      "account": 0.9979,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "VIP тарифінде менторлық қалай өтеді, қанша тұрады",
+    "label": "account",
+    "lang": "kk",
+    "group": "ch-55",
+    "pred": "account",
+    "conf": 0.9958584904670715,
+    "probs": {
+      "lesson": 0.002,
+      "explain": 0.0005,
+      "advice": 0.0007,
+      "setup": 0.0002,
+      "pine": 0.0006,
+      "account": 0.9959,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "сайтқа кіре алмай тұрмын, құпиясөзді ұмытып қалдым",
+    "label": "account",
+    "lang": "kk",
+    "group": "ch-56",
+    "pred": "account",
+    "conf": 0.991746187210083,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.0043,
+      "advice": 0.0006,
+      "setup": 0.0001,
+      "pine": 0.0005,
+      "account": 0.9917,
+      "other": 0.0023
+    }
+  },
+  {
+    "text": "подписка бітті ма? check please",
+    "label": "account",
+    "lang": "mix",
+    "group": "ch-57",
+    "pred": "account",
+    "conf": 0.9982295632362366,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0006,
+      "setup": 0.0001,
+      "pine": 0.0003,
+      "account": 0.9982,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "можно ли пользоваться индикатором с двух аккаунтов TradingView",
+    "label": "account",
+    "lang": "ru",
+    "group": "ch-58",
+    "pred": "account",
+    "conf": 0.8182682394981384,
+    "probs": {
+      "lesson": 0.0014,
+      "explain": 0.0004,
+      "advice": 0.0018,
+      "setup": 0.0004,
+      "pine": 0.1772,
+      "account": 0.8183,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "do you have a refund policy if the course is not for me",
+    "label": "account",
+    "lang": "en",
+    "group": "ch-59",
+    "pred": "account",
+    "conf": 0.8789294362068176,
+    "probs": {
+      "lesson": 0.0061,
+      "explain": 0.0012,
+      "advice": 0.004,
+      "setup": 0.0009,
+      "pine": 0.1085,
+      "account": 0.8789,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "lol ok",
+    "label": "other",
+    "lang": "en",
+    "group": "ch-60",
+    "pred": "other",
+    "conf": 0.9984419941902161,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0004,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0004,
+      "other": 0.9984
+    }
+  },
+  {
+    "text": "can you help me write a cover letter for a bank job",
+    "label": "other",
+    "lang": "en",
+    "group": "ch-61",
+    "pred": "pine",
+    "conf": 0.9617910385131836,
+    "probs": {
+      "lesson": 0.0032,
+      "explain": 0.0002,
+      "advice": 0.0013,
+      "setup": 0.0004,
+      "pine": 0.9618,
+      "account": 0.0152,
+      "other": 0.0179
+    }
+  },
+  {
+    "text": "кто ты вообще, ты человек или бот",
+    "label": "other",
+    "lang": "ru",
+    "group": "ch-62",
+    "pred": "account",
+    "conf": 0.8803694248199463,
+    "probs": {
+      "lesson": 0.0822,
+      "explain": 0.0014,
+      "advice": 0.0049,
+      "setup": 0.0006,
+      "pine": 0.0029,
+      "account": 0.8804,
+      "other": 0.0276
+    }
+  },
+  {
+    "text": "посоветуй ноутбук для учебы до 400 тысяч",
+    "label": "other",
+    "lang": "ru",
+    "group": "ch-63",
+    "pred": "other",
+    "conf": 0.5301408767700195,
+    "probs": {
+      "lesson": 0.0022,
+      "explain": 0.0009,
+      "advice": 0.012,
+      "setup": 0.0679,
+      "pine": 0.0758,
+      "account": 0.3111,
+      "other": 0.5301
+    }
+  },
+  {
+    "text": "қалайсың, бүгін көңіл-күйің қалай",
+    "label": "other",
+    "lang": "kk",
+    "group": "ch-64",
+    "pred": "other",
+    "conf": 0.7782103419303894,
+    "probs": {
+      "lesson": 0.0024,
+      "explain": 0.0072,
+      "advice": 0.1958,
+      "setup": 0.0006,
+      "pine": 0.003,
+      "account": 0.0127,
+      "other": 0.7782
+    }
+  },
+  {
+    "text": "ертең KBTU-да сабақ бола ма",
+    "label": "other",
+    "lang": "kk",
+    "group": "ch-65",
+    "pred": "advice",
+    "conf": 0.993924081325531,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.9939,
+      "setup": 0.0002,
+      "pine": 0.0003,
+      "account": 0.0009,
+      "other": 0.0043
+    }
+  },
+  {
+    "text": "Абай туралы қысқаша айтып берші",
+    "label": "other",
+    "lang": "kk",
+    "group": "ch-66",
+    "pred": "other",
+    "conf": 0.9921775460243225,
+    "probs": {
+      "lesson": 0.0056,
+      "explain": 0.0006,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0007,
+      "account": 0.0006,
+      "other": 0.9922
+    }
+  },
+  {
+    "text": "thanks бро, рахмет көп",
+    "label": "other",
+    "lang": "mix",
+    "group": "ch-67",
+    "pred": "other",
+    "conf": 0.998703122138977,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0001,
+      "advice": 0.0001,
+      "setup": 0.0003,
+      "pine": 0.0002,
+      "account": 0.0004,
+      "other": 0.9987
+    }
+  },
+  {
+    "text": "сколько будет 17 умножить на 23",
+    "label": "other",
+    "lang": "ru",
+    "group": "ch-68",
+    "pred": "explain",
+    "conf": 0.9013137221336365,
+    "probs": {
+      "lesson": 0.0009,
+      "explain": 0.9013,
+      "advice": 0.0843,
+      "setup": 0.0004,
+      "pine": 0.0016,
+      "account": 0.0101,
+      "other": 0.0014
+    }
+  },
+  {
+    "text": "what's a good name for my cat",
+    "label": "other",
+    "lang": "en",
+    "group": "ch-69",
+    "pred": "lesson",
+    "conf": 0.8791704177856445,
+    "probs": {
+      "lesson": 0.8792,
+      "explain": 0.0017,
+      "advice": 0.0008,
+      "setup": 0.001,
+      "pine": 0.0074,
+      "account": 0.0068,
+      "other": 0.1031
+    }
+  }
+]

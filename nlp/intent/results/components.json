@@ -1,0 +1,23 @@
+{
+ "slot_baseline": {
+  "market": 0.46,
+  "sweep_tf": 0.28,
+  "mss_tf": 0.26,
+  "direction": 0.84,
+  "exact": 0.16,
+  "n": 50
+ },
+ "slot_improved": {
+  "market": 1.0,
+  "sweep_tf": 1.0,
+  "mss_tf": 1.0,
+  "direction": 1.0,
+  "exact": 1.0,
+  "n": 50
+ },
+ "nlg": {
+  "texts": 600,
+  "unfaithful": 0,
+  "examples": []
+ }
+}

@@ -1,0 +1,36 @@
+
+seed 13 ep  1 train 1.6531 val 0.9281 valF1 0.7833 valAcc 0.7929 (20s)
+seed 13 ep  2 train 0.2881 val 0.2880 valF1 0.9116 valAcc 0.9071 (20s)
+seed 13 ep  3 train 0.0145 val 0.1848 valF1 0.9422 valAcc 0.9429 (19s)
+seed 13 ep  4 train 0.0032 val 0.1562 valF1 0.9426 valAcc 0.9429 (20s)
+seed 13 ep  5 train 0.0018 val 0.2014 valF1 0.9500 valAcc 0.9500 (19s)
+seed 13 ep  6 train 0.0014 val 0.1969 valF1 0.9500 valAcc 0.9500 (19s)
+seed 13 ep  7 train 0.0011 val 0.1921 valF1 0.9423 valAcc 0.9429 (19s)
+seed 13 ep  8 train 0.0010 val 0.1934 valF1 0.9423 valAcc 0.9429 (19s)
+seed 13 ep  9 train 0.0009 val 0.1866 valF1 0.9494 valAcc 0.9500 (18s)
+early stop after epoch 9
+seed 13: best epoch 6, 171s, trainable 21,642,247 of 117,656,455
+
+seed 42 ep  1 train 1.6295 val 0.8367 valF1 0.8240 valAcc 0.8214 (19s)
+seed 42 ep  2 train 0.2830 val 0.3232 valF1 0.9081 valAcc 0.9071 (18s)
+seed 42 ep  3 train 0.0226 val 0.1602 valF1 0.9419 valAcc 0.9429 (18s)
+seed 42 ep  4 train 0.0033 val 0.2149 valF1 0.9363 valAcc 0.9357 (19s)
+seed 42 ep  5 train 0.0036 val 0.1418 valF1 0.9640 valAcc 0.9643 (19s)
+seed 42 ep  6 train 0.0015 val 0.2552 valF1 0.9296 valAcc 0.9286 (18s)
+seed 42 ep  7 train 0.0012 val 0.1875 valF1 0.9364 valAcc 0.9357 (18s)
+seed 42 ep  8 train 0.0010 val 0.1632 valF1 0.9364 valAcc 0.9357 (19s)
+early stop after epoch 8
+seed 42: best epoch 5, 148s, trainable 21,642,247 of 117,656,455
+
+seed 7 ep  1 train 1.6162 val 0.8844 valF1 0.7631 valAcc 0.7714 (19s)
+seed 7 ep  2 train 0.2726 val 0.1648 valF1 0.9555 valAcc 0.9571 (19s)
+seed 7 ep  3 train 0.0146 val 0.1743 valF1 0.9399 valAcc 0.9429 (19s)
+seed 7 ep  4 train 0.0030 val 0.0901 valF1 0.9698 valAcc 0.9714 (18s)
+seed 7 ep  5 train 0.0018 val 0.0935 valF1 0.9698 valAcc 0.9714 (18s)
+seed 7 ep  6 train 0.0014 val 0.1030 valF1 0.9542 valAcc 0.9571 (18s)
+seed 7 ep  7 train 0.0012 val 0.1033 valF1 0.9688 valAcc 0.9714 (18s)
+early stop after epoch 7
+seed 7: best epoch 4, 130s, trainable 21,642,247 of 117,656,455
+tfidf selected char_wb (2, 5) 32.0 0.8001
+
+frozen selected C 0.5 0.9485

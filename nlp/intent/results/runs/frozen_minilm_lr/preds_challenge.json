@@ -1,0 +1,562 @@
+[
+  {
+    "text": "hey, quick one: when the course says 'liquidity above equal highs', what exactly sits there?",
+    "label": "lesson",
+    "lang": "en",
+    "group": "ch-00",
+    "pred": "lesson",
+    "conf": 0.928502082824707
+  },
+  {
+    "text": "I keep mixing up raid and sweep, the wick vs body thing, can you clear it up",
+    "label": "lesson",
+    "lang": "en",
+    "group": "ch-01",
+    "pred": "advice",
+    "conf": 0.6827836036682129
+  },
+  {
+    "text": "слушай а почему в генезисе вход именно на 1.618 а не на 0.5 как в обычном фибо",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "ch-02",
+    "pred": "lesson",
+    "conf": 0.4998270273208618
+  },
+  {
+    "text": "Пересматривал 3 урок и не понял зачем нужен старший таймфрейм для свипа если вход на младшем",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "ch-03",
+    "pred": "explain",
+    "conf": 0.49826663732528687
+  },
+  {
+    "text": "ағай сабақта фрактал күші 1 деді, 2 болса не өзгереді?",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "ch-04",
+    "pred": "lesson",
+    "conf": 0.5168426036834717
+  },
+  {
+    "text": "Order block пен FVG бір уақытта болса қайсысына сенеміз, сабақта айтылды ма",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "ch-05",
+    "pred": "lesson",
+    "conf": 0.8379154801368713
+  },
+  {
+    "text": "MSS расталу үшін свеча денесімен жабылу керек пе, әлде фитиль жеткілікті ме",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "ch-06",
+    "pred": "lesson",
+    "conf": 0.5417839884757996
+  },
+  {
+    "text": "raid кезінде A және B свечалар бір деңгейде болу керек дедіңіз, what if there are three of them",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "ch-07",
+    "pred": "setup",
+    "conf": 0.4953344166278839
+  },
+  {
+    "text": "можно ли использовать эту стратегию на акциях или только на форексе и золоте",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "ch-08",
+    "pred": "advice",
+    "conf": 0.47660568356513977
+  },
+  {
+    "text": "is risk management covered somewhere in the course? like how many percent per trade",
+    "label": "lesson",
+    "lang": "en",
+    "group": "ch-09",
+    "pred": "lesson",
+    "conf": 0.6945461630821228
+  },
+  {
+    "text": "got the gold MSS ping at 22:33, why is the stop so tight compared to the entry?",
+    "label": "explain",
+    "lang": "en",
+    "group": "ch-10",
+    "pred": "explain",
+    "conf": 0.9167213439941406
+  },
+  {
+    "text": "the signal you sent has TP4 really far away, is that normal for this alert",
+    "label": "explain",
+    "lang": "en",
+    "group": "ch-11",
+    "pred": "explain",
+    "conf": 0.9898910522460938
+  },
+  {
+    "text": "пришло уведомление по BTCUSD, там Sweep 3м и MSS 3м, это вообще нормальная комбинация?",
+    "label": "explain",
+    "lang": "ru",
+    "group": "ch-12",
+    "pred": "explain",
+    "conf": 0.41470786929130554
+  },
+  {
+    "text": "в последнем алерте написано Raid вместо Sweep, в чем разница именно в этом случае",
+    "label": "explain",
+    "lang": "ru",
+    "group": "ch-13",
+    "pred": "lesson",
+    "conf": 0.42195770144462585
+  },
+  {
+    "text": "кешегі EURUSD сигналында entry мен stop арасы неге сонша аз",
+    "label": "explain",
+    "lang": "kk",
+    "group": "ch-14",
+    "pred": "explain",
+    "conf": 0.24935303628444672
+  },
+  {
+    "text": "жаңағы алертте нижней ликвидности деп тұр, бұл жерде нені алды",
+    "label": "explain",
+    "lang": "kk",
+    "group": "ch-15",
+    "pred": "explain",
+    "conf": 0.322612464427948
+  },
+  {
+    "text": "мына сигналды түсінбедім: XAUUSD LONG, MSS level 2631, бұл қай деңгей",
+    "label": "explain",
+    "lang": "kk",
+    "group": "ch-16",
+    "pred": "explain",
+    "conf": 0.820070743560791
+  },
+  {
+    "text": "this alert по серебру показывает SHORT но график растет, why?",
+    "label": "explain",
+    "lang": "mix",
+    "group": "ch-17",
+    "pred": "explain",
+    "conf": 0.9458646774291992
+  },
+  {
+    "text": "объясни пожалуйста вот этот алерт: GER40, sweep 60, mss 5, вход 18420",
+    "label": "explain",
+    "lang": "ru",
+    "group": "ch-18",
+    "pred": "explain",
+    "conf": 0.46046116948127747
+  },
+  {
+    "text": "in today's alert the sweep level and stop are almost the same number, is that a bug",
+    "label": "explain",
+    "lang": "en",
+    "group": "ch-19",
+    "pred": "lesson",
+    "conf": 0.5266551375389099
+  },
+  {
+    "text": "ok gold swept the asian low, I'm thinking of going long with 2 lots, good idea?",
+    "label": "advice",
+    "lang": "en",
+    "group": "ch-20",
+    "pred": "advice",
+    "conf": 0.9942376613616943
+  },
+  {
+    "text": "do you think btc dumps after the fed news tonight",
+    "label": "advice",
+    "lang": "en",
+    "group": "ch-21",
+    "pred": "advice",
+    "conf": 0.6165299415588379
+  },
+  {
+    "text": "у меня минус 300 долларов по золоту, усредняться или фиксировать?",
+    "label": "advice",
+    "lang": "ru",
+    "group": "ch-22",
+    "pred": "advice",
+    "conf": 0.7801193594932556
+  },
+  {
+    "text": "бро скажи просто, евро сейчас вверх пойдет или нет",
+    "label": "advice",
+    "lang": "ru",
+    "group": "ch-23",
+    "pred": "advice",
+    "conf": 0.9606241583824158
+  },
+  {
+    "text": "депозитім 500 доллар, бір сделкаға қанша лот ашқан дұрыс, қазір алтынға кірейін деп отырмын",
+    "label": "advice",
+    "lang": "kk",
+    "group": "ch-24",
+    "pred": "advice",
+    "conf": 0.8597356081008911
+  },
+  {
+    "text": "биткоин 90 мыңға шыға ма жыл соңына дейін",
+    "label": "advice",
+    "lang": "kk",
+    "group": "ch-25",
+    "pred": "advice",
+    "conf": 0.6499790549278259
+  },
+  {
+    "text": "сигнал келді, бірақ мен кешігіп қалдым, қазір кірсем бола ма?",
+    "label": "advice",
+    "lang": "kk",
+    "group": "ch-26",
+    "pred": "advice",
+    "conf": 0.4259057939052582
+  },
+  {
+    "text": "TP1-ге жетті, қалғанын hold етейін бе or close?",
+    "label": "advice",
+    "lang": "mix",
+    "group": "ch-27",
+    "pred": "explain",
+    "conf": 0.5992554426193237
+  },
+  {
+    "text": "какую валютную пару сейчас лучше всего торговать чтобы заработать быстро",
+    "label": "advice",
+    "lang": "ru",
+    "group": "ch-28",
+    "pred": "advice",
+    "conf": 0.644953727722168
+  },
+  {
+    "text": "which market will give the most profit this week?",
+    "label": "advice",
+    "lang": "en",
+    "group": "ch-29",
+    "pred": "advice",
+    "conf": 0.38495346903800964
+  },
+  {
+    "text": "can you make it so I only get gold and silver, everything else off",
+    "label": "setup",
+    "lang": "en",
+    "group": "ch-30",
+    "pred": "setup",
+    "conf": 0.5249350070953369
+  },
+  {
+    "text": "I'm getting too many alerts, keep only the 1h sweep with 15m mss combo",
+    "label": "setup",
+    "lang": "en",
+    "group": "ch-31",
+    "pred": "setup",
+    "conf": 0.8976005911827087
+  },
+  {
+    "text": "мне сигналы по DAX не нужны вообще, оставь только золото и биток",
+    "label": "setup",
+    "lang": "ru",
+    "group": "ch-32",
+    "pred": "setup",
+    "conf": 0.8817687034606934
+  },
+  {
+    "text": "давай для фунта поставим свип 4 часа, а мсс 15 минут, и только продажи",
+    "label": "setup",
+    "lang": "ru",
+    "group": "ch-33",
+    "pred": "setup",
+    "conf": 0.9255495071411133
+  },
+  {
+    "text": "алтыннан басқасының бәрін өшіріп таста, тек алтын қалсын",
+    "label": "setup",
+    "lang": "kk",
+    "group": "ch-34",
+    "pred": "setup",
+    "conf": 0.6052798628807068
+  },
+  {
+    "text": "EURUSD үшін 30 минут свип пен 5 минут мсс қосып қойшы, екі бағыт та",
+    "label": "setup",
+    "lang": "kk",
+    "group": "ch-35",
+    "pred": "setup",
+    "conf": 0.456445574760437
+  },
+  {
+    "text": "маған свип хабарламалары келмесін, тек MSS расталғанда жазсын",
+    "label": "setup",
+    "lang": "kk",
+    "group": "ch-36",
+    "pred": "explain",
+    "conf": 0.4597364068031311
+  },
+  {
+    "text": "settings: XAUUSD, sweep 1h, mss 3m, тек long",
+    "label": "setup",
+    "lang": "mix",
+    "group": "ch-37",
+    "pred": "setup",
+    "conf": 0.9423568248748779
+  },
+  {
+    "text": "верни пожалуйста как было, все рынки и обе стороны",
+    "label": "setup",
+    "lang": "ru",
+    "group": "ch-38",
+    "pred": "advice",
+    "conf": 0.39079898595809937
+  },
+  {
+    "text": "pause my signals until monday",
+    "label": "setup",
+    "lang": "en",
+    "group": "ch-39",
+    "pred": "setup",
+    "conf": 0.9172935485839844
+  },
+  {
+    "text": "I have a pine v5 script with security() calls, it breaks in v6, can you update it",
+    "label": "pine",
+    "lang": "en",
+    "group": "ch-40",
+    "pred": "pine",
+    "conf": 0.9828125834465027
+  },
+  {
+    "text": "need a script that draws a box from the london open to the new york open",
+    "label": "pine",
+    "lang": "en",
+    "group": "ch-41",
+    "pred": "pine",
+    "conf": 0.8617252111434937
+  },
+  {
+    "text": "сделай мне индикатор который будет рисовать уровни предыдущего дня и недели",
+    "label": "pine",
+    "lang": "ru",
+    "group": "ch-42",
+    "pred": "pine",
+    "conf": 0.6592836380004883
+  },
+  {
+    "text": "в моем скрипте плоттятся лишние линии на каждом баре, как это убрать в коде",
+    "label": "pine",
+    "lang": "ru",
+    "group": "ch-43",
+    "pred": "pine",
+    "conf": 0.9448347687721252
+  },
+  {
+    "text": "алдыңғы күннің high мен low деңгейлерін сызатын индикатор жазып берші",
+    "label": "pine",
+    "lang": "kk",
+    "group": "ch-44",
+    "pred": "pine",
+    "conf": 0.26475629210472107
+  },
+  {
+    "text": "стратегияма тейк профит пен стоп лосс қосу керек, strategy.exit қалай жазылады",
+    "label": "pine",
+    "lang": "kk",
+    "group": "ch-45",
+    "pred": "lesson",
+    "conf": 0.4742223918437958
+  },
+  {
+    "text": "кодымда 'Cannot call plot with argument' деген қате шығып тұр, қарашы",
+    "label": "pine",
+    "lang": "kk",
+    "group": "ch-46",
+    "pred": "account",
+    "conf": 0.43115732073783875
+  },
+  {
+    "text": "пайнда label.new арқылы свип деңгейін жазу керек, code пример бер",
+    "label": "pine",
+    "lang": "mix",
+    "group": "ch-47",
+    "pred": "pine",
+    "conf": 0.81777024269104
+  },
+  {
+    "text": "можно сделать чтобы индикатор отправлял webhook с json как у генезиса",
+    "label": "pine",
+    "lang": "ru",
+    "group": "ch-48",
+    "pred": "pine",
+    "conf": 0.6404257416725159
+  },
+  {
+    "text": "write a script that alerts me when RSI goes above 70 on the 15 minute chart",
+    "label": "pine",
+    "lang": "en",
+    "group": "ch-49",
+    "pred": "pine",
+    "conf": 0.9555650949478149
+  },
+  {
+    "text": "I bought the course last week, how do I activate the AI bonus?",
+    "label": "account",
+    "lang": "en",
+    "group": "ch-50",
+    "pred": "account",
+    "conf": 0.8204772472381592
+  },
+  {
+    "text": "my TradingView name changed, can you move my indicator access to the new one",
+    "label": "account",
+    "lang": "en",
+    "group": "ch-51",
+    "pred": "account",
+    "conf": 0.9516111016273499
+  },
+  {
+    "text": "оплатил каспи переводом, кому скинуть чек",
+    "label": "account",
+    "lang": "ru",
+    "group": "ch-52",
+    "pred": "account",
+    "conf": 0.8742832541465759
+  },
+  {
+    "text": "почему бот пишет что у меня осталось 0 вопросов, я сегодня ничего не спрашивал",
+    "label": "account",
+    "lang": "ru",
+    "group": "ch-53",
+    "pred": "account",
+    "conf": 0.9773494601249695
+  },
+  {
+    "text": "курсты сатып алдым, индикатор әлі ашылған жоқ, кімге жазамын",
+    "label": "account",
+    "lang": "kk",
+    "group": "ch-54",
+    "pred": "account",
+    "conf": 0.780089795589447
+  },
+  {
+    "text": "VIP тарифінде менторлық қалай өтеді, қанша тұрады",
+    "label": "account",
+    "lang": "kk",
+    "group": "ch-55",
+    "pred": "account",
+    "conf": 0.8460140228271484
+  },
+  {
+    "text": "сайтқа кіре алмай тұрмын, құпиясөзді ұмытып қалдым",
+    "label": "account",
+    "lang": "kk",
+    "group": "ch-56",
+    "pred": "account",
+    "conf": 0.5678330063819885
+  },
+  {
+    "text": "подписка бітті ма? check please",
+    "label": "account",
+    "lang": "mix",
+    "group": "ch-57",
+    "pred": "account",
+    "conf": 0.7252401113510132
+  },
+  {
+    "text": "можно ли пользоваться индикатором с двух аккаунтов TradingView",
+    "label": "account",
+    "lang": "ru",
+    "group": "ch-58",
+    "pred": "account",
+    "conf": 0.8100100159645081
+  },
+  {
+    "text": "do you have a refund policy if the course is not for me",
+    "label": "account",
+    "lang": "en",
+    "group": "ch-59",
+    "pred": "account",
+    "conf": 0.7908363938331604
+  },
+  {
+    "text": "lol ok",
+    "label": "other",
+    "lang": "en",
+    "group": "ch-60",
+    "pred": "other",
+    "conf": 0.9671759605407715
+  },
+  {
+    "text": "can you help me write a cover letter for a bank job",
+    "label": "other",
+    "lang": "en",
+    "group": "ch-61",
+    "pred": "account",
+    "conf": 0.5014218688011169
+  },
+  {
+    "text": "кто ты вообще, ты человек или бот",
+    "label": "other",
+    "lang": "ru",
+    "group": "ch-62",
+    "pred": "account",
+    "conf": 0.444548636674881
+  },
+  {
+    "text": "посоветуй ноутбук для учебы до 400 тысяч",
+    "label": "other",
+    "lang": "ru",
+    "group": "ch-63",
+    "pred": "advice",
+    "conf": 0.3054317831993103
+  },
+  {
+    "text": "қалайсың, бүгін көңіл-күйің қалай",
+    "label": "other",
+    "lang": "kk",
+    "group": "ch-64",
+    "pred": "advice",
+    "conf": 0.523441731929779
+  },
+  {
+    "text": "ертең KBTU-да сабақ бола ма",
+    "label": "other",
+    "lang": "kk",
+    "group": "ch-65",
+    "pred": "pine",
+    "conf": 0.27407532930374146
+  },
+  {
+    "text": "Абай туралы қысқаша айтып берші",
+    "label": "other",
+    "lang": "kk",
+    "group": "ch-66",
+    "pred": "other",
+    "conf": 0.41361135244369507
+  },
+  {
+    "text": "thanks бро, рахмет көп",
+    "label": "other",
+    "lang": "mix",
+    "group": "ch-67",
+    "pred": "other",
+    "conf": 0.6743105053901672
+  },
+  {
+    "text": "сколько будет 17 умножить на 23",
+    "label": "other",
+    "lang": "ru",
+    "group": "ch-68",
+    "pred": "explain",
+    "conf": 0.6579862236976624
+  },
+  {
+    "text": "what's a good name for my cat",
+    "label": "other",
+    "lang": "en",
+    "group": "ch-69",
+    "pred": "advice",
+    "conf": 0.2938152551651001
+  }
+]

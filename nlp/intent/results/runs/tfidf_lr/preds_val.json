@@ -1,0 +1,1122 @@
+[
+  {
+    "text": "why is the stop placed at the wick of the sweep candle",
+    "label": "lesson",
+    "lang": "en",
+    "group": "lesson-12",
+    "pred": "lesson",
+    "conf": 0.640793613622006
+  },
+  {
+    "text": "why is the stop placed at the wick of the sewep candle",
+    "label": "lesson",
+    "lang": "en",
+    "group": "lesson-12",
+    "pred": "lesson",
+    "conf": 0.6415097002827761
+  },
+  {
+    "text": "why is the stop placed at the wick of the sweep candle 🙏",
+    "label": "lesson",
+    "lang": "en",
+    "group": "lesson-12",
+    "pred": "lesson",
+    "conf": 0.6267619433932524
+  },
+  {
+    "text": "объясни простыми словами что такое ордре блок",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-14",
+    "pred": "lesson",
+    "conf": 0.9373418942163712
+  },
+  {
+    "text": "объясни простыми словами что аткое max block",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-14",
+    "pred": "lesson",
+    "conf": 0.8542863687609639
+  },
+  {
+    "text": "объясин простыми словами что такое стоп",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-14",
+    "pred": "lesson",
+    "conf": 0.7890503318746742
+  },
+  {
+    "text": "объясни простыми словами что такое FVG",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-14",
+    "pred": "lesson",
+    "conf": 0.9554424431198437
+  },
+  {
+    "text": "почему стоп ставят за тенью свечи свипа",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-24",
+    "pred": "lesson",
+    "conf": 0.36735820984556083
+  },
+  {
+    "text": "поечму стоп ставят за тенью свечи свипа",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-24",
+    "pred": "lesson",
+    "conf": 0.4810960874506874
+  },
+  {
+    "text": "почему стоп ставят за тенью свечи свипа 🙏",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-24",
+    "pred": "explain",
+    "conf": 0.3571933849988923
+  },
+  {
+    "text": "MAX block мен фибо деңгейлері айырмашылығы қандай",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-29",
+    "pred": "lesson",
+    "conf": 0.8180298907967403
+  },
+  {
+    "text": "тейк профит мен рейд айырмашылығы қнадай",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-29",
+    "pred": "lesson",
+    "conf": 0.5946964570627604
+  },
+  {
+    "text": "сәлем, рейд мен ликвидтілік жинау айырмашылығы қандай",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-29",
+    "pred": "lesson",
+    "conf": 0.7123637419313629
+  },
+  {
+    "text": "фрактал мен MSS айырмашылығы қандай",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-29",
+    "pred": "lesson",
+    "conf": 0.6726456104581466
+  },
+  {
+    "text": "стопты неге свип свечасының фитиліне қоямыз",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-37",
+    "pred": "lesson",
+    "conf": 0.8740446780202678
+  },
+  {
+    "text": "айтшы, стопты неге свип свечасының фтииліне қоямыз өтінем",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-37",
+    "pred": "lesson",
+    "conf": 0.773504904162726
+  },
+  {
+    "text": "ағай, стопты неге свип свечасының фитиліне қоямыз",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-37",
+    "pred": "lesson",
+    "conf": 0.8116356577550745
+  },
+  {
+    "text": "фибо 0 деңгейі нені блідіреді рахмет",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-39",
+    "pred": "lesson",
+    "conf": 0.4633480738472653
+  },
+  {
+    "text": "фибо 0 деңгейі нені білдіреді",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-39",
+    "pred": "lesson",
+    "conf": 0.4969601078875757
+  },
+  {
+    "text": "why did i get a bitcoin laert this morning",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-02",
+    "pred": "explain",
+    "conf": 0.23063947289281359
+  },
+  {
+    "text": "why did i get a gold alert 15:30",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-02",
+    "pred": "explain",
+    "conf": 0.5219032512955412
+  },
+  {
+    "text": "why did I get a bitcoin alert at 22:10",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-02",
+    "pred": "explain",
+    "conf": 0.7447884827116333
+  },
+  {
+    "text": "why did I get a gold alert at 22:10",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-02",
+    "pred": "explain",
+    "conf": 0.7013833803962602
+  },
+  {
+    "text": "what is TP2 in the last signal",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-03",
+    "pred": "explain",
+    "conf": 0.7445396718174996
+  },
+  {
+    "text": "what is tp2 in the last singal",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-03",
+    "pred": "explain",
+    "conf": 0.4923002101453739
+  },
+  {
+    "text": "what is TP2 in the last signal thanks",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-03",
+    "pred": "explain",
+    "conf": 0.5856358068630942
+  },
+  {
+    "text": "in this signal the stop is 2400.5, why there?",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-05",
+    "pred": "explain",
+    "conf": 0.5987753735059421
+  },
+  {
+    "text": "in this signal the stop is 2650, why there?",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-05",
+    "pred": "explain",
+    "conf": 0.6652823636500856
+  },
+  {
+    "text": "in this isgnal the stop is 2400.5, why there?",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-05",
+    "pred": "explain",
+    "conf": 0.5056991344153795
+  },
+  {
+    "text": "in this signal the stop is 84000, why there",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-05",
+    "pred": "explain",
+    "conf": 0.62430526227919
+  },
+  {
+    "text": "разбери последний сигнал по usdjpy",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-18",
+    "pred": "explain",
+    "conf": 0.6877315215018283
+  },
+  {
+    "text": "слушай, разбери последний сигнал по золоту",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-18",
+    "pred": "explain",
+    "conf": 0.6891822212515712
+  },
+  {
+    "text": "разбери последний сигнал по AUDUSD",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-18",
+    "pred": "explain",
+    "conf": 0.7326152299727282
+  },
+  {
+    "text": "разбери последний сигнал по фунту",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-18",
+    "pred": "explain",
+    "conf": 0.6866865515522327
+  },
+  {
+    "text": "объясни сигнал выше по шагам",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-23",
+    "pred": "explain",
+    "conf": 0.3882134448313713
+  },
+  {
+    "text": "объясни сигнал выше по шагам спасибо",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-23",
+    "pred": "setup",
+    "conf": 0.29412692872656804
+  },
+  {
+    "text": "подскажи, объясни сигнал выше по шагам",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-23",
+    "pred": "setup",
+    "conf": 0.2609645318441268
+  },
+  {
+    "text": "бұл алерт неге short деп тұр рахмет",
+    "label": "explain",
+    "lang": "kk",
+    "group": "explain-35",
+    "pred": "explain",
+    "conf": 0.9507514167864085
+  },
+  {
+    "text": "бұл алерт неге short деп тұр",
+    "label": "explain",
+    "lang": "kk",
+    "group": "explain-35",
+    "pred": "explain",
+    "conf": 0.9675623790612454
+  },
+  {
+    "text": "айтшы, бұл аелрт неге short деп тұр",
+    "label": "explain",
+    "lang": "kk",
+    "group": "explain-35",
+    "pred": "explain",
+    "conf": 0.7897889608720653
+  },
+  {
+    "text": "is it a good time to short XAGUSD",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-01",
+    "pred": "other",
+    "conf": 0.3548073362233352
+  },
+  {
+    "text": "is it a good time to short XAGSUD",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-01",
+    "pred": "other",
+    "conf": 0.5333112911423804
+  },
+  {
+    "text": "hey is it a good time to short xauusd thanks",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-01",
+    "pred": "other",
+    "conf": 0.7630718020340282
+  },
+  {
+    "text": "is it a good time to short ERUUSD",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-01",
+    "pred": "other",
+    "conf": 0.4252214068727373
+  },
+  {
+    "text": "hey where will the dax go today",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-02",
+    "pred": "advice",
+    "conf": 0.7344390252812201
+  },
+  {
+    "text": "where will GBPUSD go today",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-02",
+    "pred": "advice",
+    "conf": 0.920467455559528
+  },
+  {
+    "text": "where will bitcoin go today",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-02",
+    "pred": "advice",
+    "conf": 0.8526600220700928
+  },
+  {
+    "text": "pls where will the dax go today",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-02",
+    "pred": "advice",
+    "conf": 0.777768020793775
+  },
+  {
+    "text": "should I close my GBPUSD trade or hold thanks",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-06",
+    "pred": "advice",
+    "conf": 0.7378766247332003
+  },
+  {
+    "text": "should i close my xagusd rtade or hold pls",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-06",
+    "pred": "advice",
+    "conf": 0.8325067264451029
+  },
+  {
+    "text": "should i close my the dax trade or hold pls",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-06",
+    "pred": "advice",
+    "conf": 0.7580156883152789
+  },
+  {
+    "text": "should I close my the DAX trade or hold",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-06",
+    "pred": "advice",
+    "conf": 0.8168051288252662
+  },
+  {
+    "text": "стоит ли шотрить DAX сейчас",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-13",
+    "pred": "advice",
+    "conf": 0.947638494070667
+  },
+  {
+    "text": "стоит ли шортить usdjpy сейчас",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-13",
+    "pred": "advice",
+    "conf": 0.9505933833587221
+  },
+  {
+    "text": "стоит ли шортить dax сейчас",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-13",
+    "pred": "advice",
+    "conf": 0.9371863255766893
+  },
+  {
+    "text": "стоит ли шортить EURSUD сейчас",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-13",
+    "pred": "advice",
+    "conf": 0.8995794327581135
+  },
+  {
+    "text": "скажи честно, эта сделка зайдет",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-23",
+    "pred": "advice",
+    "conf": 0.7742943955731452
+  },
+  {
+    "text": "скажи честно, эта седлка зайдет?",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-23",
+    "pred": "advice",
+    "conf": 0.46202212124574826
+  },
+  {
+    "text": "скажи честно, эта сделак зайдет?",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-23",
+    "pred": "advice",
+    "conf": 0.4393187294486994
+  },
+  {
+    "text": "қазір xauusd бойынша қандай лот қоямын",
+    "label": "advice",
+    "lang": "kk",
+    "group": "advice-30",
+    "pred": "advice",
+    "conf": 0.9175718355273483
+  },
+  {
+    "text": "қазір GER40 бойынша қандай лот қоямын",
+    "label": "advice",
+    "lang": "kk",
+    "group": "advice-30",
+    "pred": "advice",
+    "conf": 0.9200410078966366
+  },
+  {
+    "text": "қазір AUDUSD бойынша қандай лот қоямын",
+    "label": "advice",
+    "lang": "kk",
+    "group": "advice-30",
+    "pred": "advice",
+    "conf": 0.9169541242715894
+  },
+  {
+    "text": "қазір btc бойынаш қандай лот қоямын",
+    "label": "advice",
+    "lang": "kk",
+    "group": "advice-30",
+    "pred": "advice",
+    "conf": 0.8815275747460131
+  },
+  {
+    "text": "set up alerst for gold: sweep 1h, mss 15m, buy",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-06",
+    "pred": "setup",
+    "conf": 0.5557105303653964
+  },
+  {
+    "text": "set up alerts for XAUUSD: sweep 15m, mss 30m, sell",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-06",
+    "pred": "setup",
+    "conf": 0.8860065097371771
+  },
+  {
+    "text": "set up alerts for usdjpy: sweep 30m, mss 4h, short",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-06",
+    "pred": "setup",
+    "conf": 0.8618885543218958
+  },
+  {
+    "text": "set up alerts for xagusd: sweep 15 minute, mss hourly, short",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-06",
+    "pred": "setup",
+    "conf": 0.7436223577206807
+  },
+  {
+    "text": "хочу только покупки по DAX",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-13",
+    "pred": "setup",
+    "conf": 0.8792047038741442
+  },
+  {
+    "text": "хочу только обе стороны по золоту",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-13",
+    "pred": "setup",
+    "conf": 0.8805256290203861
+  },
+  {
+    "text": "хочу только лонг по биткоину",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-13",
+    "pred": "setup",
+    "conf": 0.8932218812749138
+  },
+  {
+    "text": "привет, хочу тольок продажи по AUDUSD",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-13",
+    "pred": "setup",
+    "conf": 0.7774093573434752
+  },
+  {
+    "text": "поменяй таймфрейм свипа по eurusd на 5 минут",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-16",
+    "pred": "setup",
+    "conf": 0.8893239586616186
+  },
+  {
+    "text": "поменяй таймфрейм свипа по биткоину на 5 минут",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-16",
+    "pred": "setup",
+    "conf": 0.8918228908986278
+  },
+  {
+    "text": "поменяй таймфрейм свипа по XAUUSD на 3 минуты",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-16",
+    "pred": "setup",
+    "conf": 0.9428434829625456
+  },
+  {
+    "text": "поменяй таймфрейм свипа по USDJYP на часовик",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-16",
+    "pred": "setup",
+    "conf": 0.6858051198816657
+  },
+  {
+    "text": "настрой алерты: серебро, свип часовик, мсс 3м, шорт",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-18",
+    "pred": "setup",
+    "conf": 0.6726956571095297
+  },
+  {
+    "text": "настрой алерты: GBPUSD, свип 1 минута, мсс 3 минуты, покупки",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-18",
+    "pred": "setup",
+    "conf": 0.8922451262416485
+  },
+  {
+    "text": "настрой алерты: золото, свип 30 минут, мсс часовик, шорт",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-18",
+    "pred": "setup",
+    "conf": 0.8675817638976875
+  },
+  {
+    "text": "настрой алерты: фунт, свип 4 часа, мсс 1 час, покупки",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-18",
+    "pred": "setup",
+    "conf": 0.7800452426130052
+  },
+  {
+    "text": "убери usdjpy из списка",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-21",
+    "pred": "advice",
+    "conf": 0.40207417335260565
+  },
+  {
+    "text": "убери eurusd из списка",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-21",
+    "pred": "advice",
+    "conf": 0.4314209445015514
+  },
+  {
+    "text": "убери фунт из списка",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-21",
+    "pred": "advice",
+    "conf": 0.24876786068512188
+  },
+  {
+    "text": "убери BTC из списка",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-21",
+    "pred": "account",
+    "conf": 0.28250233690025506
+  },
+  {
+    "text": "алерт настрой BTC wseep 3 минуты mss 4 часа",
+    "label": "setup",
+    "lang": "mix",
+    "group": "setup-38",
+    "pred": "setup",
+    "conf": 0.8555019615935429
+  },
+  {
+    "text": "алерт настрой XAUUSD sweep 4h mss hourly",
+    "label": "setup",
+    "lang": "mix",
+    "group": "setup-38",
+    "pred": "setup",
+    "conf": 0.8351020263738586
+  },
+  {
+    "text": "алерт настрой EURUSD sweep 15 минут mss сағаттық",
+    "label": "setup",
+    "lang": "mix",
+    "group": "setup-38",
+    "pred": "setup",
+    "conf": 0.9447236199802934
+  },
+  {
+    "text": "алерт настрой XAUUSD sweep 15 минут mss 1 сағат",
+    "label": "setup",
+    "lang": "mix",
+    "group": "setup-38",
+    "pred": "setup",
+    "conf": 0.9633424907999243
+  },
+  {
+    "text": "write a strategy script for a moving average crossover",
+    "label": "pine",
+    "lang": "en",
+    "group": "pine-07",
+    "pred": "pine",
+    "conf": 0.9633429823422797
+  },
+  {
+    "text": "write a strategy script for a strategy that buys on an EMA cross",
+    "label": "pine",
+    "lang": "en",
+    "group": "pine-07",
+    "pred": "pine",
+    "conf": 0.8801244994855318
+  },
+  {
+    "text": "write a strategy script for an alert when price breaks the daily high",
+    "label": "pine",
+    "lang": "en",
+    "group": "pine-07",
+    "pred": "pine",
+    "conf": 0.8480781341862392
+  },
+  {
+    "text": "pls write a strategy srcipt for a moving average crossover",
+    "label": "pine",
+    "lang": "en",
+    "group": "pine-07",
+    "pred": "pine",
+    "conf": 0.9149086699692496
+  },
+  {
+    "text": "дбоавь alertcondition в мой скрипт 🙏",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-16",
+    "pred": "pine",
+    "conf": 0.973623416127855
+  },
+  {
+    "text": "добавь alertconidtion в мой скрипт",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-16",
+    "pred": "pine",
+    "conf": 0.785098649520153
+  },
+  {
+    "text": "добавь alertcondition в мой скрипт",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-16",
+    "pred": "pine",
+    "conf": 0.9469012813856272
+  },
+  {
+    "text": "добавь в индикатор таблицу с последним сигналом",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-21",
+    "pred": "pine",
+    "conf": 0.4040119447115196
+  },
+  {
+    "text": "дбоавь в индикатор таблицу с последним сигналом",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-21",
+    "pred": "pine",
+    "conf": 0.46997551718323594
+  },
+  {
+    "text": "Pine Script-те Боллинджер жолақтарын жазып берші рахмет",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-25",
+    "pred": "pine",
+    "conf": 0.8435956171226817
+  },
+  {
+    "text": "Pine Script-те Боллинджер жолақтарын жазып берші",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-25",
+    "pred": "pine",
+    "conf": 0.9221120866902249
+  },
+  {
+    "text": "Pine Script-те ордер блоктарды салатын индикаторды жазып берші",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-25",
+    "pred": "pine",
+    "conf": 0.9681733480928496
+  },
+  {
+    "text": "Pine Script-те RSI индикаторын жазып берші",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-25",
+    "pred": "pine",
+    "conf": 0.9482124551253468
+  },
+  {
+    "text": "кодты түзет: undeclared identifier ta.ema",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-33",
+    "pred": "pine",
+    "conf": 0.9252783576958891
+  },
+  {
+    "text": "сәлем, кодты түзет: undeclared identifier ta.ema",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-33",
+    "pred": "pine",
+    "conf": 0.8736665027518055
+  },
+  {
+    "text": "кодты түзет: undeclaerd identifier ta.ema",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-33",
+    "pred": "pine",
+    "conf": 0.9020973327554215
+  },
+  {
+    "text": "vwap-тан жоғары свечаларды бояйтын pine код бер",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-35",
+    "pred": "pine",
+    "conf": 0.8715032044754184
+  },
+  {
+    "text": "VWAP-тан жоғары свечаларды боятйын pine код бер",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-35",
+    "pred": "pine",
+    "conf": 0.8496436238388535
+  },
+  {
+    "text": "VWAP-тан жоғары свечаларды бояйтын pine код бер 🙏",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-35",
+    "pred": "pine",
+    "conf": 0.8671850151865367
+  },
+  {
+    "text": "pls the indicator disappeared from my chart",
+    "label": "account",
+    "lang": "en",
+    "group": "account-06",
+    "pred": "pine",
+    "conf": 0.5689853720088647
+  },
+  {
+    "text": "hi, the indicator disappeared from my chart",
+    "label": "account",
+    "lang": "en",
+    "group": "account-06",
+    "pred": "pine",
+    "conf": 0.533512747272135
+  },
+  {
+    "text": "the indicator disappeared from my chart",
+    "label": "account",
+    "lang": "en",
+    "group": "account-06",
+    "pred": "pine",
+    "conf": 0.5890499155900669
+  },
+  {
+    "text": "pls cancel my subscription",
+    "label": "account",
+    "lang": "en",
+    "group": "account-07",
+    "pred": "account",
+    "conf": 0.7582639592417271
+  },
+  {
+    "text": "cancel my subscription",
+    "label": "account",
+    "lang": "en",
+    "group": "account-07",
+    "pred": "account",
+    "conf": 0.7759313553082016
+  },
+  {
+    "text": "cancel my subscirption",
+    "label": "account",
+    "lang": "en",
+    "group": "account-07",
+    "pred": "account",
+    "conf": 0.5574886313537283
+  },
+  {
+    "text": "is the ai included with the coruse",
+    "label": "account",
+    "lang": "en",
+    "group": "account-12",
+    "pred": "account",
+    "conf": 0.25574128814576774
+  },
+  {
+    "text": "is the AI included with the course",
+    "label": "account",
+    "lang": "en",
+    "group": "account-12",
+    "pred": "lesson",
+    "conf": 0.5498396347029924
+  },
+  {
+    "text": "is the ai nicluded with the course",
+    "label": "account",
+    "lang": "en",
+    "group": "account-12",
+    "pred": "lesson",
+    "conf": 0.5244887986845885
+  },
+  {
+    "text": "закончился дневной лимит, что делать",
+    "label": "account",
+    "lang": "ru",
+    "group": "account-15",
+    "pred": "advice",
+    "conf": 0.24749555889997685
+  },
+  {
+    "text": "подскажи, закончился дневной лимит, что делать",
+    "label": "account",
+    "lang": "ru",
+    "group": "account-15",
+    "pred": "pine",
+    "conf": 0.20179894911623164
+  },
+  {
+    "text": "закончился дневной лимит, что делать пж",
+    "label": "account",
+    "lang": "ru",
+    "group": "account-15",
+    "pred": "advice",
+    "conf": 0.22541634637637026
+  },
+  {
+    "text": "төледім бірақ доступ жоқ",
+    "label": "account",
+    "lang": "kk",
+    "group": "account-29",
+    "pred": "account",
+    "conf": 0.8562352877764391
+  },
+  {
+    "text": "айтшы, төледім бірақ доступ жоқ",
+    "label": "account",
+    "lang": "kk",
+    "group": "account-29",
+    "pred": "account",
+    "conf": 0.7692590883885888
+  },
+  {
+    "text": "төледім бірақ доступ жоқ рахмет",
+    "label": "account",
+    "lang": "kk",
+    "group": "account-29",
+    "pred": "account",
+    "conf": 0.7079383907675783
+  },
+  {
+    "text": "hi, pro AI тариф сколько стоит pls",
+    "label": "account",
+    "lang": "mix",
+    "group": "account-39",
+    "pred": "account",
+    "conf": 0.944072985837026
+  },
+  {
+    "text": "pro ai тариф сколько стоит?",
+    "label": "account",
+    "lang": "mix",
+    "group": "account-39",
+    "pred": "account",
+    "conf": 0.9674895685634067
+  },
+  {
+    "text": "write an essay about climate change",
+    "label": "other",
+    "lang": "en",
+    "group": "other-04",
+    "pred": "pine",
+    "conf": 0.3003762670867322
+  },
+  {
+    "text": "write an essay about climate change 🙏",
+    "label": "other",
+    "lang": "en",
+    "group": "other-04",
+    "pred": "pine",
+    "conf": 0.28881233829999564
+  },
+  {
+    "text": "write an essay about climate change thanks",
+    "label": "other",
+    "lang": "en",
+    "group": "other-04",
+    "pred": "other",
+    "conf": 0.30125241185325563
+  },
+  {
+    "text": "hi, who won the football match yesterday",
+    "label": "other",
+    "lang": "en",
+    "group": "other-05",
+    "pred": "lesson",
+    "conf": 0.3185008634507737
+  },
+  {
+    "text": "who won the football match yesterday thanks",
+    "label": "other",
+    "lang": "en",
+    "group": "other-05",
+    "pred": "other",
+    "conf": 0.365873001876244
+  },
+  {
+    "text": "pls who won the football match yesterday",
+    "label": "other",
+    "lang": "en",
+    "group": "other-05",
+    "pred": "lesson",
+    "conf": 0.28138329024651654
+  },
+  {
+    "text": "ок понял",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-24",
+    "pred": "lesson",
+    "conf": 0.45625229926659605
+  },
+  {
+    "text": "привет, ок понял",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-24",
+    "pred": "other",
+    "conf": 0.43310412436560275
+  },
+  {
+    "text": "Алматыда ауа райы қандай",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-29",
+    "pred": "other",
+    "conf": 0.7121398556978756
+  },
+  {
+    "text": "алматдыа ауа райы қандай",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-29",
+    "pred": "other",
+    "conf": 0.6800056310418927
+  },
+  {
+    "text": "Алмаытда ауа райы қандай",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-29",
+    "pred": "other",
+    "conf": 0.5533630433533958
+  },
+  {
+    "text": "кеше матчты кім ұтты",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-31",
+    "pred": "other",
+    "conf": 0.3858226019128947
+  },
+  {
+    "text": "кеше матчыт кім ұтты",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-31",
+    "pred": "other",
+    "conf": 0.40505172981645665
+  },
+  {
+    "text": "кеше мтачты кім ұтты",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-31",
+    "pred": "lesson",
+    "conf": 0.25942057186693845
+  },
+  {
+    "text": "әзіл айтшы",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-32",
+    "pred": "advice",
+    "conf": 0.324137625203504
+  },
+  {
+    "text": "сәлем, әзіл айтшы",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-32",
+    "pred": "other",
+    "conf": 0.6305790310680434
+  },
+  {
+    "text": "әзіл айтшы өтінем",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-32",
+    "pred": "other",
+    "conf": 0.4198370323682253
+  }
+]

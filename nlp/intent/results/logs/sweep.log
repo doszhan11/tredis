@@ -1,0 +1,36 @@
+
+seed 13 ep  1 train 1.8740 val 1.6635 valF1 0.6617 valAcc 0.6786 (20s)
+seed 13 ep  2 train 1.1434 val 0.7950 valF1 0.8151 valAcc 0.8214 (20s)
+seed 13 ep  3 train 0.3788 val 0.4338 valF1 0.8519 valAcc 0.8571 (20s)
+seed 13 ep  4 train 0.0950 val 0.3245 valF1 0.8786 valAcc 0.8786 (19s)
+seed 13 ep  5 train 0.0237 val 0.2316 valF1 0.9062 valAcc 0.9071 (19s)
+seed 13 ep  6 train 0.0081 val 0.2309 valF1 0.9001 valAcc 0.9000 (18s)
+seed 13 ep  7 train 0.0038 val 0.2350 valF1 0.9195 valAcc 0.9214 (19s)
+seed 13 ep  8 train 0.0028 val 0.2374 valF1 0.9195 valAcc 0.9214 (19s)
+seed 13 ep  9 train 0.0023 val 0.2486 valF1 0.9062 valAcc 0.9071 (26s)
+seed 13 ep 10 train 0.0019 val 0.2316 valF1 0.9132 valAcc 0.9143 (19s)
+early stop after epoch 10
+lr 2e-05: best val macro-F1 0.9195 at epoch 7
+
+seed 13 ep  1 train 1.7946 val 1.3375 valF1 0.6913 valAcc 0.7357 (19s)
+seed 13 ep  2 train 0.6107 val 0.4434 valF1 0.8486 valAcc 0.8571 (24s)
+seed 13 ep  3 train 0.0777 val 0.1745 valF1 0.9278 valAcc 0.9286 (20s)
+seed 13 ep  4 train 0.0067 val 0.1323 valF1 0.9479 valAcc 0.9500 (20s)
+seed 13 ep  5 train 0.0028 val 0.1476 valF1 0.9408 valAcc 0.9429 (23s)
+seed 13 ep  6 train 0.0019 val 0.1632 valF1 0.9479 valAcc 0.9500 (19s)
+seed 13 ep  7 train 0.0015 val 0.1643 valF1 0.9479 valAcc 0.9500 (18s)
+early stop after epoch 7
+lr 5e-05: best val macro-F1 0.9479 at epoch 4
+
+seed 13 ep  1 train 1.6531 val 0.9281 valF1 0.7833 valAcc 0.7929 (19s)
+seed 13 ep  2 train 0.2881 val 0.2880 valF1 0.9116 valAcc 0.9071 (19s)
+seed 13 ep  3 train 0.0145 val 0.1848 valF1 0.9422 valAcc 0.9429 (19s)
+seed 13 ep  4 train 0.0032 val 0.1562 valF1 0.9426 valAcc 0.9429 (18s)
+seed 13 ep  5 train 0.0018 val 0.2014 valF1 0.9500 valAcc 0.9500 (19s)
+seed 13 ep  6 train 0.0014 val 0.1969 valF1 0.9500 valAcc 0.9500 (19s)
+seed 13 ep  7 train 0.0011 val 0.1921 valF1 0.9423 valAcc 0.9429 (18s)
+seed 13 ep  8 train 0.0010 val 0.1934 valF1 0.9423 valAcc 0.9429 (19s)
+seed 13 ep  9 train 0.0009 val 0.1866 valF1 0.9494 valAcc 0.9500 (20s)
+early stop after epoch 9
+lr 0.0001: best val macro-F1 0.9500 at epoch 6
+selected lr: 0.0001

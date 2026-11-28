@@ -1,0 +1,26 @@
+{
+ "train": {
+  "mean": 12.8,
+  "p95": 20,
+  "max": 29,
+  "truncated_at_64": 0
+ },
+ "val": {
+  "mean": 13.0,
+  "p95": 21,
+  "max": 24,
+  "truncated_at_64": 0
+ },
+ "test": {
+  "mean": 13.3,
+  "p95": 19,
+  "max": 25,
+  "truncated_at_64": 0
+ },
+ "challenge": {
+  "mean": 18.4,
+  "p95": 26,
+  "max": 29,
+  "truncated_at_64": 0
+ }
+}

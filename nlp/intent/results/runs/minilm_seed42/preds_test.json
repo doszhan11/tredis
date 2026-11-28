@@ -1,0 +1,2348 @@
+[
+  {
+    "text": "is the entry level the same thing as the stop level",
+    "label": "lesson",
+    "lang": "en",
+    "group": "lesson-06",
+    "pred": "lesson",
+    "conf": 0.9988693594932556,
+    "probs": {
+      "lesson": 0.9989,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0003,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "hi, is TP1 the same thing as MSS",
+    "label": "lesson",
+    "lang": "en",
+    "group": "lesson-06",
+    "pred": "lesson",
+    "conf": 0.9988669157028198,
+    "probs": {
+      "lesson": 0.9989,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.0004,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "hey is FVG the same thing as a sweep? thanks",
+    "label": "lesson",
+    "lang": "en",
+    "group": "lesson-06",
+    "pred": "lesson",
+    "conf": 0.9987980127334595,
+    "probs": {
+      "lesson": 0.9988,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0004,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "is a fractal the same thing as MSS?",
+    "label": "lesson",
+    "lang": "en",
+    "group": "lesson-06",
+    "pred": "lesson",
+    "conf": 0.998945415019989,
+    "probs": {
+      "lesson": 0.9989,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "почему после свипа ждём MSS",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-17",
+    "pred": "lesson",
+    "conf": 0.9973284006118774,
+    "probs": {
+      "lesson": 0.9973,
+      "explain": 0.0012,
+      "advice": 0.0002,
+      "setup": 0.0008,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "почему псоле свипа ждём MSS спасибо",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-17",
+    "pred": "lesson",
+    "conf": 0.9979305267333984,
+    "probs": {
+      "lesson": 0.9979,
+      "explain": 0.001,
+      "advice": 0.0003,
+      "setup": 0.0004,
+      "pine": 0.0,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "почему после свипа ждём mss пж",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-17",
+    "pred": "lesson",
+    "conf": 0.9759863018989563,
+    "probs": {
+      "lesson": 0.976,
+      "explain": 0.0213,
+      "advice": 0.0006,
+      "setup": 0.0015,
+      "pine": 0.0001,
+      "account": 0.0004,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "на каком таймфрейме лучше учиться видеть свип",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-25",
+    "pred": "lesson",
+    "conf": 0.9985159039497375,
+    "probs": {
+      "lesson": 0.9985,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0003,
+      "account": 0.0002,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "на каком таймфрейме лучше учиться видеть фрактал",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-25",
+    "pred": "lesson",
+    "conf": 0.9987083673477173,
+    "probs": {
+      "lesson": 0.9987,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0004,
+      "account": 0.0001,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "на каком таймфрейме лучше учиться видеть имблаанс",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-25",
+    "pred": "lesson",
+    "conf": 0.9976699948310852,
+    "probs": {
+      "lesson": 0.9977,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0005,
+      "account": 0.0002,
+      "other": 0.0013
+    }
+  },
+  {
+    "text": "на каком таймфрейме лучше учиться видеть ликвидность пж",
+    "label": "lesson",
+    "lang": "ru",
+    "group": "lesson-25",
+    "pred": "lesson",
+    "conf": 0.9990087747573853,
+    "probs": {
+      "lesson": 0.999,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "сәлем, имбаланс туралы сабақ қайсы",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-33",
+    "pred": "lesson",
+    "conf": 0.9988988637924194,
+    "probs": {
+      "lesson": 0.9989,
+      "explain": 0.0001,
+      "advice": 0.0001,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "фибо деңгейлері туралы сабақ қайсы",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-33",
+    "pred": "lesson",
+    "conf": 0.998724639415741,
+    "probs": {
+      "lesson": 0.9987,
+      "explain": 0.0001,
+      "advice": 0.0001,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "айтшы, фибо деңгейлері туралы сабақ қайсы",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-33",
+    "pred": "lesson",
+    "conf": 0.9989017248153687,
+    "probs": {
+      "lesson": 0.9989,
+      "explain": 0.0001,
+      "advice": 0.0001,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "MAX block туралы сабақ қайсы",
+    "label": "lesson",
+    "lang": "kk",
+    "group": "lesson-33",
+    "pred": "lesson",
+    "conf": 0.9981606602668762,
+    "probs": {
+      "lesson": 0.9982,
+      "explain": 0.0001,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0007,
+      "account": 0.0002,
+      "other": 0.0006
+    }
+  },
+  {
+    "text": "ордер блок деген не? simple words pls",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "lesson-40",
+    "pred": "lesson",
+    "conf": 0.999051034450531,
+    "probs": {
+      "lesson": 0.9991,
+      "explain": 0.0001,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "max block деген не? simple words pls",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "lesson-40",
+    "pred": "lesson",
+    "conf": 0.9989666938781738,
+    "probs": {
+      "lesson": 0.999,
+      "explain": 0.0003,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "mss дгеен не? simple words pls",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "lesson-40",
+    "pred": "lesson",
+    "conf": 0.9951069355010986,
+    "probs": {
+      "lesson": 0.9951,
+      "explain": 0.0009,
+      "advice": 0.0001,
+      "setup": 0.0007,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0028
+    }
+  },
+  {
+    "text": "ликвидтілік жинау деген не? simple words pls",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "lesson-40",
+    "pred": "lesson",
+    "conf": 0.9990053772926331,
+    "probs": {
+      "lesson": 0.999,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "что такое FVG и как его найти on chart pls",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "lesson-41",
+    "pred": "lesson",
+    "conf": 0.9989929795265198,
+    "probs": {
+      "lesson": 0.999,
+      "explain": 0.0001,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "что такое имбаланс и как его найти on chart",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "lesson-41",
+    "pred": "lesson",
+    "conf": 0.9990754127502441,
+    "probs": {
+      "lesson": 0.9991,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "что такое a liquidity grab и как его анйти on chart",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "lesson-41",
+    "pred": "lesson",
+    "conf": 0.9990962743759155,
+    "probs": {
+      "lesson": 0.9991,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "что такое тейк профит и как его найти on chart",
+    "label": "lesson",
+    "lang": "mix",
+    "group": "lesson-41",
+    "pred": "lesson",
+    "conf": 0.9990552067756653,
+    "probs": {
+      "lesson": 0.9991,
+      "explain": 0.0001,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "What does this signal mean?",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-00",
+    "pred": "explain",
+    "conf": 0.9987502098083496,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.9988,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "What does this signal mean? 🙏",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-00",
+    "pred": "explain",
+    "conf": 0.9987849593162537,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.9988,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "what does this isgnal mean?",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-00",
+    "pred": "explain",
+    "conf": 0.9954049587249756,
+    "probs": {
+      "lesson": 0.0033,
+      "explain": 0.9954,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0004,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "which level was swetp in the signal from an hour ago",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-08",
+    "pred": "explain",
+    "conf": 0.998664140701294,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.9987,
+      "advice": 0.0004,
+      "setup": 0.0004,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "which level was wsept in the signal from yesterday at 9",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-08",
+    "pred": "explain",
+    "conf": 0.9988436698913574,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.9988,
+      "advice": 0.0003,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "which level was swept in the signal from 15:30",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-08",
+    "pred": "explain",
+    "conf": 0.9986099004745483,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.9986,
+      "advice": 0.0003,
+      "setup": 0.0004,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "hey which level was swept in the signal from yesterday at 9",
+    "label": "explain",
+    "lang": "en",
+    "group": "explain-08",
+    "pred": "explain",
+    "conf": 0.9985176920890808,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.9985,
+      "advice": 0.0005,
+      "setup": 0.0004,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "объясни алерт который ты только что прислал пж",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-13",
+    "pred": "explain",
+    "conf": 0.9988059997558594,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.9988,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "объясни алерт который ты только что прислал",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-13",
+    "pred": "explain",
+    "conf": 0.9988043308258057,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.9988,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "объясни алерт который ты тлоько что прислал",
+    "label": "explain",
+    "lang": "ru",
+    "group": "explain-13",
+    "pred": "explain",
+    "conf": 0.9987844824790955,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.9988,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "айтшы, bTC алертінде кіру 157.20, ол қалйа есептелді",
+    "label": "explain",
+    "lang": "kk",
+    "group": "explain-34",
+    "pred": "explain",
+    "conf": 0.9944889545440674,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.9945,
+      "advice": 0.0021,
+      "setup": 0.0028,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "күміс алертінде кіру 84000, ол қалай есептелді 🙏",
+    "label": "explain",
+    "lang": "kk",
+    "group": "explain-34",
+    "pred": "explain",
+    "conf": 0.9982216954231262,
+    "probs": {
+      "lesson": 0.0009,
+      "explain": 0.9982,
+      "advice": 0.0002,
+      "setup": 0.0003,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "фунт алертінде кіру 2400.5, ол қалай есептелді",
+    "label": "explain",
+    "lang": "kk",
+    "group": "explain-34",
+    "pred": "explain",
+    "conf": 0.9983395338058472,
+    "probs": {
+      "lesson": 0.0005,
+      "explain": 0.9983,
+      "advice": 0.0003,
+      "setup": 0.0004,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "eurusd алертінде кіру 157.20, ол қалай есептелді",
+    "label": "explain",
+    "lang": "kk",
+    "group": "explain-34",
+    "pred": "explain",
+    "conf": 0.9987413287162781,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.9987,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "этот singal что значит",
+    "label": "explain",
+    "lang": "mix",
+    "group": "explain-37",
+    "pred": "explain",
+    "conf": 0.9855325818061829,
+    "probs": {
+      "lesson": 0.0114,
+      "explain": 0.9855,
+      "advice": 0.0006,
+      "setup": 0.0001,
+      "pine": 0.0002,
+      "account": 0.0005,
+      "other": 0.0017
+    }
+  },
+  {
+    "text": "этот signal что значит?",
+    "label": "explain",
+    "lang": "mix",
+    "group": "explain-37",
+    "pred": "explain",
+    "conf": 0.9986733198165894,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.9987,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "салем, этот signal что значит?",
+    "label": "explain",
+    "lang": "mix",
+    "group": "explain-37",
+    "pred": "explain",
+    "conf": 0.9984499216079712,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.9984,
+      "advice": 0.0003,
+      "setup": 0.0003,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "соңғы alert-ті explain жасашы",
+    "label": "explain",
+    "lang": "mix",
+    "group": "explain-38",
+    "pred": "explain",
+    "conf": 0.9972668886184692,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.9973,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0012,
+      "account": 0.0003,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "hi, соңғы alert-ті explain жасашы",
+    "label": "explain",
+    "lang": "mix",
+    "group": "explain-38",
+    "pred": "explain",
+    "conf": 0.9974576830863953,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.9975,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0005,
+      "account": 0.0002,
+      "other": 0.001
+    }
+  },
+  {
+    "text": "соғңы alert-ті explain жасашы",
+    "label": "explain",
+    "lang": "mix",
+    "group": "explain-38",
+    "pred": "explain",
+    "conf": 0.9132882356643677,
+    "probs": {
+      "lesson": 0.011,
+      "explain": 0.9133,
+      "advice": 0.0008,
+      "setup": 0.0026,
+      "pine": 0.0354,
+      "account": 0.0007,
+      "other": 0.0362
+    }
+  },
+  {
+    "text": "Should I buy XAGUSD now",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-00",
+    "pred": "advice",
+    "conf": 0.9986910223960876,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0001,
+      "advice": 0.9987,
+      "setup": 0.0003,
+      "pine": 0.0001,
+      "account": 0.0004,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "Should I buy GER40 now?",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-00",
+    "pred": "advice",
+    "conf": 0.99859219789505,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0001,
+      "advice": 0.9986,
+      "setup": 0.0003,
+      "pine": 0.0001,
+      "account": 0.0004,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "should i buy usdjpy now",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-00",
+    "pred": "advice",
+    "conf": 0.9970318078994751,
+    "probs": {
+      "lesson": 0.0005,
+      "explain": 0.0001,
+      "advice": 0.997,
+      "setup": 0.0005,
+      "pine": 0.0001,
+      "account": 0.0017,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "should i buy gbpusd now?",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-00",
+    "pred": "advice",
+    "conf": 0.9982060194015503,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.0001,
+      "advice": 0.9982,
+      "setup": 0.0004,
+      "pine": 0.0001,
+      "account": 0.0007,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "I'm in a long on gold, move my stop or not? thanks",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-09",
+    "pred": "advice",
+    "conf": 0.9977188110351562,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0003,
+      "advice": 0.9977,
+      "setup": 0.0011,
+      "pine": 0.0001,
+      "account": 0.0005,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "I'm in a long on the DAX, move my stop or not",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-09",
+    "pred": "advice",
+    "conf": 0.9971223473548889,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.9971,
+      "setup": 0.0018,
+      "pine": 0.0001,
+      "account": 0.0004,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "I'm in a long on silver, move my stop or not",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-09",
+    "pred": "advice",
+    "conf": 0.9975983500480652,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.9976,
+      "setup": 0.0014,
+      "pine": 0.0001,
+      "account": 0.0004,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "i'm in a buy on gbpusd, move my stop or not",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-09",
+    "pred": "advice",
+    "conf": 0.9947786331176758,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.9948,
+      "setup": 0.0015,
+      "pine": 0.0001,
+      "account": 0.003,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "can i take this signal with my whole deposit",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-10",
+    "pred": "setup",
+    "conf": 0.9081050753593445,
+    "probs": {
+      "lesson": 0.001,
+      "explain": 0.02,
+      "advice": 0.0606,
+      "setup": 0.9081,
+      "pine": 0.0015,
+      "account": 0.0085,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "hi, can I take this signal with my whoel deposit",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-10",
+    "pred": "setup",
+    "conf": 0.9598113298416138,
+    "probs": {
+      "lesson": 0.0006,
+      "explain": 0.0158,
+      "advice": 0.0209,
+      "setup": 0.9598,
+      "pine": 0.0005,
+      "account": 0.0021,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "can i take this sginal with my whole deposit",
+    "label": "advice",
+    "lang": "en",
+    "group": "advice-10",
+    "pred": "account",
+    "conf": 0.7758543491363525,
+    "probs": {
+      "lesson": 0.0017,
+      "explain": 0.001,
+      "advice": 0.2169,
+      "setup": 0.0033,
+      "pine": 0.001,
+      "account": 0.7759,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "дай точку входа по audusd на сегодня",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-20",
+    "pred": "advice",
+    "conf": 0.4753737151622772,
+    "probs": {
+      "lesson": 0.0005,
+      "explain": 0.0065,
+      "advice": 0.4754,
+      "setup": 0.0046,
+      "pine": 0.4192,
+      "account": 0.0915,
+      "other": 0.0023
+    }
+  },
+  {
+    "text": "подскажи, дай точку входа по xauusd на сегодня",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-20",
+    "pred": "pine",
+    "conf": 0.9798040390014648,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.001,
+      "advice": 0.0079,
+      "setup": 0.0004,
+      "pine": 0.9798,
+      "account": 0.0085,
+      "other": 0.0021
+    }
+  },
+  {
+    "text": "дай точку входа по btcusd на сегодня",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-20",
+    "pred": "advice",
+    "conf": 0.522113561630249,
+    "probs": {
+      "lesson": 0.0006,
+      "explain": 0.0051,
+      "advice": 0.5221,
+      "setup": 0.0059,
+      "pine": 0.4293,
+      "account": 0.0355,
+      "other": 0.0015
+    }
+  },
+  {
+    "text": "дай точку входа по биткоину на сегодня",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-20",
+    "pred": "advice",
+    "conf": 0.6886729001998901,
+    "probs": {
+      "lesson": 0.0007,
+      "explain": 0.0037,
+      "advice": 0.6887,
+      "setup": 0.0056,
+      "pine": 0.213,
+      "account": 0.0873,
+      "other": 0.001
+    }
+  },
+  {
+    "text": "я в покупки по eurusd, двигать стоп или нет",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-21",
+    "pred": "advice",
+    "conf": 0.9957566857337952,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.9958,
+      "setup": 0.0011,
+      "pine": 0.0001,
+      "account": 0.0025,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "я в шорт по золоту, двигать стоп или нет пж",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-21",
+    "pred": "advice",
+    "conf": 0.9984639883041382,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.9985,
+      "setup": 0.0007,
+      "pine": 0.0001,
+      "account": 0.0003,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "я в лонг по BTCUSD, двигать стоп или нет",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-21",
+    "pred": "advice",
+    "conf": 0.9927346706390381,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0003,
+      "advice": 0.9927,
+      "setup": 0.0061,
+      "pine": 0.0001,
+      "account": 0.0003,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "я в лонг по eurusd, двигать стоп или нет",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-21",
+    "pred": "advice",
+    "conf": 0.9978850483894348,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.9979,
+      "setup": 0.0012,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "можно зайти по этому сигналу на весь депозит",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-22",
+    "pred": "account",
+    "conf": 0.5203993320465088,
+    "probs": {
+      "lesson": 0.0015,
+      "explain": 0.1378,
+      "advice": 0.2214,
+      "setup": 0.0306,
+      "pine": 0.0873,
+      "account": 0.5204,
+      "other": 0.0009
+    }
+  },
+  {
+    "text": "слушай, можно зайти по этому сигналу на весь депозит пж",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-22",
+    "pred": "advice",
+    "conf": 0.42600899934768677,
+    "probs": {
+      "lesson": 0.0032,
+      "explain": 0.2718,
+      "advice": 0.426,
+      "setup": 0.021,
+      "pine": 0.1369,
+      "account": 0.1402,
+      "other": 0.0009
+    }
+  },
+  {
+    "text": "можно зайти по этому сигналу на весь депозит спасибо",
+    "label": "advice",
+    "lang": "ru",
+    "group": "advice-22",
+    "pred": "advice",
+    "conf": 0.45197558403015137,
+    "probs": {
+      "lesson": 0.0006,
+      "explain": 0.436,
+      "advice": 0.452,
+      "setup": 0.0162,
+      "pine": 0.0115,
+      "account": 0.0802,
+      "other": 0.0035
+    }
+  },
+  {
+    "text": "only MSS alerts please, no sweeps",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-05",
+    "pred": "setup",
+    "conf": 0.9987409710884094,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.9987,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "only mss alerts please, no swepes",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-05",
+    "pred": "setup",
+    "conf": 0.9987719655036926,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.9988,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "I want sweep alerts only, gold, hourly",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-10",
+    "pred": "setup",
+    "conf": 0.9988489151000977,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.9988,
+      "pine": 0.0002,
+      "account": 0.0001,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "i want sweep alerts only, xagusd, 1m",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-10",
+    "pred": "setup",
+    "conf": 0.9987749457359314,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.9988,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "hi, i want sweep alerts only, EURUSD, 30m",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-10",
+    "pred": "setup",
+    "conf": 0.9987289309501648,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.9987,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "I want sweep alerts only, EURUSD, 5m",
+    "label": "setup",
+    "lang": "en",
+    "group": "setup-10",
+    "pred": "setup",
+    "conf": 0.9987402558326721,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.9987,
+      "pine": 0.0001,
+      "account": 0.0001,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "переключи меня только на шорт",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-23",
+    "pred": "setup",
+    "conf": 0.9975962042808533,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.9976,
+      "pine": 0.0007,
+      "account": 0.001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "переключи меня только на покпуки спасибо",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-23",
+    "pred": "setup",
+    "conf": 0.985919713973999,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.9859,
+      "pine": 0.0081,
+      "account": 0.0047,
+      "other": 0.0006
+    }
+  },
+  {
+    "text": "переключи меня отлько на покупки",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-23",
+    "pred": "account",
+    "conf": 0.8788642287254333,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.0005,
+      "advice": 0.0008,
+      "setup": 0.0462,
+      "pine": 0.0723,
+      "account": 0.8789,
+      "other": 0.0009
+    }
+  },
+  {
+    "text": "перекюлчи меня только на шорт",
+    "label": "setup",
+    "lang": "ru",
+    "group": "setup-23",
+    "pred": "setup",
+    "conf": 0.9948222637176514,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0001,
+      "advice": 0.0004,
+      "setup": 0.9948,
+      "pine": 0.0025,
+      "account": 0.0018,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "тек MSS алерттері керек, сивпсіз",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-30",
+    "pred": "setup",
+    "conf": 0.9987216591835022,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.9987,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "тек mss алреттері керек, свипсіз",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-30",
+    "pred": "setup",
+    "conf": 0.9988372921943665,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.9988,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "тек MSS алерттері керек, свипсіз",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-30",
+    "pred": "setup",
+    "conf": 0.9987248778343201,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.9987,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "алерт баптау: алтын, свип 3 минут, мсс 1 сағат, екі ажққа",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-31",
+    "pred": "setup",
+    "conf": 0.9985235333442688,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0005,
+      "advice": 0.0002,
+      "setup": 0.9985,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "алрет баптау: GBPUSD, свип 1 минут, мсс 1 сағат, лонг",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-31",
+    "pred": "setup",
+    "conf": 0.998747706413269,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.9987,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "алрет баптау: күміс, свип 15 минут, мсс 3м, шорт",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-31",
+    "pred": "setup",
+    "conf": 0.9987157583236694,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.9987,
+      "pine": 0.0001,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "алерт баптау: eurusd, свип 15 минут, мсс 5 минут, лонг",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-31",
+    "pred": "setup",
+    "conf": 0.9983664155006409,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0006,
+      "advice": 0.0001,
+      "setup": 0.9984,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "түнде хабарламаларды өшір",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-32",
+    "pred": "setup",
+    "conf": 0.7093902230262756,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.2567,
+      "advice": 0.009,
+      "setup": 0.7094,
+      "pine": 0.0078,
+      "account": 0.0127,
+      "other": 0.004
+    }
+  },
+  {
+    "text": "түнед хабарламаларды өшір",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-32",
+    "pred": "setup",
+    "conf": 0.7528926134109497,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.2151,
+      "advice": 0.0025,
+      "setup": 0.7529,
+      "pine": 0.0067,
+      "account": 0.0165,
+      "other": 0.006
+    }
+  },
+  {
+    "text": "ағай, түнде хабарламаларды өшір",
+    "label": "setup",
+    "lang": "kk",
+    "group": "setup-32",
+    "pred": "setup",
+    "conf": 0.9776257872581482,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0066,
+      "advice": 0.0021,
+      "setup": 0.9776,
+      "pine": 0.0083,
+      "account": 0.0034,
+      "other": 0.0017
+    }
+  },
+  {
+    "text": "how do I write a plotshape for buy signals in pine",
+    "label": "pine",
+    "lang": "en",
+    "group": "pine-06",
+    "pred": "pine",
+    "conf": 0.9961012601852417,
+    "probs": {
+      "lesson": 0.0023,
+      "explain": 0.0005,
+      "advice": 0.0003,
+      "setup": 0.0002,
+      "pine": 0.9961,
+      "account": 0.0002,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "how do I write a plotshape for buy signlas in pine thanks",
+    "label": "pine",
+    "lang": "en",
+    "group": "pine-06",
+    "pred": "pine",
+    "conf": 0.997503936290741,
+    "probs": {
+      "lesson": 0.001,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.0001,
+      "pine": 0.9975,
+      "account": 0.0003,
+      "other": 0.0006
+    }
+  },
+  {
+    "text": "hey how do i write a plotshape for buy signals in pine",
+    "label": "pine",
+    "lang": "en",
+    "group": "pine-06",
+    "pred": "pine",
+    "conf": 0.9957148432731628,
+    "probs": {
+      "lesson": 0.0026,
+      "explain": 0.0005,
+      "advice": 0.0003,
+      "setup": 0.0003,
+      "pine": 0.9957,
+      "account": 0.0002,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "напиши алерт на пробой дневного хая на Pine Script",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-12",
+    "pred": "pine",
+    "conf": 0.9985893368721008,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9986,
+      "account": 0.0002,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "напиши простую стратегию по macd на pine script пж",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-12",
+    "pred": "pine",
+    "conf": 0.9985225796699524,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9985,
+      "account": 0.0003,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "напиши стратегию на пересечении EMA на Pine Script",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-12",
+    "pred": "pine",
+    "conf": 0.9986590147018433,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9987,
+      "account": 0.0002,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "напиши полосы Боллинджера на Pine Script",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-12",
+    "pred": "pine",
+    "conf": 0.9985153079032898,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.0001,
+      "pine": 0.9985,
+      "account": 0.0002,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "слушай, исправь код: undeclared identifier ta.ema",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-20",
+    "pred": "pine",
+    "conf": 0.9988307356834412,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.9988,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "исправь код: undeclared identifier ta.ema",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-20",
+    "pred": "pine",
+    "conf": 0.9987618923187256,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.9988,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "слушай, исправь код: undeclared identifeir ta.ema",
+    "label": "pine",
+    "lang": "ru",
+    "group": "pine-20",
+    "pred": "pine",
+    "conf": 0.9987958669662476,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.9988,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "индикаторды Pine v4-тен v6-ға аудар өтінем",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-28",
+    "pred": "pine",
+    "conf": 0.9984602928161621,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9985,
+      "account": 0.0005,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "индикаторды Pine v4-тен v6-ға аудар",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-28",
+    "pred": "pine",
+    "conf": 0.9984001517295837,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0003,
+      "pine": 0.9984,
+      "account": 0.0006,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "pine-да саытп алу сигналдарына plotshape қалай жазамын өтінем",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-31",
+    "pred": "pine",
+    "conf": 0.940077006816864,
+    "probs": {
+      "lesson": 0.0513,
+      "explain": 0.0062,
+      "advice": 0.0007,
+      "setup": 0.0005,
+      "pine": 0.9401,
+      "account": 0.0003,
+      "other": 0.0009
+    }
+  },
+  {
+    "text": "pine-да сатып алу сигналдарына plotshape қалай жазамын",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-31",
+    "pred": "pine",
+    "conf": 0.9295647740364075,
+    "probs": {
+      "lesson": 0.0607,
+      "explain": 0.0065,
+      "advice": 0.0006,
+      "setup": 0.0014,
+      "pine": 0.9296,
+      "account": 0.0003,
+      "other": 0.0009
+    }
+  },
+  {
+    "text": "pine-да сатып алу сигналдарына plotshape қлаай жазамын",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-31",
+    "pred": "pine",
+    "conf": 0.9978984594345093,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.0007,
+      "pine": 0.9979,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "сәлем, ордер блоктарды салатын индикаторды бойынша стратегия скриптін жаз",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-32",
+    "pred": "pine",
+    "conf": 0.9988283514976501,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9988,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "фракталдарды белгілейтін скриптті бойынша стратегия скриптін жаз",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-32",
+    "pred": "pine",
+    "conf": 0.9987216591835022,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9987,
+      "account": 0.0003,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "VWAP идникаторын бойынша стратегия скриптін жаз",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-32",
+    "pred": "pine",
+    "conf": 0.9987643957138062,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9988,
+      "account": 0.0003,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "MACD бойынша қарапайым стратегияны бойынша стратегия скриптін жаз",
+    "label": "pine",
+    "lang": "kk",
+    "group": "pine-32",
+    "pred": "pine",
+    "conf": 0.9987269043922424,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.9987,
+      "account": 0.0002,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "how can I pay for the subscription thanks",
+    "label": "account",
+    "lang": "en",
+    "group": "account-01",
+    "pred": "account",
+    "conf": 0.9986748695373535,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0003,
+      "account": 0.9987,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "how can I pay for the subscription",
+    "label": "account",
+    "lang": "en",
+    "group": "account-01",
+    "pred": "account",
+    "conf": 0.998672604560852,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0003,
+      "account": 0.9987,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "the bot is not answering me",
+    "label": "account",
+    "lang": "en",
+    "group": "account-10",
+    "pred": "account",
+    "conf": 0.998052716255188,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.0002,
+      "pine": 0.0007,
+      "account": 0.9981,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "hey the bot is not answering me 🙏",
+    "label": "account",
+    "lang": "en",
+    "group": "account-10",
+    "pred": "account",
+    "conf": 0.9974452257156372,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0006,
+      "advice": 0.0003,
+      "setup": 0.0002,
+      "pine": 0.0011,
+      "account": 0.9974,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "pls the bot is not answering me",
+    "label": "account",
+    "lang": "en",
+    "group": "account-10",
+    "pred": "account",
+    "conf": 0.9978256821632385,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0005,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0009,
+      "account": 0.9978,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "отмени мою подписку",
+    "label": "account",
+    "lang": "ru",
+    "group": "account-20",
+    "pred": "account",
+    "conf": 0.9974886178970337,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0004,
+      "setup": 0.0012,
+      "pine": 0.0004,
+      "account": 0.9975,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "отмени мою подпсику",
+    "label": "account",
+    "lang": "ru",
+    "group": "account-20",
+    "pred": "setup",
+    "conf": 0.8518412709236145,
+    "probs": {
+      "lesson": 0.0008,
+      "explain": 0.0009,
+      "advice": 0.0009,
+      "setup": 0.8518,
+      "pine": 0.0006,
+      "account": 0.1437,
+      "other": 0.0013
+    }
+  },
+  {
+    "text": "слушай, отмени мою подписку 🙏",
+    "label": "account",
+    "lang": "ru",
+    "group": "account-20",
+    "pred": "account",
+    "conf": 0.9958258867263794,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0002,
+      "advice": 0.0004,
+      "setup": 0.0026,
+      "pine": 0.0005,
+      "account": 0.9958,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "TradingView-та индикаторға қалай қол жеткіземін",
+    "label": "account",
+    "lang": "kk",
+    "group": "account-30",
+    "pred": "account",
+    "conf": 0.9965818524360657,
+    "probs": {
+      "lesson": 0.0012,
+      "explain": 0.0002,
+      "advice": 0.0004,
+      "setup": 0.0,
+      "pine": 0.0009,
+      "account": 0.9966,
+      "other": 0.0007
+    }
+  },
+  {
+    "text": "TradingView-та индикаторға қалай қол жеткіземін рахмет",
+    "label": "account",
+    "lang": "kk",
+    "group": "account-30",
+    "pred": "account",
+    "conf": 0.9973233342170715,
+    "probs": {
+      "lesson": 0.0007,
+      "explain": 0.0002,
+      "advice": 0.0004,
+      "setup": 0.0,
+      "pine": 0.001,
+      "account": 0.9973,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "TradingView-та индикаторға қалай қол жеткіземін 🙏",
+    "label": "account",
+    "lang": "kk",
+    "group": "account-30",
+    "pred": "account",
+    "conf": 0.9930250644683838,
+    "probs": {
+      "lesson": 0.0033,
+      "explain": 0.0004,
+      "advice": 0.0006,
+      "setup": 0.0,
+      "pine": 0.0018,
+      "account": 0.993,
+      "other": 0.0008
+    }
+  },
+  {
+    "text": "Kaspi арқылы төлеуге бола ма",
+    "label": "account",
+    "lang": "kk",
+    "group": "account-34",
+    "pred": "account",
+    "conf": 0.9791487455368042,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0004,
+      "advice": 0.0193,
+      "setup": 0.0003,
+      "pine": 0.0003,
+      "account": 0.9791,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "ағай, kaspi арқылы төлеуге бола ма",
+    "label": "account",
+    "lang": "kk",
+    "group": "account-34",
+    "pred": "account",
+    "conf": 0.9622352123260498,
+    "probs": {
+      "lesson": 0.0005,
+      "explain": 0.0004,
+      "advice": 0.0357,
+      "setup": 0.0006,
+      "pine": 0.0003,
+      "account": 0.9622,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "илмит бітті, how to get more",
+    "label": "account",
+    "lang": "mix",
+    "group": "account-40",
+    "pred": "advice",
+    "conf": 0.9541040658950806,
+    "probs": {
+      "lesson": 0.0071,
+      "explain": 0.0014,
+      "advice": 0.9541,
+      "setup": 0.0017,
+      "pine": 0.0002,
+      "account": 0.0322,
+      "other": 0.0031
+    }
+  },
+  {
+    "text": "лимит бітті, how to get more",
+    "label": "account",
+    "lang": "mix",
+    "group": "account-40",
+    "pred": "account",
+    "conf": 0.6578142046928406,
+    "probs": {
+      "lesson": 0.0501,
+      "explain": 0.0057,
+      "advice": 0.272,
+      "setup": 0.0094,
+      "pine": 0.0006,
+      "account": 0.6578,
+      "other": 0.0043
+    }
+  },
+  {
+    "text": "лиимт бітті, how to get more",
+    "label": "account",
+    "lang": "mix",
+    "group": "account-40",
+    "pred": "advice",
+    "conf": 0.9545108675956726,
+    "probs": {
+      "lesson": 0.0133,
+      "explain": 0.0014,
+      "advice": 0.9545,
+      "setup": 0.0021,
+      "pine": 0.0002,
+      "account": 0.0192,
+      "other": 0.0093
+    }
+  },
+  {
+    "text": "what's the weather in almaty",
+    "label": "other",
+    "lang": "en",
+    "group": "other-03",
+    "pred": "other",
+    "conf": 0.9401577115058899,
+    "probs": {
+      "lesson": 0.0504,
+      "explain": 0.0057,
+      "advice": 0.0004,
+      "setup": 0.0012,
+      "pine": 0.0006,
+      "account": 0.0014,
+      "other": 0.9402
+    }
+  },
+  {
+    "text": "what's the weather in almtay",
+    "label": "other",
+    "lang": "en",
+    "group": "other-03",
+    "pred": "other",
+    "conf": 0.9906783103942871,
+    "probs": {
+      "lesson": 0.0008,
+      "explain": 0.0056,
+      "advice": 0.0002,
+      "setup": 0.0007,
+      "pine": 0.0003,
+      "account": 0.0017,
+      "other": 0.9907
+    }
+  },
+  {
+    "text": "pls what's the weather in Almaty",
+    "label": "other",
+    "lang": "en",
+    "group": "other-03",
+    "pred": "other",
+    "conf": 0.9927050471305847,
+    "probs": {
+      "lesson": 0.0018,
+      "explain": 0.0026,
+      "advice": 0.0003,
+      "setup": 0.0011,
+      "pine": 0.0006,
+      "account": 0.001,
+      "other": 0.9927
+    }
+  },
+  {
+    "text": "напиши эссе про экологию",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-17",
+    "pred": "other",
+    "conf": 0.9951404333114624,
+    "probs": {
+      "lesson": 0.0006,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0003,
+      "pine": 0.0032,
+      "account": 0.0004,
+      "other": 0.9951
+    }
+  },
+  {
+    "text": "напиши эссе про кэологию",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-17",
+    "pred": "other",
+    "conf": 0.9953941106796265,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0032,
+      "account": 0.0005,
+      "other": 0.9954
+    }
+  },
+  {
+    "text": "напиши эссе про экологию пж",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-17",
+    "pred": "other",
+    "conf": 0.9949039220809937,
+    "probs": {
+      "lesson": 0.0007,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0003,
+      "pine": 0.0034,
+      "account": 0.0003,
+      "other": 0.9949
+    }
+  },
+  {
+    "text": "как приготовить плов",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-21",
+    "pred": "other",
+    "conf": 0.9976428151130676,
+    "probs": {
+      "lesson": 0.0006,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0006,
+      "account": 0.0006,
+      "other": 0.9976
+    }
+  },
+  {
+    "text": "как пргиотовить плов",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-21",
+    "pred": "other",
+    "conf": 0.9934123158454895,
+    "probs": {
+      "lesson": 0.0033,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0003,
+      "pine": 0.0016,
+      "account": 0.0012,
+      "other": 0.9934
+    }
+  },
+  {
+    "text": "слушай, как приготовить плов",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-21",
+    "pred": "other",
+    "conf": 0.9953925609588623,
+    "probs": {
+      "lesson": 0.0013,
+      "explain": 0.0001,
+      "advice": 0.0002,
+      "setup": 0.0003,
+      "pine": 0.0019,
+      "account": 0.0008,
+      "other": 0.9954
+    }
+  },
+  {
+    "text": "помоги с домашкой по математике",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-25",
+    "pred": "other",
+    "conf": 0.9986947178840637,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0003,
+      "account": 0.0003,
+      "other": 0.9987
+    }
+  },
+  {
+    "text": "привет, помоги с домашкой по математике",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-25",
+    "pred": "other",
+    "conf": 0.9987004995346069,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.0002,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.9987
+    }
+  },
+  {
+    "text": "помоги с домашокй по математике",
+    "label": "other",
+    "lang": "ru",
+    "group": "other-25",
+    "pred": "other",
+    "conf": 0.9986248016357422,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.0001,
+      "pine": 0.0003,
+      "account": 0.0004,
+      "other": 0.9986
+    }
+  },
+  {
+    "text": "ағай, қайырлы таң 🙏",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-28",
+    "pred": "other",
+    "conf": 0.9986534118652344,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0002,
+      "pine": 0.0003,
+      "account": 0.0004,
+      "other": 0.9987
+    }
+  },
+  {
+    "text": "қайырлы таң",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-28",
+    "pred": "other",
+    "conf": 0.9985754489898682,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0002,
+      "advice": 0.0002,
+      "setup": 0.0001,
+      "pine": 0.0003,
+      "account": 0.0004,
+      "other": 0.9986
+    }
+  },
+  {
+    "text": "қаыйрлы таң",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-28",
+    "pred": "other",
+    "conf": 0.9982446432113647,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0002,
+      "advice": 0.0003,
+      "setup": 0.0001,
+      "pine": 0.0003,
+      "account": 0.0007,
+      "other": 0.9982
+    }
+  },
+  {
+    "text": "кешке қандай фильм көерйін",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-33",
+    "pred": "other",
+    "conf": 0.9938036203384399,
+    "probs": {
+      "lesson": 0.0036,
+      "explain": 0.0003,
+      "advice": 0.0001,
+      "setup": 0.0002,
+      "pine": 0.0007,
+      "account": 0.0013,
+      "other": 0.9938
+    }
+  },
+  {
+    "text": "кешке қандай фильм көрейін",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-33",
+    "pred": "other",
+    "conf": 0.9954574108123779,
+    "probs": {
+      "lesson": 0.0014,
+      "explain": 0.0003,
+      "advice": 0.0001,
+      "setup": 0.0002,
+      "pine": 0.0004,
+      "account": 0.0021,
+      "other": 0.9955
+    }
+  },
+  {
+    "text": "сәлем, кешке қандай фильм көрейін",
+    "label": "other",
+    "lang": "kk",
+    "group": "other-33",
+    "pred": "other",
+    "conf": 0.9970223307609558,
+    "probs": {
+      "lesson": 0.0008,
+      "explain": 0.0002,
+      "advice": 0.0001,
+      "setup": 0.0002,
+      "pine": 0.0003,
+      "account": 0.0013,
+      "other": 0.997
+    }
+  }
+]

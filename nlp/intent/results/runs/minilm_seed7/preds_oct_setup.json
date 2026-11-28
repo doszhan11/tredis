@@ -1,0 +1,1158 @@
+[
+  {
+    "text": "Оповещай по золоту: sweep на 60 минутах, mss на 3 минутах, только покупки",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-00",
+    "pred": "setup",
+    "conf": 0.9985404014587402,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.9985,
+      "pine": 0.0004,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "биткоин свип 15 минут слом 3 минуты в обе стороны",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-01",
+    "pred": "setup",
+    "conf": 0.9976929426193237,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0012,
+      "advice": 0.0002,
+      "setup": 0.9977,
+      "pine": 0.0003,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "EURUSD sweep 1 час mss 15 мин шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-02",
+    "pred": "setup",
+    "conf": 0.9985629916191101,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.9986,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Алтын бойынша 60 минуттық свип, 3 минуттық мсс, тек лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-03",
+    "pred": "setup",
+    "conf": 0.9985101819038391,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.9985,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "Биткоин: свип 15 минут, слом 3 минут, екі жаққа да",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-04",
+    "pred": "setup",
+    "conf": 0.9985904097557068,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.9986,
+      "pine": 0.0003,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Күміс үшін свип бір сағат, мсс 5 минут, шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-05",
+    "pred": "setup",
+    "conf": 0.9985182881355286,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0002,
+      "setup": 0.9985,
+      "pine": 0.0003,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "alert me on gold when 60 minute sweep meets 3 minute mss, long only",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-06",
+    "pred": "setup",
+    "conf": 0.9979654550552368,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0009,
+      "advice": 0.0003,
+      "setup": 0.998,
+      "pine": 0.0004,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "bitcoin sweep 15m mss 3m both directions",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-07",
+    "pred": "setup",
+    "conf": 0.9978718757629395,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.001,
+      "setup": 0.9979,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "GER40 sweep 1h MSS 5m short",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-08",
+    "pred": "setup",
+    "conf": 0.9977717995643616,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0007,
+      "advice": 0.0007,
+      "setup": 0.9978,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "по фунту свип 30 минут мсс 5 минут лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-09",
+    "pred": "setup",
+    "conf": 0.9984309077262878,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.9984,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "DAX свип час, слом 15 минут, продажа",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-10",
+    "pred": "setup",
+    "conf": 0.9982349872589111,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0005,
+      "advice": 0.0002,
+      "setup": 0.9982,
+      "pine": 0.0003,
+      "account": 0.0005,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "серебро sweep 15 минут MSS 3 минуты покупка",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-11",
+    "pred": "setup",
+    "conf": 0.998519241809845,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0002,
+      "setup": 0.9985,
+      "pine": 0.0003,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "usdjpy sweep 60 mss 3 short",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-12",
+    "pred": "setup",
+    "conf": 0.9975785613059998,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0005,
+      "advice": 0.0006,
+      "setup": 0.9976,
+      "pine": 0.0004,
+      "account": 0.0007,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "австралийский доллар свип 15 мсс 3 лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-13",
+    "pred": "account",
+    "conf": 0.9850143790245056,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0007,
+      "advice": 0.0073,
+      "setup": 0.0043,
+      "pine": 0.0003,
+      "account": 0.985,
+      "other": 0.0022
+    }
+  },
+  {
+    "text": "gold sell setups, sweep on the hourly, mss on 3 minutes",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-14",
+    "pred": "setup",
+    "conf": 0.9985179305076599,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.9985,
+      "pine": 0.0004,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Алтынға свип 240 минут, мсс 15 минут, екі бағыт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-15",
+    "pred": "setup",
+    "conf": 0.9983310103416443,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0005,
+      "advice": 0.0002,
+      "setup": 0.9983,
+      "pine": 0.0004,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "биткоин: свип 4 часа, слом 15 минут, long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-16",
+    "pred": "setup",
+    "conf": 0.9984927177429199,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.9985,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "EURUSD свеп 60 мсс 3 оба направления",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-17",
+    "pred": "setup",
+    "conf": 0.9620364904403687,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0264,
+      "advice": 0.0022,
+      "setup": 0.962,
+      "pine": 0.0082,
+      "account": 0.0004,
+      "other": 0.0006
+    }
+  },
+  {
+    "text": "Хочу сигналы по золоту, свип на часовом графике, мсс на трёх минутах, только лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-18",
+    "pred": "setup",
+    "conf": 0.9985073208808899,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.9985,
+      "pine": 0.0004,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "биткоин, 15-минутный свип и 3-минутный слом, в любую сторону",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-19",
+    "pred": "setup",
+    "conf": 0.9509136080741882,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.023,
+      "advice": 0.0009,
+      "setup": 0.9509,
+      "pine": 0.0239,
+      "account": 0.0007,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "по серебру ищи свип на 30 минутах и мсс на 5 минутах, продажи",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-20",
+    "pred": "setup",
+    "conf": 0.9981535077095032,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0007,
+      "advice": 0.0003,
+      "setup": 0.9982,
+      "pine": 0.0003,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "евро-доллар: свип 1 час, мсс 15 мин, покупка",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-21",
+    "pred": "setup",
+    "conf": 0.997901201248169,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0004,
+      "setup": 0.9979,
+      "pine": 0.0002,
+      "account": 0.0008,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Фунт доллар свип 240 мин, слом 15 мин, шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-22",
+    "pred": "setup",
+    "conf": 0.9983214735984802,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0005,
+      "advice": 0.0003,
+      "setup": 0.9983,
+      "pine": 0.0002,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "дакс: свип четыре часа, мсс пятнадцать минут, long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-23",
+    "pred": "setup",
+    "conf": 0.9983713030815125,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.9984,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "золото в евро, свип 60, мсс 3, лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-24",
+    "pred": "advice",
+    "conf": 0.49692443013191223,
+    "probs": {
+      "lesson": 0.0007,
+      "explain": 0.0022,
+      "advice": 0.4969,
+      "setup": 0.4643,
+      "pine": 0.0007,
+      "account": 0.0343,
+      "other": 0.0009
+    }
+  },
+  {
+    "text": "3-минутный MSS и часовой sweep по USDJPY, только шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-25",
+    "pred": "setup",
+    "conf": 0.9981814622879028,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0002,
+      "setup": 0.9982,
+      "pine": 0.0007,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "канадский доллар к йене: свип 15 минут, мсс 3 минуты, обе стороны",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-26",
+    "pred": "setup",
+    "conf": 0.9971392154693604,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0008,
+      "advice": 0.0008,
+      "setup": 0.9971,
+      "pine": 0.0002,
+      "account": 0.0007,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "Золоту свип 60 минут, мсс 3 минуты, продажа",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-27",
+    "pred": "setup",
+    "conf": 0.9981815814971924,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0006,
+      "advice": 0.0002,
+      "setup": 0.9982,
+      "pine": 0.0003,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "биткоиин свип 60 мсс 15 лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-28",
+    "pred": "setup",
+    "conf": 0.9935418367385864,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0006,
+      "advice": 0.0021,
+      "setup": 0.9935,
+      "pine": 0.0009,
+      "account": 0.0026,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "по золоту свип на 15 минутах, мсс на 5 минутах",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-29",
+    "pred": "setup",
+    "conf": 0.9974516034126282,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0013,
+      "advice": 0.0005,
+      "setup": 0.9975,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "австралиец (AUDUSD) свип 60 минут мсс 3 минуты лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-30",
+    "pred": "setup",
+    "conf": 0.9977248311042786,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.001,
+      "advice": 0.0002,
+      "setup": 0.9977,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "хочу шорты по немецкому индексу GER40: свип 1 час, слом 5 минут",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-31",
+    "pred": "setup",
+    "conf": 0.9969460368156433,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.9969,
+      "pine": 0.002,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "бтс: свип 30 минут, мсс 3 минуты, покупки",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-32",
+    "pred": "setup",
+    "conf": 0.9984266757965088,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.9984,
+      "pine": 0.0002,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Алтынға 60 минуттық свип, 3 минуттық мсс керек, тек лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-33",
+    "pred": "setup",
+    "conf": 0.9985266923904419,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.9985,
+      "pine": 0.0003,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "Биткоин бойынша 15 минутта свип, 3 минутта слом, екі жаққа да",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-34",
+    "pred": "setup",
+    "conf": 0.9985117316246033,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0004,
+      "setup": 0.9985,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Күмісте свип бір сағат, мсс бес минут, сату",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-35",
+    "pred": "setup",
+    "conf": 0.9979680180549622,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0008,
+      "advice": 0.0002,
+      "setup": 0.998,
+      "pine": 0.0002,
+      "account": 0.0005,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Еуро доллар: свип 30 минут, мсс 5 минут, сатып алу",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-36",
+    "pred": "setup",
+    "conf": 0.9984956979751587,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0002,
+      "setup": 0.9985,
+      "pine": 0.0003,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "GER40 үшін свип 4 сағат, мсс 15 минут, шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-37",
+    "pred": "setup",
+    "conf": 0.9985194802284241,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.9985,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Фунтқа свип 60 минут, мсс үш минут, лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-38",
+    "pred": "setup",
+    "conf": 0.9984985589981079,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.9985,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "Алтын еуромен: свип 15 минут, мсс 3 минут, екі бағыт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-39",
+    "pred": "setup",
+    "conf": 0.9978579878807068,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0007,
+      "advice": 0.0002,
+      "setup": 0.9979,
+      "pine": 0.0008,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "USDJPY бойынша свип отыз минут, мсс бес минут, тек шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-40",
+    "pred": "setup",
+    "conf": 0.9986076951026917,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.9986,
+      "pine": 0.0003,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Биткоинге мсс 3 минуттық, свип сағаттық, лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-41",
+    "pred": "setup",
+    "conf": 0.9979948997497559,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0009,
+      "advice": 0.0002,
+      "setup": 0.998,
+      "pine": 0.0003,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Австралия долларына свип 15 минут мсс 3 минут лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-42",
+    "pred": "setup",
+    "conf": 0.9981654286384583,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0003,
+      "setup": 0.9982,
+      "pine": 0.0001,
+      "account": 0.0004,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "Алтынға свип алпыс минут, мсс он бес минут, екі жаққа",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-43",
+    "pred": "setup",
+    "conf": 0.9969058632850647,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0018,
+      "advice": 0.0002,
+      "setup": 0.9969,
+      "pine": 0.0003,
+      "account": 0.0004,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "Канада доллары мен йена: свип 60 минут, мсс 15 минут, шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-44",
+    "pred": "setup",
+    "conf": 0.9892424941062927,
+    "probs": {
+      "lesson": 0.0002,
+      "explain": 0.0005,
+      "advice": 0.0006,
+      "setup": 0.9892,
+      "pine": 0.0003,
+      "account": 0.0088,
+      "other": 0.0004
+    }
+  },
+  {
+    "text": "Күміске свип 15 мин, мсс 3 мин, лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-45",
+    "pred": "setup",
+    "conf": 0.9982465505599976,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0006,
+      "advice": 0.0003,
+      "setup": 0.9982,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0003
+    }
+  },
+  {
+    "text": "DAX свип сағат мсс 15 минут сатып алу",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-46",
+    "pred": "setup",
+    "conf": 0.9985793828964233,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.9986,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Евро долларға свеп 60 мсс 3 шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-47",
+    "pred": "setup",
+    "conf": 0.9199250340461731,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0006,
+      "advice": 0.0405,
+      "setup": 0.9199,
+      "pine": 0.0007,
+      "account": 0.0374,
+      "other": 0.0005
+    }
+  },
+  {
+    "text": "Send me alerts on gold when a 60 minute sweep and a 3 minute MSS appear, long only",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-48",
+    "pred": "setup",
+    "conf": 0.9976964592933655,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0007,
+      "advice": 0.0002,
+      "setup": 0.9977,
+      "pine": 0.0009,
+      "account": 0.0001,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "bitcoin, sweep on the 15m, mss on the 3m, either direction",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-49",
+    "pred": "setup",
+    "conf": 0.8616332411766052,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0033,
+      "advice": 0.1333,
+      "setup": 0.8616,
+      "pine": 0.0005,
+      "account": 0.0005,
+      "other": 0.0006
+    }
+  },
+  {
+    "text": "silver short setups with an hourly sweep and a 5 minute market structure shift",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-50",
+    "pred": "pine",
+    "conf": 0.9912309646606445,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0016,
+      "advice": 0.0002,
+      "setup": 0.0061,
+      "pine": 0.9912,
+      "account": 0.0004,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "EURUSD - sweep 4h, MSS 15m, buy",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-51",
+    "pred": "setup",
+    "conf": 0.9970671534538269,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0019,
+      "setup": 0.9971,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "I want sell signals on the german index, sweep 1 hour, mss 5 min",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-52",
+    "pred": "setup",
+    "conf": 0.9985032081604004,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0004,
+      "setup": 0.9985,
+      "pine": 0.0003,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "gold in euro, sweep 30 minutes, mss 3 minutes, long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-53",
+    "pred": "setup",
+    "conf": 0.9981036186218262,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0007,
+      "setup": 0.9981,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "GBPUSD sweep 15 minutes MSS 3 minutes short only",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-54",
+    "pred": "setup",
+    "conf": 0.9985699653625488,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0002,
+      "setup": 0.9986,
+      "pine": 0.0003,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "alert for AUDUSD: 60m sweep, 15m mss, both ways",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-55",
+    "pred": "setup",
+    "conf": 0.9981958270072937,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0006,
+      "advice": 0.0005,
+      "setup": 0.9982,
+      "pine": 0.0003,
+      "account": 0.0001,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "btc: one hour sweep, three minute mss, buy only",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-56",
+    "pred": "setup",
+    "conf": 0.9985476136207581,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0003,
+      "setup": 0.9985,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "yen pair USDJPY, sweep 60, mss 3, sell",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-57",
+    "pred": "setup",
+    "conf": 0.8740197420120239,
+    "probs": {
+      "lesson": 0.0004,
+      "explain": 0.0003,
+      "advice": 0.1182,
+      "setup": 0.874,
+      "pine": 0.0006,
+      "account": 0.0057,
+      "other": 0.0006
+    }
+  },
+  {
+    "text": "CADJPY 15 minute sweep 5 minute mss long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-58",
+    "pred": "setup",
+    "conf": 0.9984134435653687,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0002,
+      "setup": 0.9984,
+      "pine": 0.0005,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "gold sweep on 4 hour then mss on 15 minute, shorts",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-59",
+    "pred": "setup",
+    "conf": 0.9980025887489319,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0006,
+      "advice": 0.0007,
+      "setup": 0.998,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "bitcon sweep 60m mss 3m long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-60",
+    "pred": "setup",
+    "conf": 0.9984319806098938,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0004,
+      "setup": 0.9984,
+      "pine": 0.0004,
+      "account": 0.0002,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "silver: mss on 3 minutes, sweep on 15 minutes, both",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-61",
+    "pred": "setup",
+    "conf": 0.9985024929046631,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0004,
+      "advice": 0.0004,
+      "setup": 0.9985,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "dax sweep 1h mss 15m buy",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-62",
+    "pred": "setup",
+    "conf": 0.9980401396751404,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0002,
+      "advice": 0.0009,
+      "setup": 0.998,
+      "pine": 0.0002,
+      "account": 0.0003,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "золото sweep 60m mss 3m лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-63",
+    "pred": "setup",
+    "conf": 0.9981182813644409,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0005,
+      "advice": 0.0007,
+      "setup": 0.9981,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "BTCUSD свип 15 min, MSS 3 минут, both",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-64",
+    "pred": "setup",
+    "conf": 0.9983262419700623,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0006,
+      "advice": 0.0003,
+      "setup": 0.9983,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "алтын gold sweep 1h mss 5m short",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-65",
+    "pred": "setup",
+    "conf": 0.9976773858070374,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0007,
+      "advice": 0.0008,
+      "setup": 0.9977,
+      "pine": 0.0002,
+      "account": 0.0004,
+      "other": 0.0001
+    }
+  },
+  {
+    "text": "GER40 sweep 60 мин, слом 15 минут, сатып алу",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-66",
+    "pred": "setup",
+    "conf": 0.9985944628715515,
+    "probs": {
+      "lesson": 0.0001,
+      "explain": 0.0003,
+      "advice": 0.0004,
+      "setup": 0.9986,
+      "pine": 0.0002,
+      "account": 0.0002,
+      "other": 0.0002
+    }
+  },
+  {
+    "text": "Eurusd свип 30 мсс 5 sell",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-67",
+    "pred": "setup",
+    "conf": 0.9658596515655518,
+    "probs": {
+      "lesson": 0.0003,
+      "explain": 0.0012,
+      "advice": 0.0197,
+      "setup": 0.9659,
+      "pine": 0.0006,
+      "account": 0.0122,
+      "other": 0.0002
+    }
+  }
+]

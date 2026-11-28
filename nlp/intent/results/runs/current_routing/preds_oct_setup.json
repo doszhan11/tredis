@@ -1,0 +1,546 @@
+[
+  {
+    "text": "Оповещай по золоту: sweep на 60 минутах, mss на 3 минутах, только покупки",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-00",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "биткоин свип 15 минут слом 3 минуты в обе стороны",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-01",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "EURUSD sweep 1 час mss 15 мин шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-02",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Алтын бойынша 60 минуттық свип, 3 минуттық мсс, тек лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-03",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Биткоин: свип 15 минут, слом 3 минут, екі жаққа да",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-04",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Күміс үшін свип бір сағат, мсс 5 минут, шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-05",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "alert me on gold when 60 minute sweep meets 3 minute mss, long only",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-06",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "bitcoin sweep 15m mss 3m both directions",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-07",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "GER40 sweep 1h MSS 5m short",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-08",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "по фунту свип 30 минут мсс 5 минут лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-09",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "DAX свип час, слом 15 минут, продажа",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-10",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "серебро sweep 15 минут MSS 3 минуты покупка",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-11",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "usdjpy sweep 60 mss 3 short",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-12",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "австралийский доллар свип 15 мсс 3 лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-13",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "gold sell setups, sweep on the hourly, mss on 3 minutes",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-14",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Алтынға свип 240 минут, мсс 15 минут, екі бағыт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-15",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "биткоин: свип 4 часа, слом 15 минут, long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-16",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "EURUSD свеп 60 мсс 3 оба направления",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-17",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Хочу сигналы по золоту, свип на часовом графике, мсс на трёх минутах, только лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-18",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "биткоин, 15-минутный свип и 3-минутный слом, в любую сторону",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-19",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "по серебру ищи свип на 30 минутах и мсс на 5 минутах, продажи",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-20",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "евро-доллар: свип 1 час, мсс 15 мин, покупка",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-21",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Фунт доллар свип 240 мин, слом 15 мин, шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-22",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "дакс: свип четыре часа, мсс пятнадцать минут, long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-23",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "золото в евро, свип 60, мсс 3, лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-24",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "3-минутный MSS и часовой sweep по USDJPY, только шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-25",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "канадский доллар к йене: свип 15 минут, мсс 3 минуты, обе стороны",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-26",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Золоту свип 60 минут, мсс 3 минуты, продажа",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-27",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "биткоиин свип 60 мсс 15 лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-28",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "по золоту свип на 15 минутах, мсс на 5 минутах",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-29",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "австралиец (AUDUSD) свип 60 минут мсс 3 минуты лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-30",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "хочу шорты по немецкому индексу GER40: свип 1 час, слом 5 минут",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-31",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "бтс: свип 30 минут, мсс 3 минуты, покупки",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-32",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Алтынға 60 минуттық свип, 3 минуттық мсс керек, тек лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-33",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Биткоин бойынша 15 минутта свип, 3 минутта слом, екі жаққа да",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-34",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Күмісте свип бір сағат, мсс бес минут, сату",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-35",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Еуро доллар: свип 30 минут, мсс 5 минут, сатып алу",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-36",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "GER40 үшін свип 4 сағат, мсс 15 минут, шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-37",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Фунтқа свип 60 минут, мсс үш минут, лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-38",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Алтын еуромен: свип 15 минут, мсс 3 минут, екі бағыт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-39",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "USDJPY бойынша свип отыз минут, мсс бес минут, тек шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-40",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Биткоинге мсс 3 минуттық, свип сағаттық, лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-41",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Австралия долларына свип 15 минут мсс 3 минут лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-42",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Алтынға свип алпыс минут, мсс он бес минут, екі жаққа",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-43",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Канада доллары мен йена: свип 60 минут, мсс 15 минут, шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-44",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Күміске свип 15 мин, мсс 3 мин, лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-45",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "DAX свип сағат мсс 15 минут сатып алу",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-46",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Евро долларға свеп 60 мсс 3 шорт",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-47",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Send me alerts on gold when a 60 minute sweep and a 3 minute MSS appear, long only",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-48",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "bitcoin, sweep on the 15m, mss on the 3m, either direction",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-49",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "silver short setups with an hourly sweep and a 5 minute market structure shift",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-50",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "EURUSD - sweep 4h, MSS 15m, buy",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-51",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "I want sell signals on the german index, sweep 1 hour, mss 5 min",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-52",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "gold in euro, sweep 30 minutes, mss 3 minutes, long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-53",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "GBPUSD sweep 15 minutes MSS 3 minutes short only",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-54",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "alert for AUDUSD: 60m sweep, 15m mss, both ways",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-55",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "btc: one hour sweep, three minute mss, buy only",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-56",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "yen pair USDJPY, sweep 60, mss 3, sell",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-57",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "CADJPY 15 minute sweep 5 minute mss long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-58",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "gold sweep on 4 hour then mss on 15 minute, shorts",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-59",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "bitcon sweep 60m mss 3m long",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-60",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "silver: mss on 3 minutes, sweep on 15 minutes, both",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-61",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "dax sweep 1h mss 15m buy",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-62",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "золото sweep 60m mss 3m лонг",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-63",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "BTCUSD свип 15 min, MSS 3 минут, both",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-64",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "алтын gold sweep 1h mss 5m short",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-65",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "GER40 sweep 60 мин, слом 15 минут, сатып алу",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-66",
+    "pred": "lesson",
+    "conf": 1.0
+  },
+  {
+    "text": "Eurusd свип 30 мсс 5 sell",
+    "label": "setup",
+    "lang": "?",
+    "group": "oct-67",
+    "pred": "lesson",
+    "conf": 1.0
+  }
+]
