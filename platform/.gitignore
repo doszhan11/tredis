@@ -1,0 +1,4 @@
+data/
+__pycache__/
+.env.local
+run_local.sh
