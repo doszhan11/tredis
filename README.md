@@ -13,7 +13,7 @@ Team: Dosjan Tuimebayev (CEO, product), Daniel Eradilov (co-founder, bot and AI)
 | [`alert-bot-sweep/`](alert-bot-sweep) | `@genesis_sweep_bot`: Genesis Sweep alerts → Telegram, with its Pine code | Railway `genesis-sweep-bot` |
 | [`indicators/`](indicators) | Pine Script of GENESIS ORDER FLOW and MAX block, list of all indicators | TradingView (invite-only) |
 | [`database/`](database) | Supabase schema and seed data shared by the bots | Supabase project `wiyrgilgxupqhwpsvssu` |
-| [`platform/`](platform) | Learning platform tradeacademy.world (code still to be added) | Railway `trading-academy` |
+| [`platform/`](platform) | Learning platform tradeacademy.world (FastAPI, SQLite) and the TREDIS landing at `/tredis` | Railway `trading-academy` |
 | [`landing/`](landing) | Landing page RU/EN for the startup course (SIS1) | static |
 | [`nlp/`](nlp) | NLP: intent router (fine-tuned multilingual MiniLM, `nlp/intent`), text → alert settings and alert JSON → text in KZ/RU/EN, with evaluation | local |
 | [`docs/`](docs) | Interactive concept demo of the AI assistant | static |
