@@ -1628,33 +1628,60 @@ def _chart_svg():
     return "".join(out)
 
 
-try:
-    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "landing.html"), encoding="utf-8") as _f:
-        LANDING_HTML = _f.read().replace("%%CHART%%", _chart_svg())
-except OSError:
-    LANDING_HTML = "<h1>TREDIS</h1>"
+import tredis_site
+
+SITE_CHART = _chart_svg()
+SITE_IMG = os.path.join(STATIC_DIR, "site")
+SITE_TYPES = {".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".pdf": "application/pdf"}
+
+
+def _site(lang, page):
+    html_ = tredis_site.render(lang, page, SITE_CHART)
+    if html_ is None:
+        raise HTTPException(404)
+    return HTMLResponse(html_, headers={"Cache-Control": "no-cache"})
 
 
 @app.get("/tredis")
 def tredis():
-    return HTMLResponse(LANDING_HTML, headers={"Cache-Control": "no-cache"})
+    return _site("ru", "home")
+
+
+@app.get("/tredis/img/{name}")
+def tredis_img(name: str):
+    ext = os.path.splitext(name)[1].lower()
+    path = os.path.join(SITE_IMG, os.path.basename(name))
+    if ext not in SITE_TYPES or not os.path.isfile(path):
+        raise HTTPException(404)
+    return FileResponse(path, media_type=SITE_TYPES[ext], headers={"Cache-Control": "public, max-age=86400"})
+
+
+@app.get("/tredis/{lang}")
+def tredis_lang(lang: str):
+    return _site(lang, "home")
+
+
+@app.get("/tredis/{lang}/{page}")
+def tredis_page(lang: str, page: str):
+    return _site(lang, page)
 
 
 @app.post("/tredis/lead")
 def tredis_lead(r: Request, name: str = Form(""), contact: str = Form(""), role: str = Form(""),
-                message: str = Form(""), website: str = Form("")):
+                message: str = Form(""), website: str = Form(""), lang: str = Form("ru")):
+    home_ = "/tredis" if lang not in tredis_site.LANGS else f"/tredis/{lang}"
     ip = client_ip(r)
     if website:  # bot honeypot
-        return RedirectResponse("/tredis?sent=1#contact", 303)
+        return RedirectResponse(home_ + "?sent=1#contact", 303)
     origin = r.headers.get("origin") or ""
     if origin and r.headers.get("host", "") not in origin:
-        return RedirectResponse("/tredis?sent=0#contact", 303)
+        return RedirectResponse(home_ + "?sent=0#contact", 303)
     if throttled("lead:" + ip) or not name.strip() or not contact.strip():
-        return RedirectResponse("/tredis?sent=0#contact", 303)
+        return RedirectResponse(home_ + "?sent=0#contact", 303)
     fail("lead:" + ip)
     x("INSERT INTO leads(name,contact,role,message,ip,created_at) VALUES(?,?,?,?,?,?)",
       (name.strip()[:80], contact.strip()[:80], role.strip()[:80], message.strip()[:1500], ip, now()))
-    return RedirectResponse("/tredis?sent=1#contact", 303)
+    return RedirectResponse(home_ + "?sent=1#contact", 303)
 
 
 @app.get("/admin/leads")

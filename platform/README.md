@@ -54,3 +54,9 @@ railway up -p d76b36ca-f18f-4c85-af41-3cb0a0d95242 -s e26c8c45-9f68-4aac-9479-6a
 ## Data
 
 The SQLite database and lesson videos are students' data. They live only on the Railway volume and must never be committed (`data/` is ignored).
+
+## Public TREDIS site
+
+`/tredis` (RU), `/tredis/kz`, `/tredis/en` and the pages `/about`, `/project`, `/gallery`, `/news`, `/contacts`, `/card` under each language. Texts live in `site_content.py`, pages are rendered by `tredis_site.py`, images and deck PDFs in `static/site/`.
+
+Optional variables for the site: `YM_ID` (Yandex Metrika counter), `YOUTUBE_ID` (startup video), `CONTACT_TG`, `CONTACT_EMAIL`, `CONTACT_PHONE`, `CONTACT_ADDRESS`, `SOCIAL_INSTAGRAM`, `SOCIAL_TIKTOK`, `SOCIAL_TELEGRAM`, `SOCIAL_YOUTUBE` (full https links). Empty ones are not shown.
