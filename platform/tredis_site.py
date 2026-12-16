@@ -1,5 +1,6 @@
 import os
 import re
+from urllib.parse import quote
 from html import escape as e
 
 from site_content import LANGS, LANG_NAMES, HTML_LANG, T
@@ -45,6 +46,7 @@ EXTRA_CSS = """
 .video{position:relative;padding-top:56.25%;border-radius:18px;overflow:hidden;border:1px solid var(--line2);margin-top:24px}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .decks{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.tvl{margin-top:22px;align-self:flex-start}
 .bcard{max-width:420px;margin:30px auto 0;padding:34px;border-radius:24px;border:1px solid var(--line2);text-align:center;
 background:radial-gradient(90% 120% at 0% 0%,rgba(47,124,246,.18),transparent 55%),radial-gradient(70% 90% at 100% 100%,rgba(227,183,90,.12),transparent 60%),var(--card)}
 .bcard img.qr{width:200px;height:200px;margin:22px auto 10px;border-radius:12px;background:#fff;padding:8px}
@@ -149,7 +151,8 @@ def home(lang, chart):
                    for h, p, live in t["flow"])
     cls = ["b", "a", "c3"]
     prods = "".join(f'<div class="pc {cls[i]} rv"><span class="date">{e(d)}</span><span class="k">TradingView</span><h3>{e(n)}</h3><p>{e(p)}</p>'
-                    f'<ul>{"".join(f"<li>{e(x)}</li>" for x in li)}</ul></div>' for i, (d, n, p, li) in enumerate(t["prods"]))
+                    f'<ul>{"".join(f"<li>{e(x)}</li>" for x in li)}</ul><a class="btn ghost tvl" href="{e(u)}" target="_blank" rel="noopener">{e(t["tv"])} ↗</a></div>'
+                    for i, (d, n, p, li, u) in enumerate(t["prods"]))
     feats = "".join(f'<div class="feat"><b>{e(a)}</b><span>{e(b)}</span></div>' for a, b in t["feats"])
     ths = "".join(f'<th{" class=us" if i == 1 else ""}>{e(c)}</th>' for i, c in enumerate(t["cmp_cols"]))
     rows = "".join(f'<tr><td>{e(r[0])}</td><td class="us">{mark(r[1], t)}</td>' + "".join(f"<td>{mark(v, t)}</td>" for v in r[2:]) + "</tr>" for r in t["cmp_rows"])
@@ -212,7 +215,7 @@ def gallery(lang):
 def news(lang):
     t = T[lang]
     posts = "".join(f'<article class="rv" id="n{i}"><time>{e(d)}</time><div><h3>{e(h)}</h3><p>{e(p)}</p></div></article>'
-                    for i, (d, h, p) in enumerate(reversed(t["news"]), 1))
+                    for i, (d, h, p) in enumerate(t["news"], 1))
     body = head(t, "news_h", "news_lead") + f'<section class="sec" style="padding-top:0"><div class="wrap"><div class="news">{posts}</div></div></section>'
     return shell(lang, "news", t["nav"]["news"], body)
 
@@ -242,7 +245,7 @@ def contacts(lang):
     body = (head(t, "cont_h", "cont_lead") +
             f'<section class="sec" style="padding-top:0"><div class="wrap"><div class="cgrid"><div>{rows}'
             f'<a class="btn pri" href="{url(lang)}#contact" style="margin-top:8px">{e(t["c_form"])}</a></div>'
-            f'<iframe class="map" loading="lazy" title="map" src="https://www.openstreetmap.org/export/embed.html?bbox=76.88%2C43.21%2C77.0%2C43.29&amp;layer=mapnik&amp;marker=43.2557%2C76.9441"></iframe>'
+            f'<iframe class="map" loading="lazy" title="map" src="https://yandex.kz/map-widget/v1/?text={quote("Алматы, проспект Гагарина, 12")}&amp;z=16"></iframe>'
             f'</div></div></section>')
     return shell(lang, "contacts", t["nav"]["contacts"], body)
 
