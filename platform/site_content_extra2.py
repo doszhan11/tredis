@@ -32,7 +32,7 @@ ADD2 = {
         ("Q3 2027", "Маркетплейс: авторлар стратегия, индикатор, курстарын сатады"), ("2028", "Автотрейдинг келісіммен және лимиттермен, Орталық Азия")],
  decks=[("TREDIS_PitchDeck_KZ", "Pitch Deck · KZ"), ("TREDIS_PitchDeck_RU", "Pitch Deck · RU"), ("TREDIS_PitchDeck_EN", "Pitch Deck · EN"),
         ("TREDIS_SalesDeck_KZ", "Sales Deck · KZ"), ("TREDIS_SalesDeck_RU", "Sales Deck · RU"), ("TREDIS_SalesDeck_EN", "Sales Deck · EN")],
- decks_lead="PDF ашылады, PowerPoint нұсқасын да жүктей аласыз.",
+ decks_lead="Слайдтарды осы жерде парақтаңыз немесе Google Slides-та ашыңыз. PDF мен PowerPoint нұсқасын да жүктей аласыз.",
  video_soon="Стартап туралы видео дайындалуда.",
 ),
 "ru": dict(
@@ -67,7 +67,7 @@ ADD2 = {
         ("Q3 2027", "Маркетплейс: авторы продают стратегии, индикаторы и курсы"), ("2028", "Автоторговля с согласием и лимитами, Центральная Азия")],
  decks=[("TREDIS_PitchDeck_KZ", "Pitch Deck · KZ"), ("TREDIS_PitchDeck_RU", "Pitch Deck · RU"), ("TREDIS_PitchDeck_EN", "Pitch Deck · EN"),
         ("TREDIS_SalesDeck_KZ", "Sales Deck · KZ"), ("TREDIS_SalesDeck_RU", "Sales Deck · RU"), ("TREDIS_SalesDeck_EN", "Sales Deck · EN")],
- decks_lead="Откроется PDF, версию PowerPoint тоже можно скачать.",
+ decks_lead="Листайте слайды прямо здесь или откройте в Google Slides. PDF и PowerPoint тоже можно скачать.",
  video_soon="Видео о стартапе готовится.",
 ),
 "en": dict(
@@ -102,7 +102,7 @@ ADD2 = {
         ("Q3 2027", "Marketplace: authors sell strategies, indicators and courses"), ("2028", "Auto-trading with consent and limits, Central Asia")],
  decks=[("TREDIS_PitchDeck_KZ", "Pitch Deck · KZ"), ("TREDIS_PitchDeck_RU", "Pitch Deck · RU"), ("TREDIS_PitchDeck_EN", "Pitch Deck · EN"),
         ("TREDIS_SalesDeck_KZ", "Sales Deck · KZ"), ("TREDIS_SalesDeck_RU", "Sales Deck · RU"), ("TREDIS_SalesDeck_EN", "Sales Deck · EN")],
- decks_lead="Opens as PDF; the PowerPoint version can be downloaded too.",
+ decks_lead="Flip through the slides here or open them in Google Slides. PDF and PowerPoint versions are available too.",
  video_soon="The startup video is being prepared.",
 ),
 }

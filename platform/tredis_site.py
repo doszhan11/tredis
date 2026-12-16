@@ -99,8 +99,9 @@ background:radial-gradient(80% 140% at 0% 0%,rgba(47,124,246,.2),transparent 60%
 .dk{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
 .dk div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 .dk b{font-size:15px}.dk a{color:var(--blue);font-size:14px;font-weight:600;margin-left:12px}
+.gsg{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}.gsl b{display:block;margin-bottom:-8px}
 .sm{color:var(--mut);font-size:13px;margin-top:12px}
-@media (max-width:980px){.stats,.story,.jour,.mkt,.bmx,.r4,.dk{grid-template-columns:1fr}.jour:before{display:none}}
+@media (max-width:980px){.gsg,.stats,.story,.jour,.mkt,.bmx,.r4,.dk{grid-template-columns:1fr}.jour:before{display:none}}
 """
 
 
@@ -167,6 +168,17 @@ def shell(lang, page, title, body):
 <footer><div class="wrap"><div class="ft"><a class="logo" href="{url(lang)}" style="font-size:16px">TREDIS</a>
 <span><a href="{url(lang, 'contacts')}">{t['nav']['contacts']}</a> · <a href="{url(lang, 'card')}">{t['card_h']}</a> · © 2026 TREDIS · tradeacademy.world</span></div>
 <p class="disc">{e(t['disc'])}</p></div></footer>{SCRIPT}</body></html>"""
+
+
+GSLIDES = {
+    "TREDIS_PitchDeck_KZ": "19AY3Ujll2Q4B0lmbGq1o_WhvCrgoCQ1qQFjl0DZ73VY",
+    "TREDIS_PitchDeck_RU": "1lSgpm6cVpj5gRvMdbuph2BHVEbOaanNhJBanxb09Sd0",
+    "TREDIS_PitchDeck_EN": "1LKneBdNoFcDaxlO2A-Wc4mBKc-SNBmzloD_wzQDzp1I",
+    "TREDIS_SalesDeck_KZ": "1BZX3uLYN8vJGsnWDGuy10fc4c4Psst8q0bkYK2WIO9U",
+    "TREDIS_SalesDeck_RU": "193PrpPT8xBlotOatOlgcWKWfOLC__2KVuHcWI6Bf2pk",
+    "TREDIS_SalesDeck_EN": "1XcQx9m-UkycObYXPzwEza2a6ziTzR-VgZb3eLi4szP0",
+}
+GS_URL = "https://docs.google.com/presentation/d/{}/"
 
 
 def head(t, key_h, key_lead=None):
@@ -289,7 +301,11 @@ def project(lang):
     ths = "".join(f'<th{" class=us" if i == 1 else ""}>{e(c)}</th>' for i, c in enumerate(t["cmp_cols"]))
     rows = "".join(f'<tr><td>{e(r[0])}</td><td class="us">{mark(r[1], t)}</td>' + "".join(f"<td>{mark(v, t)}</td>" for v in r[2:]) + "</tr>" for r in t["cmp_rows"])
     r4 = "".join(f"<div class=rv><b>{e(a)}</b><p>{e(b)}</p></div>" for a, b in t["road4"])
-    dk = "".join(f'<div><b>{e(lab)}</b><span><a href="/tredis/img/{f}.pdf" target="_blank">PDF</a><a href="/tredis/img/{f}.pptx">PPTX</a></span></div>' for f, lab in t["decks"])
+    dk = "".join(f'<div><b>{e(lab)}</b><span><a href="{GS_URL.format(GSLIDES[f])}present" target="_blank" rel="noopener">Google Slides ↗</a>'
+                 f'<a href="/tredis/img/{f}.pdf" target="_blank">PDF</a><a href="/tredis/img/{f}.pptx">PPTX</a></span></div>' for f, lab in t["decks"])
+    L = lang.upper()
+    emb = "".join(f'<div class="gsl rv"><b>{e(lab)}</b><div class="video"><iframe src="{GS_URL.format(GSLIDES[f])}embed?start=false&loop=false&delayms=5000" '
+                  f'title="{e(lab)}" allowfullscreen loading="lazy"></iframe></div></div>' for f, lab in t["decks"] if f.endswith("_" + L))
     yt = env("YOUTUBE_ID")
     video = (f'<div class="eyebrow" style="margin-top:70px">{e(t["video_h"])}</div><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{e(yt)}" '
              f'title="TREDIS" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>') if re.fullmatch(r"[\w-]{6,20}", yt) else ""
@@ -304,7 +320,7 @@ def project(lang):
             f'{sec("market_h")}<div class="mkt">{mkt}</div><p class="sm">{e(t["market_src"])}</p>'
             f'{sec("cmp_h2")}<div class="tw rv" style="margin-top:22px"><table><thead><tr>{ths}</tr></thead><tbody>{rows}</tbody></table></div>'
             f'{sec("road_h2")}<div class="r4">{r4}</div>{video}'
-            f'{sec("decks_h")}<p class="lead rv" style="font-size:16px">{e(t["decks_lead"])}</p><div class="dk">{dk}</div>'
+            f'{sec("decks_h")}<p class="lead rv" style="font-size:16px">{e(t["decks_lead"])}</p><div class="gsg">{emb}</div><div class="dk">{dk}</div>'
             f'{cta_band(lang, t)}</div></section>')
     return shell(lang, "project", t["nav"]["project"], body)
 
