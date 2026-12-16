@@ -4,9 +4,10 @@ from urllib.parse import quote
 from html import escape as e
 
 from site_content import LANGS, LANG_NAMES, HTML_LANG, T
+from site_segments import SEG, SEG_KEYS
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-PAGES = ("about", "project", "gallery", "news", "contacts", "card")
+PAGES = ("about", "project", "gallery", "news", "contacts", "card", "traders", "students", "authors")
 
 with open(os.path.join(BASE, "landing.html"), encoding="utf-8") as f:
     _src = f.read()
@@ -100,6 +101,7 @@ background:radial-gradient(80% 140% at 0% 0%,rgba(47,124,246,.2),transparent 60%
 .dk div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 .dk b{font-size:15px}.dk a{color:var(--blue);font-size:14px;font-weight:600;margin-left:12px}
 .gsg{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}.gsl b{display:block;margin-bottom:-8px}
+.shots.s3 figure:first-child{grid-column:auto}.shots.s3 img,.shots.s3 figure:first-child img{height:300px;object-fit:cover;object-position:top}
 .sm{color:var(--mut);font-size:13px;margin-top:12px}
 @media (max-width:980px){.gsg,.stats,.story,.jour,.mkt,.bmx,.r4,.dk{grid-template-columns:1fr}.jour:before{display:none}}
 """
@@ -166,7 +168,7 @@ def shell(lang, page, title, body):
 <a class="btn pri" href="{url(lang)}#contact"><span class="full">{t['apply']}</span><span class="short">{t['apply_short']}</span></a></div></header>
 <main id="top">{body}</main>
 <footer><div class="wrap"><div class="ft"><a class="logo" href="{url(lang)}" style="font-size:16px">TREDIS</a>
-<span><a href="{url(lang, 'contacts')}">{t['nav']['contacts']}</a> · <a href="{url(lang, 'card')}">{t['card_h']}</a> · © 2026 TREDIS · tradeacademy.world</span></div>
+<span>{" · ".join(f'<a href="{url(lang, k)}">{e(SEG[lang][k]["nav"])}</a>' for k in SEG_KEYS)} · <a href="{url(lang, 'contacts')}">{t['nav']['contacts']}</a> · <a href="{url(lang, 'card')}">{t['card_h']}</a> · © 2026 TREDIS · tradeacademy.world</span></div>
 <p class="disc">{e(t['disc'])}</p></div></footer>{SCRIPT}</body></html>"""
 
 
@@ -209,7 +211,8 @@ def contact_form(lang, t):
 def home(lang, chart):
     t = T[lang]
     trust = "".join(f"<div><b>{e(a)}</b>{e(b)}</div>" for a, b in t["trust"])
-    segs = "".join(f'<div class="card rv"><span class="who">0{i}</span><h3>{e(h)}</h3><p>{e(p)}</p><ul>{"".join(f"<li>{e(x)}</li>" for x in li)}</ul></div>'
+    segs = "".join(f'<div class="card rv" style="display:flex;flex-direction:column"><span class="who">0{i}</span><h3>{e(h)}</h3><p>{e(p)}</p><ul style="flex:1">{"".join(f"<li>{e(x)}</li>" for x in li)}</ul>'
+                   f'<a class="btn ghost" style="margin-top:18px;align-self:flex-start" href="{url(lang, SEG_KEYS[i - 1])}">{e(SEG[lang]["_ui"]["more"])} →</a></div>'
                    for i, (h, p, li) in enumerate(t["segs"], 1))
     icons = ['<div class="ic r">⏱</div>', '<div class="ic">&lt;/&gt;</div>', '<div class="ic g">⧉</div>']
     probs = "".join(f'<div class="card rv">{icons[i]}<h3>{e(h)}</h3><p>{e(p)}</p></div>' for i, (h, p) in enumerate(t["probs"]))
@@ -382,7 +385,54 @@ def card(lang):
     return shell(lang, "card", t["card_h"], body)
 
 
-RENDER = {"about": about, "project": project, "gallery": gallery, "news": news, "contacts": contacts, "card": card}
+
+def segment(lang, key):
+    t, S = T[lang], SEG[lang]
+    c, ui = S[key], S["_ui"]
+    pains = "".join(f'<div class="card rv"><div class="ic r">✕</div><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h, p in c["pains"])
+    gets = "".join(f'<div class="card rv"><h3 style="margin-top:0">✓ {e(h)}</h3><p>{e(p)}</p></div>' for h, p in c["gets"])
+    caps = {f: cp for f, cp in t["live"]}
+    shots = "".join(f'<figure class="rv"><a href="/tredis/img/{f}" target="_blank"><img src="/tredis/img/{f}" alt="{e(caps.get(f, ""))}" loading="lazy"></a>'
+                    f'<figcaption>{e(caps.get(f, ""))}</figcaption></figure>' for f in c["shots"])
+    if c["plan"] is not None:
+        plans = "".join(f'<div class="plan rv{" hl" if i == c["plan"] else ""}">{f'<span class="badge">{e(t["popular"])}</span>' if i == c["plan"] else ""}<h3>{e(n)}</h3>'
+                        f'<div class="price">{e(pr)} <small>{e(t["month"])}</small></div><ul>{"".join(f"<li>{e(x)}</li>" for x in li)}</ul>'
+                        f'<a class="btn {"pri" if i == c["plan"] else "ghost"}" href="{e(tg_link(t["buy_msg"].format(plan=n)))}" target="_blank" rel="noopener">{e(t["buy"])} · Telegram</a></div>'
+                        for i, (n, pr, li, hl) in enumerate(t["plans"]))
+        price = f'<section class="sec"><div class="wrap"><div class="eyebrow">{e(t["plans_eye"])}</div><h2 class="rv">{e(t["plans_h"])}</h2><p class="lead rv">{e(t["plans_lead"])}</p><div class="plans">{plans}</div></div></section>'
+        steps = "".join(f"<div><b>{i}</b>{e(x)}</div>" for i, x in enumerate(t["steps"], 1))
+        bots = "".join(f'<div class="bot rv"><b>{e(h)}</b><span class="at">@{e(u)}</span><p>{e(p)}</p>'
+                       f'<a class="btn ghost" style="align-self:flex-start" href="https://t.me/{e(u)}" target="_blank" rel="noopener">{e(t["open_bot"])} ↗</a></div>' for u, h, p in t["bots"])
+        join = (f'<section class="sec"><div class="wrap"><div class="eyebrow">{e(ui["steps_h"])}</div><h2 class="rv">{e(t["tg_h"])}</h2><p class="lead rv">{e(t["tg_lead"])}</p>'
+                f'<div class="bots">{bots}</div><div class="steps">{steps}</div></div></section>')
+    else:
+        offer = "".join(f'<div class="rv"><i>{e(a)}</i><b style="font-size:26px">{e(b)}</b></div>' for a, b in c["offer"])
+        price = (f'<section class="sec"><div class="wrap"><div class="eyebrow">{e(c["offer_h"])}</div><h2 class="rv">{e(c["offer_lead"])}</h2>'
+                 f'<div class="mkt">{offer}</div></div></section>')
+        join = ""
+    faq = "".join(f'<div class="card rv"><h3 style="margin-top:0">{e(q)}</h3><p>{e(a)}</p></div>' for q, a in c["faq"])
+    form = contact_form(lang, t)
+    if key == "authors":
+        r1 = e(t["roles"][1])
+        form = form.replace(f"<option>{r1}</option>", f"<option selected>{r1}</option>")
+    others = "".join(f'<a class="btn ghost" href="{url(lang, k)}">{e(S[k]["nav"])} →</a>' for k in SEG_KEYS if k != key)
+    body = (f'<section class="sec hero" style="padding-bottom:30px"><div class="wrap"><span class="pill"><b>TREDIS</b> {e(c["eyebrow"])}</span>'
+            f'<h1 style="max-width:980px">{e(c["h1"])}</h1><p class="lead">{e(c["lead"])}</p>'
+            f'<div class="cta"><a class="btn pri" href="{e(tg_link(c["tg_msg"]))}" target="_blank" rel="noopener">{e(c["cta"])} · Telegram</a>'
+            f'<a class="btn ghost" href="#contact">{e(t["apply"])}</a></div>'
+            f'<div class="trust">{"".join(f"<div><b>{e(a)}</b>{e(b)}</div>" for a, b in t["trust"])}</div></div></section>'
+            f'<section class="sec"><div class="wrap"><div class="eyebrow">{e(ui["pains_h"])}</div><div class="grid3">{pains}</div></div></section>'
+            f'<section class="sec"><div class="wrap"><div class="eyebrow">{e(ui["gets_h"])}</div><div class="idea">{gets}</div></div></section>'
+            f'<section class="sec"><div class="wrap"><div class="eyebrow">{e(ui["shots_h"])}</div><div class="shots s3">{shots}</div></div></section>'
+            f'{price}{join}'
+            f'<section class="sec"><div class="wrap"><div class="eyebrow">{e(ui["faq_h"])}</div><div class="grid3">{faq}</div>'
+            f'<div class="eyebrow" style="margin-top:60px">{e(ui["other_h"])}</div><div class="decks">{others}</div></div></section>'
+            f'{form}')
+    return shell(lang, key, c["nav"], body)
+
+
+RENDER = {"about": about, "project": project, "gallery": gallery, "news": news, "contacts": contacts, "card": card,
+          "traders": lambda l: segment(l, "traders"), "students": lambda l: segment(l, "students"), "authors": lambda l: segment(l, "authors")}
 
 
 def render(lang, page, chart):
