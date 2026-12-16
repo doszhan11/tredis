@@ -586,7 +586,8 @@ def login_page(err="", status=200):
             + (f'<div class="err">{html.escape(err)}</div>' if err else "") +
             '<form method="post" action="/login">Логин<input name="login" autocomplete="username" autocapitalize="none" required autofocus>'
             'Пароль<input name="password" type="password" autocomplete="current-password" required>'
-            '<button>Кіру</button></form></div></div></div>')
+            '<button>Кіру</button></form></div>'
+            '<p style="text-align:center;margin-top:18px"><a href="/tredis/kz" style="color:#9aa3b2">← TREDIS басты беті</a></p></div></div>')
     return page(None, "Кіру", body, status, bare=True)
 
 
@@ -634,7 +635,7 @@ def logout(r: Request, csrf: str = Form("")):
     u = current(r)
     if u and hmac.compare_digest(csrf or "", u["csrf"]):
         x("UPDATE sessions SET revoked=1 WHERE id=?", (u["id"],))
-    resp = RedirectResponse("/login", 303)
+    resp = RedirectResponse("/tredis/kz", 303)
     resp.delete_cookie("sid")
     return resp
 
@@ -1632,7 +1633,7 @@ import tredis_site
 
 SITE_CHART = _chart_svg()
 SITE_IMG = os.path.join(STATIC_DIR, "site")
-SITE_TYPES = {".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".pdf": "application/pdf"}
+SITE_TYPES = {".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".pdf": "application/pdf", ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}
 
 
 def _site(lang, page):

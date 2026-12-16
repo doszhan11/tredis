@@ -75,6 +75,32 @@ background:radial-gradient(90% 120% at 0% 0%,rgba(47,124,246,.18),transparent 55
   .menu{display:flex;order:3;width:100%;margin:0}.hd{flex-wrap:wrap;height:auto;padding:10px 20px;gap:10px}
   .seg,.prod.three,.team,.gal,.nums,.cgrid{grid-template-columns:1fr}.news article{grid-template-columns:1fr;gap:6px}
 }
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:10px}
+.stats div{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.stats b{display:block;font-family:Montserrat,sans-serif;font-size:34px;color:var(--blue)}.stats span{color:var(--mut);font-size:14px}
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:start;margin-top:24px}
+.story p{color:var(--mut);font-size:17px;line-height:1.7;margin:0 0 14px}
+.story figure{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}.story img{width:100%;display:block}
+.story figcaption{padding:12px 16px;font-size:13px;color:var(--mut)}
+.team .card ul{margin:12px 0 0;padding-left:18px;color:var(--mut);font-size:14px}.team .card li{margin:4px 0}
+.jour{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.jour:before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:linear-gradient(90deg,var(--blue),var(--gold))}
+.jour div{position:relative;padding-top:34px}.jour div:before{content:"";position:absolute;top:0;left:0;width:16px;height:16px;border-radius:50%;background:#07090d;border:3px solid var(--blue);box-sizing:border-box}
+.jour b{display:block;color:var(--blue);font-family:Montserrat,sans-serif;margin-bottom:6px}.jour p{margin:0;color:var(--mut);font-size:15px}
+.ctab{margin-top:70px;padding:40px;border-radius:24px;border:1px solid var(--line2);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
+background:radial-gradient(80% 140% at 0% 0%,rgba(47,124,246,.2),transparent 60%),radial-gradient(60% 120% at 100% 100%,rgba(227,183,90,.12),transparent 60%),var(--card)}
+.ctab h2{margin:0;font-size:30px}.ctab p{margin:8px 0 0;color:var(--mut)}.ctab .btns{display:flex;gap:12px;flex-wrap:wrap}
+.mkt{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.mkt div{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--card)}.mkt div:last-child{border-color:rgba(92,182,255,.55)}
+.mkt i{font-style:normal;font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--gold)}.mkt b{display:block;font-family:Montserrat,sans-serif;font-size:34px;margin:6px 0}.mkt p{margin:0;color:var(--mut);font-size:14px}
+.bmx{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.bmx div{display:flex;justify-content:space-between;padding:16px 20px;border:1px dashed var(--line2);border-radius:14px;color:var(--mut)}.bmx b{color:var(--text)}
+.r4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}.r4 div{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.r4 b{color:var(--blue);font-family:Montserrat,sans-serif}.r4 p{margin:8px 0 0;color:var(--mut);font-size:15px}
+.dk{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.dk div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.dk b{font-size:15px}.dk a{color:var(--blue);font-size:14px;font-weight:600;margin-left:12px}
+.sm{color:var(--mut);font-size:13px;margin-top:12px}
+@media (max-width:980px){.stats,.story,.jour,.mkt,.bmx,.r4,.dk{grid-template-columns:1fr}.jour:before{display:none}}
 """
 
 
@@ -215,16 +241,32 @@ def home(lang, chart):
     return shell(lang, "home", t["title"], body)
 
 
+def cta_band(lang, t):
+    return (f'<div class="ctab rv"><div><h2>{e(t["cta_h"])}</h2><p>{e(t["cta_p"])}</p></div><div class="btns">'
+            f'<a class="btn pri" href="{e(tg_link())}" target="_blank" rel="noopener">Telegram · @{e(tg_user())}</a>'
+            f'<a class="btn ghost" href="{url(lang, "contacts")}">{e(t["contacts_btn"])}</a></div></div>')
+
+
 def about(lang):
     t = T[lang]
+    stats = "".join(f"<div class=rv><b>{e(a)}</b><span>{e(b)}</span></div>" for a, b in t["stats"])
+    story = "".join(f"<p>{e(x)}</p>" for x in t["story"])
     team = "".join(f'<div class="card rv"><img src="/tredis/img/{k}.jpg" alt="{e(n)}" loading="lazy"><h3 style="margin:0">{e(n)}</h3>'
-                   f'<div class="role">{e(r)}</div><p style="margin-top:8px">{e(d)}</p></div>' for k, n, r, d in t["team"])
+                   f'<div class="role">{e(r)}</div><p style="margin-top:8px">{e(d)}</p>'
+                   f'<ul>{"".join(f"<li>{e(x)}</li>" for x in t["team_more"].get(k, []))}</ul></div>' for k, n, r, d in t["team"])
+    jour = "".join(f"<div class=rv><b>{e(a)}</b><p>{e(b)}</p></div>" for a, b in t["journey"])
     vals = "".join(f'<div class="card rv"><h3 style="margin-top:0">{e(h)}</h3><p>{e(p)}</p></div>' for h, p in t["values"])
     body = (head(t, "about_h", "about_lead") +
-            f'<section class="sec" style="padding-top:20px"><div class="wrap"><div class="eyebrow">{e(t["mission_h"])}</div>'
-            f'<h2 class="rv" style="max-width:900px">{e(t["mission"])}</h2>'
+            f'<section class="sec" style="padding-top:10px"><div class="wrap"><div class="stats">{stats}</div>'
+            f'<div class="eyebrow" style="margin-top:70px">{e(t["story_h"])}</div>'
+            f'<div class="story"><div class="rv">{story}</div><figure class="rv"><img src="/tredis/img/lesson.jpg" alt="" loading="lazy">'
+            f'<figcaption>{e(t["live"][2][1])}</figcaption></figure></div>'
+            f'<div class="eyebrow" style="margin-top:70px">{e(t["mission_h"])}</div><h2 class="rv" style="max-width:900px">{e(t["mission"])}</h2>'
             f'<div class="eyebrow" style="margin-top:70px">{e(t["team_h"])}</div><div class="team">{team}</div>'
-            f'<div class="eyebrow" style="margin-top:70px">{e(t["values_h"])}</div><div class="grid3" style="margin-top:20px">{vals}</div></div></section>')
+            f'<div class="eyebrow" style="margin-top:70px">{e(t["journey_h"])}</div><div class="jour">{jour}</div>'
+            f'<div class="eyebrow" style="margin-top:70px">{e(t["values_h"])}</div><div class="idea">{vals}</div>'
+            f'<div class="eyebrow" style="margin-top:70px">{e(t["where_h"])}</div><p class="lead rv">{e(t["where_p"])}</p>'
+            f'{cta_band(lang, t)}</div></section>')
     return shell(lang, "about", t["nav"]["about"], body)
 
 
@@ -233,16 +275,37 @@ def project(lang):
     nums = "".join(f'<div class="card rv"><b>{e(a)}</b><p>{e(b)}</p></div>' for a, b in t["nums"])
     steps = "".join(f'<div class="st rv"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h, p in t["how_steps"])
     idea = "".join(f'<div class="card rv"><h3 style="margin-top:0">{e(h)}</h3><p>{e(p)}</p></div>' for h, p in t["idea"])
+    live = "".join(f'<figure class="rv"><a href="/tredis/img/{f}" target="_blank"><img src="/tredis/img/{f}" alt="{e(c)}" loading="lazy"></a><figcaption>{e(c)}</figcaption></figure>' for f, c in t["live"])
+    cls = ["b", "a", "c3"]
+    prods = "".join(f'<div class="pc {cls[i]} rv"><span class="date">{e(d)}</span><span class="k">TradingView</span><h3>{e(n)}</h3><p>{e(p)}</p>'
+                    f'<ul>{"".join(f"<li>{e(x)}</li>" for x in li)}</ul><a class="btn ghost tvl" href="{e(u)}" target="_blank" rel="noopener">{e(t["tv"])} ↗</a></div>'
+                    for i, (d, n, p, li, u) in enumerate(t["prods"]))
+    plans = "".join(f'<div class="plan rv{" hl" if hl else ""}">{f'<span class="badge">{e(t["popular"])}</span>' if hl else ""}<h3>{e(n)}</h3>'
+                    f'<div class="price">{e(pr)} <small>{e(t["month"])}</small></div><ul>{"".join(f"<li>{e(x)}</li>" for x in li)}</ul>'
+                    f'<a class="btn {"pri" if hl else "ghost"}" href="{e(tg_link(t["buy_msg"].format(plan=n)))}" target="_blank" rel="noopener">{e(t["buy"])} · Telegram</a></div>'
+                    for n, pr, li, hl in t["plans"])
+    bmx = "".join(f"<div><span>{e(a)}</span><b>{e(b)}</b></div>" for a, b in t["bm_extra"])
+    mkt = "".join(f"<div class=rv><i>{e(a)}</i><b>{e(b)}</b><p>{e(c)}</p></div>" for a, b, c in t["market"])
+    ths = "".join(f'<th{" class=us" if i == 1 else ""}>{e(c)}</th>' for i, c in enumerate(t["cmp_cols"]))
+    rows = "".join(f'<tr><td>{e(r[0])}</td><td class="us">{mark(r[1], t)}</td>' + "".join(f"<td>{mark(v, t)}</td>" for v in r[2:]) + "</tr>" for r in t["cmp_rows"])
+    r4 = "".join(f"<div class=rv><b>{e(a)}</b><p>{e(b)}</p></div>" for a, b in t["road4"])
+    dk = "".join(f'<div><b>{e(lab)}</b><span><a href="/tredis/img/{f}.pdf" target="_blank">PDF</a><a href="/tredis/img/{f}.pptx">PPTX</a></span></div>' for f, lab in t["decks"])
     yt = env("YOUTUBE_ID")
     video = (f'<div class="eyebrow" style="margin-top:70px">{e(t["video_h"])}</div><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{e(yt)}" '
              f'title="TREDIS" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>') if re.fullmatch(r"[\w-]{6,20}", yt) else ""
+    sec = lambda key: f'<div class="eyebrow" style="margin-top:70px">{e(t[key])}</div>'
     body = (head(t, "proj_h", "proj_lead") +
-            f'<section class="sec" style="padding-top:20px"><div class="wrap"><div class="eyebrow">{e(t["idea_h"])}</div><div class="idea">{idea}</div>'
-            f'<div class="eyebrow" style="margin-top:70px">{e(t["nums_h"])}</div><div class="nums">{nums}</div>'
-            f'<div class="eyebrow" style="margin-top:70px">{e(t["how_h"])}</div><div class="flow" style="grid-template-columns:repeat(3,1fr)">{steps}</div>{video}'
-            f'<div class="eyebrow" style="margin-top:70px">{e(t["decks_h"])}</div><div class="decks">'
-            f'<a class="btn ghost" href="/tredis/img/TREDIS_PitchDeck_EN.pdf" target="_blank">{e(t["deck_pitch"])}</a>'
-            f'<a class="btn ghost" href="/tredis/img/TREDIS_SalesDeck_RU.pdf" target="_blank">{e(t["deck_sales"])}</a></div></div></section>')
+            f'<section class="sec" style="padding-top:20px"><div class="wrap">{sec("idea_h")}<div class="idea">{idea}</div>'
+            f'{sec("live_eye")}<h2 class="rv">{e(t["live_h"])}</h2><div class="shots">{live}</div>'
+            f'{sec("prod_h2")}<div class="prod three" style="margin-top:26px">{prods}</div>'
+            f'{sec("how_h")}<div class="flow" style="grid-template-columns:repeat(3,1fr)">{steps}</div>'
+            f'{sec("nums_h")}<div class="nums">{nums}</div>'
+            f'{sec("bm_h")}<div class="plans">{plans}</div><div class="bmx">{bmx}</div>'
+            f'{sec("market_h")}<div class="mkt">{mkt}</div><p class="sm">{e(t["market_src"])}</p>'
+            f'{sec("cmp_h2")}<div class="tw rv" style="margin-top:22px"><table><thead><tr>{ths}</tr></thead><tbody>{rows}</tbody></table></div>'
+            f'{sec("road_h2")}<div class="r4">{r4}</div>{video}'
+            f'{sec("decks_h")}<p class="lead rv" style="font-size:16px">{e(t["decks_lead"])}</p><div class="dk">{dk}</div>'
+            f'{cta_band(lang, t)}</div></section>')
     return shell(lang, "project", t["nav"]["project"], body)
 
 

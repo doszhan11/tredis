@@ -214,3 +214,7 @@ from site_content_extra import ADD as _ADD
 for _l in LANGS:
     T[_l].update(_ADD[_l])
     T[_l]['gal'] = T[_l]['live'] + [(f, c) for f, c in T[_l]['gal'] if f == 'bot-markets.jpg']
+from site_content_extra2 import ADD2 as _ADD2
+for _l in LANGS:
+    T[_l].update(_ADD2[_l])
+    T[_l]['values'] = list(T[_l]['values']) + [T[_l]['values4']]
