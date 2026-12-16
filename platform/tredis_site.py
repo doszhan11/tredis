@@ -47,6 +47,26 @@ EXTRA_CSS = """
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .decks{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
 .tvl{margin-top:22px;align-self:flex-start}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.shots figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.shots figure:first-child{grid-column:1/-1}.shots img{width:100%;display:block;object-fit:cover;object-position:top}
+.shots figure:first-child img{height:auto}.shots figure:not(:first-child) img{height:220px}
+.shots figcaption{padding:14px 16px;font-size:14px;color:var(--mut)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.plan{position:relative;display:flex;flex-direction:column;padding:30px 26px;border:1px solid var(--line2);border-radius:22px;background:var(--card)}
+.plan.hl{border-color:rgba(92,182,255,.6);background:radial-gradient(90% 70% at 50% 0%,rgba(47,124,246,.18),transparent 70%),var(--card)}
+.plan .badge{position:absolute;top:18px;right:18px;font-size:12px;font-weight:600;color:#07090d;background:var(--blue);padding:4px 10px;border-radius:999px}
+.plan h3{margin:0;font-size:22px}.plan .price{font-family:Montserrat,sans-serif;font-size:34px;font-weight:800;margin:14px 0 4px}
+.plan .price small{font-size:15px;color:var(--mut);font-weight:600}.plan ul{margin:16px 0 24px;padding-left:18px;color:var(--mut);flex:1}.plan li{margin:7px 0}
+.bots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.bot{display:flex;flex-direction:column;gap:6px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.bot b{font-size:18px}.bot .at{color:var(--blue);font-weight:600}.bot p{margin:0 0 12px;color:var(--mut)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.steps div{padding:18px 20px;border:1px dashed var(--line2);border-radius:14px;color:var(--mut)}.steps b{color:var(--blue);margin-right:8px}
+.idea{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
+.loginb{border:1px solid var(--line2);border-radius:10px;padding:9px 14px;color:var(--text)!important;font-weight:600;font-size:14px;white-space:nowrap}
+.loginb:hover{background:rgba(255,255,255,.06)}
+@media (max-width:980px){.shots,.plans,.bots,.steps,.idea{grid-template-columns:1fr}.shots figure:first-child{grid-column:auto}}
 .bcard{max-width:420px;margin:30px auto 0;padding:34px;border-radius:24px;border:1px solid var(--line2);text-align:center;
 background:radial-gradient(90% 120% at 0% 0%,rgba(47,124,246,.18),transparent 55%),radial-gradient(70% 90% at 100% 100%,rgba(227,183,90,.12),transparent 60%),var(--card)}
 .bcard img.qr{width:200px;height:200px;margin:22px auto 10px;border-radius:12px;background:#fff;padding:8px}
@@ -72,6 +92,14 @@ def metrika():
             f'(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");'
             f'ym({ym},"init",{{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true}});</script>'
             f'<noscript><div><img src="https://mc.yandex.ru/watch/{ym}" style="position:absolute;left:-9999px" alt=""></div></noscript>')
+
+
+def tg_user():
+    return env("CONTACT_TG").lstrip("@") or "fosldo"
+
+
+def tg_link(text=""):
+    return f"https://t.me/{tg_user()}" + (f"?text={quote(text)}" if text else "")
 
 
 def url(lang, page="home"):
@@ -107,7 +135,7 @@ def shell(lang, page, title, body):
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>{CSS}{EXTRA_CSS}</style>{metrika()}</head><body>
 <header><div class="wrap hd"><a class="logo" href="{url(lang)}" aria-label="TREDIS">{LOGO}TREDIS</a>
-<nav class="menu">{nav}</nav><div class="lang">{langs}</div><a class="login" href="/login">{t['login']}</a>
+<nav class="menu">{nav}</nav><div class="lang">{langs}</div><a class="loginb" href="/login">{t['login']}</a>
 <a class="btn pri" href="{url(lang)}#contact"><span class="full">{t['apply']}</span><span class="short">{t['apply_short']}</span></a></div></header>
 <main id="top">{body}</main>
 <footer><div class="wrap"><div class="ft"><a class="logo" href="{url(lang)}" style="font-size:16px">TREDIS</a>
@@ -156,18 +184,30 @@ def home(lang, chart):
     feats = "".join(f'<div class="feat"><b>{e(a)}</b><span>{e(b)}</span></div>' for a, b in t["feats"])
     ths = "".join(f'<th{" class=us" if i == 1 else ""}>{e(c)}</th>' for i, c in enumerate(t["cmp_cols"]))
     rows = "".join(f'<tr><td>{e(r[0])}</td><td class="us">{mark(r[1], t)}</td>' + "".join(f"<td>{mark(v, t)}</td>" for v in r[2:]) + "</tr>" for r in t["cmp_rows"])
+    live = "".join(f'<figure class="rv"><a href="/tredis/img/{f}" target="_blank"><img src="/tredis/img/{f}" alt="{e(c)}" loading="lazy"></a><figcaption>{e(c)}</figcaption></figure>' for f, c in t["live"])
+    plans = "".join(f'<div class="plan rv{" hl" if hl else ""}">{f'<span class="badge">{e(t["popular"])}</span>' if hl else ""}<h3>{e(n)}</h3>'
+                    f'<div class="price">{e(pr)} <small>{e(t["month"])}</small></div><ul>{"".join(f"<li>{e(x)}</li>" for x in li)}</ul>'
+                    f'<a class="btn {"pri" if hl else "ghost"}" href="{e(tg_link(t["buy_msg"].format(plan=n)))}" target="_blank" rel="noopener">{e(t["buy"])} · Telegram</a></div>'
+                    for n, pr, li, hl in t["plans"])
+    bots = "".join(f'<div class="bot rv"><b>{e(h)}</b><span class="at">@{e(u)}</span><p>{e(p)}</p>'
+                   f'<a class="btn ghost" style="align-self:flex-start" href="https://t.me/{e(u)}" target="_blank" rel="noopener">{e(t["open_bot"])} ↗</a></div>' for u, h, p in t["bots"])
+    steps = "".join(f"<div><b>{i}</b>{e(x)}</div>" for i, x in enumerate(t["steps"], 1))
     road = "".join(f'<div class="rs rv"><span class="n">{i}</span><h3>{e(h)}</h3><p>{e(p)}</p></div>' for i, (h, p) in enumerate(t["road"], 1))
     body = f"""<section class="sec hero"><div class="wrap hg"><div>
 <span class="pill"><b>NEW</b> {e(t['pill'])}</span><h1>{t['h1']}</h1><p class="lead">{e(t['lead'])}</p>
-<div class="cta"><a class="btn pri" href="#contact">{e(t['apply'])}</a><a class="btn ghost" href="#features">{e(t['how'])}</a></div>
+<div class="cta"><a class="btn pri" href="#contact">{e(t['apply'])}</a><a class="btn ghost" href="#plans">{e(t['plans_eye'])}</a></div>
 <div class="trust">{trust}</div></div>
 <div class="term rv"><div class="term-top"><span class="dots"><i></i><i></i><i></i></span><span class="sym">{e(t['chart_cap'])}</span><span>{e(t['chart_sig'])}</span><span class="tf">15m</span></div>
 {chart}<div class="term-foot"><div>{e(t['f_sig'])}<b style="color:var(--green)">BUY</b></div><div>{e(t['f_zone'])}<b style="color:var(--gold)">MAX block</b></div><div>{e(t['f_alert'])}<b>{e(t['f_on'])}</b></div></div></div></div></section>
+<section class="sec" id="live"><div class="wrap"><div class="eyebrow">{e(t['live_eye'])}</div><h2 class="rv">{e(t['live_h'])}</h2><div class="shots">{live}</div></div></section>
 <section class="sec" id="segments"><div class="wrap"><div class="eyebrow">{e(t['seg_eye'])}</div><h2 class="rv">{e(t['seg_h'])}</h2><div class="seg">{segs}</div></div></section>
 <section class="sec" id="problems"><div class="wrap"><div class="eyebrow">{e(t['prob_eye'])}</div><h2 class="rv">{e(t['prob_h'])}</h2><div class="grid3">{probs}</div></div></section>
 <section class="sec" id="features"><div class="wrap"><div class="eyebrow">{e(t['sol_eye'])}</div><h2 class="rv">{e(t['sol_h'])}</h2><p class="lead rv">{e(t['sol_lead'])}</p><div class="flow">{flow}</div></div></section>
 <section class="sec" id="indicators"><div class="wrap"><div class="eyebrow">{e(t['prod_eye'])}</div><h2 class="rv">{e(t['prod_h'])}</h2><div class="prod three">{prods}</div>
 <div class="prot rv"><div><div class="ic gr">✓</div><h3 style="margin-top:16px">{e(t['prot_h'])}</h3><p>{e(t['prot_p'])}</p></div><div class="feats">{feats}</div></div></div></section>
+<section class="sec" id="plans"><div class="wrap"><div class="eyebrow">{e(t['plans_eye'])}</div><h2 class="rv">{e(t['plans_h'])}</h2><p class="lead rv">{e(t['plans_lead'])}</p><div class="plans">{plans}</div></div></section>
+<section class="sec" id="telegram"><div class="wrap"><div class="eyebrow">{e(t['tg_eye'])}</div><h2 class="rv">{e(t['tg_h'])}</h2><p class="lead rv">{e(t['tg_lead'])}</p>
+<div class="bots">{bots}</div><div class="steps">{steps}</div><a class="btn pri" style="margin-top:22px" href="{e(tg_link())}" target="_blank" rel="noopener">{e(t['tg_btn'])} · @{e(tg_user())}</a></div></section>
 <section class="sec" id="compare"><div class="wrap"><div class="eyebrow">{e(t['cmp_eye'])}</div><h2 class="rv">{e(t['cmp_h'])}</h2>
 <div class="tw rv"><table><thead><tr>{ths}</tr></thead><tbody>{rows}</tbody></table></div></div></section>
 <section class="sec" id="roadmap"><div class="wrap"><div class="eyebrow">{e(t['road_eye'])}</div><h2 class="rv">{e(t['road_h'])}</h2><div class="road">{road}</div></div></section>
@@ -192,11 +232,13 @@ def project(lang):
     t = T[lang]
     nums = "".join(f'<div class="card rv"><b>{e(a)}</b><p>{e(b)}</p></div>' for a, b in t["nums"])
     steps = "".join(f'<div class="st rv"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h, p in t["how_steps"])
+    idea = "".join(f'<div class="card rv"><h3 style="margin-top:0">{e(h)}</h3><p>{e(p)}</p></div>' for h, p in t["idea"])
     yt = env("YOUTUBE_ID")
     video = (f'<div class="eyebrow" style="margin-top:70px">{e(t["video_h"])}</div><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{e(yt)}" '
              f'title="TREDIS" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>') if re.fullmatch(r"[\w-]{6,20}", yt) else ""
     body = (head(t, "proj_h", "proj_lead") +
-            f'<section class="sec" style="padding-top:20px"><div class="wrap"><div class="eyebrow">{e(t["nums_h"])}</div><div class="nums">{nums}</div>'
+            f'<section class="sec" style="padding-top:20px"><div class="wrap"><div class="eyebrow">{e(t["idea_h"])}</div><div class="idea">{idea}</div>'
+            f'<div class="eyebrow" style="margin-top:70px">{e(t["nums_h"])}</div><div class="nums">{nums}</div>'
             f'<div class="eyebrow" style="margin-top:70px">{e(t["how_h"])}</div><div class="flow" style="grid-template-columns:repeat(3,1fr)">{steps}</div>{video}'
             f'<div class="eyebrow" style="margin-top:70px">{e(t["decks_h"])}</div><div class="decks">'
             f'<a class="btn ghost" href="/tredis/img/TREDIS_PitchDeck_EN.pdf" target="_blank">{e(t["deck_pitch"])}</a>'

@@ -208,3 +208,9 @@ T = {
     "card_h": "Business card", "card_role": "CEO, TREDIS", "card_scan": "Scan the QR code to open the website",
 },
 }
+
+
+from site_content_extra import ADD as _ADD
+for _l in LANGS:
+    T[_l].update(_ADD[_l])
+    T[_l]['gal'] = T[_l]['live'] + [(f, c) for f, c in T[_l]['gal'] if f == 'bot-markets.jpg']
