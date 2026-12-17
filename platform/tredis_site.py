@@ -300,6 +300,9 @@ def project(lang):
                     f'<div class="price">{e(pr)} <small>{e(t["month"])}</small></div><ul>{"".join(f"<li>{e(x)}</li>" for x in li)}</ul>'
                     f'<a class="btn {"pri" if hl else "ghost"}" href="{e(tg_link(t["buy_msg"].format(plan=n)))}" target="_blank" rel="noopener">{e(t["buy"])} · Telegram</a></div>'
                     for n, pr, li, hl in t["plans"])
+    pbots = "".join(f'<div class="bot rv"><b>{e(h)}</b><span class="at">@{e(u)}</span><p>{e(p)}</p>'
+                    f'<a class="btn pri" style="align-self:flex-start" href="https://t.me/{e(u)}" target="_blank" rel="noopener">{e(t["open_bot"])} ↗</a></div>' for u, h, p in t["bots"])
+    psteps = "".join(f"<div><b>{i}</b>{e(x)}</div>" for i, x in enumerate(t["steps"], 1))
     bmx = "".join(f"<div><span>{e(a)}</span><b>{e(b)}</b></div>" for a, b in t["bm_extra"])
     mkt = "".join(f"<div class=rv><i>{e(a)}</i><b>{e(b)}</b><p>{e(c)}</p></div>" for a, b, c in t["market"])
     ths = "".join(f'<th{" class=us" if i == 1 else ""}>{e(c)}</th>' for i, c in enumerate(t["cmp_cols"]))
@@ -318,6 +321,8 @@ def project(lang):
             f'<section class="sec" style="padding-top:20px"><div class="wrap">{sec("idea_h")}<div class="idea">{idea}</div>'
             f'{sec("live_eye")}<h2 class="rv">{e(t["live_h"])}</h2><div class="shots">{live}</div>'
             f'{sec("prod_h2")}<div class="prod three" style="margin-top:26px">{prods}</div>'
+            f'{sec("tg_eye")}<h2 class="rv">{e(t["tg_h"])}</h2><p class="lead rv">{e(t["tg_lead"])}</p><div class="bots">{pbots}</div>'
+            f'<div class="steps">{psteps}</div><div class="cta" style="margin-top:22px"><a class="btn pri" href="{e(tg_link(SEG[lang]["traders"]["tg_msg"]))}" target="_blank" rel="noopener">{e(t["tg_btn"])} · @{e(tg_user())}</a></div>'
             f'{sec("how_h")}<div class="flow" style="grid-template-columns:repeat(3,1fr)">{steps}</div>'
             f'{sec("nums_h")}<div class="nums">{nums}</div>'
             f'{sec("bm_h")}<div class="plans">{plans}</div><div class="bmx">{bmx}</div>'
