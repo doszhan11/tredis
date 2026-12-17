@@ -173,12 +173,12 @@ def shell(lang, page, title, body):
 
 
 GSLIDES = {
-    "TREDIS_PitchDeck_KZ": "19AY3Ujll2Q4B0lmbGq1o_WhvCrgoCQ1qQFjl0DZ73VY",
-    "TREDIS_PitchDeck_RU": "1lSgpm6cVpj5gRvMdbuph2BHVEbOaanNhJBanxb09Sd0",
-    "TREDIS_PitchDeck_EN": "1LKneBdNoFcDaxlO2A-Wc4mBKc-SNBmzloD_wzQDzp1I",
-    "TREDIS_SalesDeck_KZ": "1BZX3uLYN8vJGsnWDGuy10fc4c4Psst8q0bkYK2WIO9U",
-    "TREDIS_SalesDeck_RU": "193PrpPT8xBlotOatOlgcWKWfOLC__2KVuHcWI6Bf2pk",
-    "TREDIS_SalesDeck_EN": "1XcQx9m-UkycObYXPzwEza2a6ziTzR-VgZb3eLi4szP0",
+    "TREDIS_PitchDeck_KZ": "1WSH1ZxAtI5DAKtytuzH0f61-q7BBUBHR2KALbGGN-eo",
+    "TREDIS_PitchDeck_RU": "1kJPz61RUK9yP4BfzbVsM_e7pEzt39SKrr50SWTDIqTw",
+    "TREDIS_PitchDeck_EN": "1M9_Tbrq1Rb_b2kDqQC9YhHuRKIBVam77Ic08JFSVTXs",
+    "TREDIS_SalesDeck_KZ": "11CafEpMXMvS6P9e-cxMv56zQOw-X_0dRRffywxO0kBo",
+    "TREDIS_SalesDeck_RU": "1qGigzW-jeypRdkMwCkOnZX4LZ0iMkqF8zh5p3Gh2ock",
+    "TREDIS_SalesDeck_EN": "13Vb8BE6nsvN_7pCLcouJN5qXLw81Ijgn_gEtEXGq4ZI",
 }
 GS_URL = "https://docs.google.com/presentation/d/{}/"
 
