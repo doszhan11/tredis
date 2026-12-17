@@ -1654,7 +1654,8 @@ def tredis_img(name: str):
     path = os.path.join(SITE_IMG, os.path.basename(name))
     if ext not in SITE_TYPES or not os.path.isfile(path):
         raise HTTPException(404)
-    return FileResponse(path, media_type=SITE_TYPES[ext], headers={"Cache-Control": "public, max-age=86400"})
+    cc = "no-cache" if ext in (".pdf", ".pptx") else "public, max-age=86400"
+    return FileResponse(path, media_type=SITE_TYPES[ext], headers={"Cache-Control": cc})
 
 
 @app.get("/tredis/{lang}")

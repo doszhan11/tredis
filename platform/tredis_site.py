@@ -181,6 +181,7 @@ GSLIDES = {
     "TREDIS_SalesDeck_EN": "13Vb8BE6nsvN_7pCLcouJN5qXLw81Ijgn_gEtEXGq4ZI",
 }
 GS_URL = "https://docs.google.com/presentation/d/{}/"
+DECK_V = "20261217"
 
 
 def head(t, key_h, key_lead=None):
@@ -305,7 +306,7 @@ def project(lang):
     rows = "".join(f'<tr><td>{e(r[0])}</td><td class="us">{mark(r[1], t)}</td>' + "".join(f"<td>{mark(v, t)}</td>" for v in r[2:]) + "</tr>" for r in t["cmp_rows"])
     r4 = "".join(f"<div class=rv><b>{e(a)}</b><p>{e(b)}</p></div>" for a, b in t["road4"])
     dk = "".join(f'<div><b>{e(lab)}</b><span><a href="{GS_URL.format(GSLIDES[f])}present" target="_blank" rel="noopener">Google Slides ↗</a>'
-                 f'<a href="/tredis/img/{f}.pdf" target="_blank">PDF</a><a href="/tredis/img/{f}.pptx">PPTX</a></span></div>' for f, lab in t["decks"])
+                 f'<a href="/tredis/img/{f}.pdf?v={DECK_V}" target="_blank">PDF</a><a href="/tredis/img/{f}.pptx?v={DECK_V}">PPTX</a></span></div>' for f, lab in t["decks"])
     L = lang.upper()
     emb = "".join(f'<div class="gsl rv"><b>{e(lab)}</b><div class="video"><iframe src="{GS_URL.format(GSLIDES[f])}embed?start=false&loop=false&delayms=5000" '
                   f'title="{e(lab)}" allowfullscreen loading="lazy"></iframe></div></div>' for f, lab in t["decks"] if f.endswith("_" + L))
