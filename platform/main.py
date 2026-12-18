@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 
 from fastapi import FastAPI, Request, Form, UploadFile, File, HTTPException
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import HTMLResponse, RedirectResponse, FileResponse, JSONResponse
+from fastapi.responses import HTMLResponse, RedirectResponse, FileResponse, JSONResponse, Response
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 # ============================================================ CONFIG
@@ -1633,7 +1633,7 @@ import tredis_site
 
 SITE_CHART = _chart_svg()
 SITE_IMG = os.path.join(STATIC_DIR, "site")
-SITE_TYPES = {".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".pdf": "application/pdf", ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation"}
+SITE_TYPES = {".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".pdf": "application/pdf", ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation", ".mp4": "video/mp4"}
 
 
 def _site(lang, page):
@@ -1649,13 +1649,38 @@ def tredis():
 
 
 @app.get("/tredis/img/{name}")
-def tredis_img(name: str):
+def tredis_img(name: str, request: Request):
     ext = os.path.splitext(name)[1].lower()
     path = os.path.join(SITE_IMG, os.path.basename(name))
     if ext not in SITE_TYPES or not os.path.isfile(path):
         raise HTTPException(404)
     cc = "no-cache" if ext in (".pdf", ".pptx") else "public, max-age=86400"
+    if ext == ".mp4":
+        return _video_range(path, request, cc)
     return FileResponse(path, media_type=SITE_TYPES[ext], headers={"Cache-Control": cc})
+
+
+def _video_range(path, request, cc):
+    size = os.path.getsize(path)
+    rng = request.headers.get("range", "")
+    m = re.match(r"bytes=(\d*)-(\d*)", rng)
+    if not m or (not m.group(1) and not m.group(2)):
+        return FileResponse(path, media_type="video/mp4", headers={"Cache-Control": cc, "Accept-Ranges": "bytes"})
+    if m.group(1):
+        start = int(m.group(1))
+        end = int(m.group(2)) if m.group(2) else min(size - 1, start + 2 * 1024 * 1024 - 1)
+    else:
+        start = max(0, size - int(m.group(2)))
+        end = size - 1
+    end = min(end, size - 1)
+    if start > end or start >= size:
+        return Response(status_code=416, headers={"Content-Range": f"bytes */{size}"})
+    with open(path, "rb") as fh:
+        fh.seek(start)
+        data = fh.read(end - start + 1)
+    return Response(data, status_code=206, media_type="video/mp4",
+                    headers={"Content-Range": f"bytes {start}-{end}/{size}", "Accept-Ranges": "bytes",
+                             "Content-Length": str(len(data)), "Cache-Control": cc})
 
 
 @app.get("/tredis/{lang}")

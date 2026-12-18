@@ -45,7 +45,7 @@ EXTRA_CSS = """
 .citem span{color:var(--mut)}.citem a{color:var(--blue)}
 .map{width:100%;height:100%;min-height:340px;border:0;border-radius:18px;filter:grayscale(.2)}
 .video{position:relative;padding-top:56.25%;border-radius:18px;overflow:hidden;border:1px solid var(--line2);margin-top:24px}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
 .decks{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
 .tvl{margin-top:22px;align-self:flex-start}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
@@ -314,11 +314,16 @@ def project(lang):
     emb = "".join(f'<div class="gsl rv"><b>{e(lab)}</b><div class="video"><iframe src="{GS_URL.format(GSLIDES[f])}embed?start=false&loop=false&delayms=5000" '
                   f'title="{e(lab)}" allowfullscreen loading="lazy"></iframe></div></div>' for f, lab in t["decks"] if f.endswith("_" + L))
     yt = env("YOUTUBE_ID")
-    video = (f'<div class="eyebrow" style="margin-top:70px">{e(t["video_h"])}</div><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{e(yt)}" '
-             f'title="TREDIS" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>') if re.fullmatch(r"[\w-]{6,20}", yt) else ""
+    if re.fullmatch(r"[\w-]{6,20}", yt):
+        player = (f'<iframe src="https://www.youtube-nocookie.com/embed/{e(yt)}" title="TREDIS" '
+                  f'allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>')
+    else:
+        player = ('<video controls playsinline preload="metadata" poster="/tredis/img/promo-poster.jpg" '
+                  'style="width:100%;height:100%;display:block;background:#000"><source src="/tredis/img/TREDIS_promo.mp4" type="video/mp4"></video>')
+    video = f'<div class="eyebrow" style="margin-top:70px">{e(t["video_h"])}</div><div class="video rv">{player}</div>'
     sec = lambda key: f'<div class="eyebrow" style="margin-top:70px">{e(t[key])}</div>'
     body = (head(t, "proj_h", "proj_lead") +
-            f'<section class="sec" style="padding-top:20px"><div class="wrap">{sec("idea_h")}<div class="idea">{idea}</div>'
+            f'<section class="sec" style="padding-top:20px"><div class="wrap">{sec("idea_h")}<div class="idea">{idea}</div>{video}'
             f'{sec("live_eye")}<h2 class="rv">{e(t["live_h"])}</h2><div class="shots">{live}</div>'
             f'{sec("prod_h2")}<div class="prod three" style="margin-top:26px">{prods}</div>'
             f'{sec("tg_eye")}<h2 class="rv">{e(t["tg_h"])}</h2><p class="lead rv">{e(t["tg_lead"])}</p><div class="bots">{pbots}</div>'
@@ -328,7 +333,7 @@ def project(lang):
             f'{sec("bm_h")}<div class="plans">{plans}</div><div class="bmx">{bmx}</div>'
             f'{sec("market_h")}<div class="mkt">{mkt}</div><p class="sm">{e(t["market_src"])}</p>'
             f'{sec("cmp_h2")}<div class="tw rv" style="margin-top:22px"><table><thead><tr>{ths}</tr></thead><tbody>{rows}</tbody></table></div>'
-            f'{sec("road_h2")}<div class="r4">{r4}</div>{video}'
+            f'{sec("road_h2")}<div class="r4">{r4}</div>'
             f'{sec("decks_h")}<p class="lead rv" style="font-size:16px">{e(t["decks_lead"])}</p><div class="gsg">{emb}</div><div class="dk">{dk}</div>'
             f'{cta_band(lang, t)}</div></section>')
     return shell(lang, "project", t["nav"]["project"], body)
