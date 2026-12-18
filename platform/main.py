@@ -1633,7 +1633,7 @@ import tredis_site
 
 SITE_CHART = _chart_svg()
 SITE_IMG = os.path.join(STATIC_DIR, "site")
-SITE_TYPES = {".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".pdf": "application/pdf", ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation", ".mp4": "video/mp4"}
+SITE_TYPES = {".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".pdf": "application/pdf", ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation", ".mp4": "video/mp4", ".vcf": "text/vcard"}
 
 
 def _site(lang, page):

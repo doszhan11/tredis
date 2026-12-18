@@ -392,7 +392,9 @@ def card(lang):
     body = (f'<section class="sec"><div class="wrap"><div class="bcard">{LOGO.replace("30", "56")}'
             f'<h2 style="margin-top:16px">{e(name)}</h2><div class="role" style="color:var(--blue);font-weight:600">{e(t["card_role"])}</div>'
             f'<img class="qr" src="/tredis/img/qr.svg" alt="QR"><p style="color:var(--mut);margin:0">{e(t["card_scan"])}</p>'
-            f'<p style="margin:6px 0 0;font-weight:600">tradeacademy.world/tredis</p><div class="links">{links}</div></div></div></section>')
+            f'<p style="margin:6px 0 0;font-weight:600">tradeacademy.world/tredis</p><div class="links">{links}</div>'
+            f'<div class="cta" style="justify-content:center;margin-top:20px"><a class="btn pri" href="/tredis/img/TREDIS_Dosjan.vcf" download>vCard (.vcf)</a>'
+            f'<a class="btn ghost" href="/tredis/img/TREDIS_vizitka.png" target="_blank">PNG</a><a class="btn ghost" href="/tredis/img/qr.png" target="_blank">QR</a></div></div></div></section>')
     return shell(lang, "card", t["card_h"], body)
 
 
